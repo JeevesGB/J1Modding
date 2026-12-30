@@ -1,0 +1,41 @@
+// FUN_010643a0 at 010643a0
+
+int FUN_010643a0(undefined4 *param_1)
+
+{
+  char *pcVar1;
+  int iVar2;
+  int iVar3;
+  char *pcVar4;
+  char *local_8;
+  int local_4;
+  
+  if (*(int *)(*(int *)(DAT_00727c20 + 4) + 0x4f0) + 5000 <=
+      *(int *)(*(int *)(DAT_00727c20 + 4) + 0x4f4)) {
+    iVar3 = 0;
+    local_8 = (char *)0x0;
+    pcVar4 = (char *)(*(int *)(DAT_00727c20 + 0x2c) + 0x10);
+    do {
+      if ((((*pcVar4 != '\0') && (pcVar4[1] == '\0')) && (iVar2 = thunk_FUN_01069aa0(), iVar2 != 0))
+         && (((local_4 != 1 && (local_4 != 0)) && (pcVar1 = pcVar4, local_4 != 7)))) break;
+      iVar3 = iVar3 + 1;
+      pcVar4 = pcVar4 + 0x84;
+      pcVar1 = local_8;
+    } while (iVar3 < 0x1e);
+    local_8 = pcVar1;
+    *param_1 = local_8;
+    if (local_8 != (char *)0x0) {
+      iVar3 = *(int *)(DAT_00727c20 + 0x20);
+      if (*(int *)(iVar3 + 0x58) == 0) {
+        return 4;
+      }
+      if (*(int *)(iVar3 + 0x5c) != 0) {
+        return (-(uint)(*(int *)(iVar3 + 0x60) != 0) & 0xfffffffe) + 2;
+      }
+      iVar3 = FUN_007af270(&DAT_0105644c,&stack0xfffffff0);
+      return iVar3;
+    }
+  }
+  return 0;
+}
+

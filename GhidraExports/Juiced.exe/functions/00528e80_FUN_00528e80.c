@@ -1,0 +1,18 @@
+// FUN_00528e80 at 00528e80
+
+void __fastcall FUN_00528e80(int param_1)
+
+{
+  *(undefined ***)(param_1 + -0x50) = &PTR_FUN_006f81f0;
+  *(undefined ***)(*(int *)(*(int *)(param_1 + -0x4c) + 4) + -0x4c + param_1) = &PTR_LAB_006f81ec;
+  if (*(int *)(param_1 + -0x34) != 0) {
+    thunk_FUN_00419ca3();
+    *(int *)(param_1 + -0x34) = 0;
+  }
+  if (*(int *)(param_1 + -0x10) != 0) {
+    FUN_0059ade0();
+  }
+  FUN_005238d0();
+  return;
+}
+

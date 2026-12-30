@@ -1,0 +1,12 @@
+// FUN_00b7d96c at 00b7d96c
+
+void FUN_00b7d96c(void)
+
+{
+  DAT_00f76924 = FUN_00c61638(0,0x10000,0x1000,4);
+  FUN_00b7d8b0(FUN_00b7d9d6);
+  FUN_00c6163e(DAT_00f76924,0,0x8000);
+  DAT_00f76924 = 0;
+  return;
+}
+

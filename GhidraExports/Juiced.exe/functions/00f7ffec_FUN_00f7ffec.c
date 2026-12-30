@@ -1,0 +1,11 @@
+// FUN_00f7ffec at 00f7ffec
+
+undefined4 FUN_00f7ffec(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_00f8001c(param_1,param_2,param_3,param_4);
+  return uVar1;
+}
+

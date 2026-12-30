@@ -1,0 +1,20 @@
+// __SEH_epilog at 00c5b1d3
+
+/* WARNING: This is an inlined function */
+/* Library Function - Single Match
+    __SEH_epilog
+   
+   Library: Visual Studio */
+
+void __SEH_epilog(void)
+
+{
+  undefined4 *unaff_EBP;
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 unaff_retaddr;
+  
+  *unaff_FS_OFFSET = unaff_EBP[-4];
+  *unaff_EBP = unaff_retaddr;
+  return;
+}
+

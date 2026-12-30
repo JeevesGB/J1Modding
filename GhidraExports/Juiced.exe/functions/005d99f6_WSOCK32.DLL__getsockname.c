@@ -1,0 +1,13 @@
+// WSOCK32.DLL::getsockname at 005d99f6
+
+int getsockname(SOCKET s,sockaddr *name,int *namelen)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x005d99f6. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = getsockname(s,name,namelen);
+  return iVar1;
+}
+

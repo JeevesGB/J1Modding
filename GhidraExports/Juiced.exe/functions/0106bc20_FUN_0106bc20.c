@@ -1,0 +1,97 @@
+// FUN_0106bc20 at 0106bc20
+
+void FUN_0106bc20(void)
+
+{
+  undefined4 *puVar1;
+  HANDLE pvVar2;
+  undefined4 *unaff_ESI;
+  undefined4 *unaff_EDI;
+  
+  FUN_0059acd0();
+  puVar1 = (undefined4 *)unaff_ESI[0x2e];
+  pvVar2 = CreateEventA((LPSECURITY_ATTRIBUTES)0x0,1,0,(LPCSTR)0x0);
+  *puVar1 = pvVar2;
+  unaff_ESI[9] = 0x3f000000;
+  unaff_ESI[0x17] = 0x3f000000;
+  unaff_ESI[0xf] = 0xff808080;
+  unaff_ESI[0x10] = 0;
+  unaff_ESI[10] = 0x3dcccccd;
+  unaff_ESI[0x11] = 0;
+  unaff_ESI[0x12] = 1;
+  unaff_ESI[0x16] = 0;
+  unaff_ESI[0x18] = 0x3f800000;
+  unaff_ESI[0x1d] = 0;
+  unaff_ESI[0x1e] = 0;
+  unaff_ESI[0x1f] = 0;
+  unaff_ESI[0x20] = 0;
+  unaff_ESI[0x21] = 0;
+  SetEvent(*(HANDLE *)unaff_ESI[0x2e]);
+  *(undefined1 *)(unaff_ESI + 1) = *(undefined1 *)(unaff_EDI + 1);
+  *(undefined1 *)((int)unaff_ESI + 5) = *(undefined1 *)((int)unaff_EDI + 5);
+  *(undefined1 *)((int)unaff_ESI + 6) = *(undefined1 *)((int)unaff_EDI + 6);
+  *(undefined1 *)((int)unaff_ESI + 7) = *(undefined1 *)((int)unaff_EDI + 7);
+  *(undefined1 *)(unaff_ESI + 2) = *(undefined1 *)(unaff_EDI + 2);
+  *(undefined1 *)((int)unaff_ESI + 9) = *(undefined1 *)((int)unaff_EDI + 9);
+  *(undefined1 *)((int)unaff_ESI + 10) = *(undefined1 *)((int)unaff_EDI + 10);
+  *(undefined1 *)((int)unaff_ESI + 0xb) = *(undefined1 *)((int)unaff_EDI + 0xb);
+  *(undefined1 *)(unaff_ESI + 3) = *(undefined1 *)(unaff_EDI + 3);
+  *(undefined1 *)((int)unaff_ESI + 0xd) = *(undefined1 *)((int)unaff_EDI + 0xd);
+  *(undefined1 *)((int)unaff_ESI + 0xe) = *(undefined1 *)((int)unaff_EDI + 0xe);
+  *(undefined1 *)((int)unaff_ESI + 0xf) = *(undefined1 *)((int)unaff_EDI + 0xf);
+  *(undefined1 *)(unaff_ESI + 4) = *(undefined1 *)(unaff_EDI + 4);
+  *(undefined1 *)((int)unaff_ESI + 0x11) = *(undefined1 *)((int)unaff_EDI + 0x11);
+  *(undefined1 *)((int)unaff_ESI + 0x12) = *(undefined1 *)((int)unaff_EDI + 0x12);
+  *(undefined1 *)((int)unaff_ESI + 0x13) = *(undefined1 *)((int)unaff_EDI + 0x13);
+  *(undefined1 *)(unaff_ESI + 5) = *(undefined1 *)(unaff_EDI + 5);
+  *(undefined1 *)((int)unaff_ESI + 0x15) = *(undefined1 *)((int)unaff_EDI + 0x15);
+  *(undefined1 *)((int)unaff_ESI + 0x16) = *(undefined1 *)((int)unaff_EDI + 0x16);
+  *(undefined1 *)((int)unaff_ESI + 0x17) = *(undefined1 *)((int)unaff_EDI + 0x17);
+  unaff_ESI[6] = unaff_EDI[6];
+  unaff_ESI[7] = unaff_EDI[7];
+  unaff_ESI[8] = unaff_EDI[8];
+  unaff_ESI[0xb] = unaff_EDI[0xb];
+  unaff_ESI[0xc] = unaff_EDI[0xc];
+  unaff_ESI[0xd] = unaff_EDI[0xd];
+  unaff_ESI[0xe] = unaff_EDI[0xe];
+  unaff_ESI[0x13] = unaff_EDI[0x13];
+  unaff_ESI[0xf] = unaff_EDI[0xf];
+  unaff_ESI[0x10] = unaff_EDI[0x10];
+  unaff_ESI[9] = unaff_EDI[9];
+  unaff_ESI[10] = unaff_EDI[10];
+  unaff_ESI[0x16] = unaff_EDI[0x16];
+  unaff_ESI[0x11] = unaff_EDI[0x11];
+  unaff_ESI[0x12] = unaff_EDI[0x12];
+  unaff_ESI[0x17] = unaff_EDI[0x17];
+  unaff_ESI[0x18] = unaff_EDI[0x18];
+  unaff_ESI[0x19] = unaff_EDI[0x19];
+  unaff_ESI[0x1a] = unaff_EDI[0x1a];
+  unaff_ESI[0x1b] = unaff_EDI[0x1b];
+  unaff_ESI[0x1c] = unaff_EDI[0x1c];
+  *unaff_ESI = *unaff_EDI;
+  unaff_ESI[0x2d] = 0;
+  unaff_ESI[0x14] = unaff_EDI[0x14];
+  unaff_ESI[0x15] = unaff_EDI[0x15];
+  unaff_ESI[0x1d] = unaff_EDI[0x1d];
+  unaff_ESI[0x1e] = unaff_EDI[0x1e];
+  unaff_ESI[0x1f] = unaff_EDI[0x1f];
+  unaff_ESI[0x20] = unaff_EDI[0x20];
+  unaff_ESI[0x21] = unaff_EDI[0x21];
+  unaff_ESI[0x22] = unaff_EDI[0x22];
+  unaff_ESI[0x23] = unaff_EDI[0x23];
+  unaff_ESI[0x24] = unaff_EDI[0x24];
+  unaff_ESI[0x25] = unaff_EDI[0x25];
+  *(undefined2 *)(unaff_ESI + 0x26) = *(undefined2 *)(unaff_EDI + 0x26);
+  *(undefined2 *)((int)unaff_ESI + 0x9a) = *(undefined2 *)((int)unaff_EDI + 0x9a);
+  *(undefined2 *)(unaff_ESI + 0x27) = *(undefined2 *)(unaff_EDI + 0x27);
+  *(undefined2 *)((int)unaff_ESI + 0x9e) = *(undefined2 *)((int)unaff_EDI + 0x9e);
+  *(undefined2 *)(unaff_ESI + 0x28) = *(undefined2 *)(unaff_EDI + 0x28);
+  *(undefined2 *)((int)unaff_ESI + 0xa2) = *(undefined2 *)((int)unaff_EDI + 0xa2);
+  *(undefined2 *)(unaff_ESI + 0x29) = *(undefined2 *)(unaff_EDI + 0x29);
+  *(undefined2 *)((int)unaff_ESI + 0xa6) = *(undefined2 *)((int)unaff_EDI + 0xa6);
+  unaff_ESI[0x2a] = unaff_EDI[0x2a];
+  unaff_ESI[0x2b] = unaff_EDI[0x2b];
+  unaff_ESI[0x2c] = unaff_EDI[0x2c];
+  return;
+}
+

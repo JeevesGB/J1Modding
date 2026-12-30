@@ -1,0 +1,23 @@
+// FUN_0050354c at 0050354c
+
+undefined4 FUN_0050354c(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int unaff_EBX;
+  undefined4 *unaff_ESI;
+  
+  if (unaff_ESI != *(undefined4 **)(unaff_EBX + 0x8c)) {
+    do {
+      uVar1 = *unaff_ESI;
+      iVar2 = FUN_005cbe06();
+      if (iVar2 == 0) {
+        return uVar1;
+      }
+      unaff_ESI = unaff_ESI + 1;
+    } while (unaff_ESI != *(undefined4 **)(unaff_EBX + 0x8c));
+  }
+  return 0;
+}
+

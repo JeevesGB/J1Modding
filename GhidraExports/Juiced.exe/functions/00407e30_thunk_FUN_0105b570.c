@@ -1,0 +1,16 @@
+// thunk_FUN_0105b570 at 00407e30
+
+void __fastcall thunk_FUN_0105b570(int param_1)
+
+{
+  int iVar1;
+  undefined4 *in_EAX;
+  
+  iVar1 = *(int *)(param_1 + 0x168);
+  *in_EAX = *(undefined4 *)(iVar1 + 0x178);
+  in_EAX[1] = *(undefined4 *)(iVar1 + 0x17c);
+  in_EAX[2] = *(undefined4 *)(iVar1 + 0x180);
+  in_EAX[3] = *(undefined4 *)(iVar1 + 0x184);
+  return;
+}
+

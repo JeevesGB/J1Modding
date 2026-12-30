@@ -1,0 +1,35 @@
+// FUN_0064baba at 0064baba
+
+undefined4 * __fastcall FUN_0064baba(undefined4 *param_1)
+
+{
+  FUN_0064ae35();
+  param_1[0x30] = 0;
+  param_1[0x31] = 0;
+  param_1[0x32] = 0;
+  param_1[0x33] = 0;
+  param_1[0x34] = 0;
+  param_1[0x38] = 0;
+  param_1[0x36] = 0;
+  param_1[0x37] = 0;
+  param_1[0x1d] = 0xffffffff;
+  param_1[0x1e] = 0xffffffff;
+  param_1[0x1f] = 0xffffffff;
+  param_1[0x20] = 0xffffffff;
+  param_1[0x21] = 0xffffffff;
+  param_1[0x22] = 0xffffffff;
+  param_1[0x23] = 0xffffffff;
+  param_1[0x24] = 0xffffffff;
+  param_1[0x25] = 0xffffffff;
+  param_1[0x26] = 0xffffffff;
+  param_1[0x27] = 0xffffffff;
+  param_1[0x28] = 0xffffffff;
+  param_1[0x2a] = 0xffffffff;
+  param_1[0x2b] = 0xffffffff;
+  param_1[0x2c] = 0xffffffff;
+  param_1[0x2d] = 0xffffffff;
+  param_1[0x2e] = 0xffffffff;
+  *param_1 = &PTR_FUN_006e020c;
+  return param_1;
+}
+

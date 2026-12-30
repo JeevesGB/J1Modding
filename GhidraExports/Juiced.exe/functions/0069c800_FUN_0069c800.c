@@ -1,0 +1,75 @@
+// FUN_0069c800 at 0069c800
+
+int FUN_0069c800(int param_1,int param_2)
+
+{
+  int iVar1;
+  code *pcVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  int iVar7;
+  int local_1c;
+  int local_18;
+  uint local_14;
+  undefined4 *local_10;
+  int local_c;
+  uint local_8;
+  
+  iVar4 = *(int *)(param_1 + 0x1b0);
+  iVar1 = *(int *)(param_1 + 0x144);
+  while ((*(int *)(param_1 + 0x94) < *(int *)(param_1 + 0x9c) ||
+         ((*(int *)(param_1 + 0x94) == *(int *)(param_1 + 0x9c) &&
+          (*(uint *)(param_1 + 0x98) <= *(uint *)(param_1 + 0xa0)))))) {
+    iVar3 = (*(code *)**(undefined4 **)(param_1 + 0x1b8))(param_1);
+    if (iVar3 == 0) {
+      return 0;
+    }
+  }
+  iVar3 = *(int *)(param_1 + 0xdc);
+  local_1c = 0;
+  if (0 < *(int *)(param_1 + 0x24)) {
+    local_10 = (undefined4 *)(iVar4 + 0x48);
+    do {
+      if (*(int *)(iVar3 + 0x30) != 0) {
+        iVar4 = (**(code **)(*(int *)(param_1 + 4) + 0x20))
+                          (param_1,*local_10,*(int *)(param_1 + 0xa0) * *(int *)(iVar3 + 0xc),
+                           *(int *)(iVar3 + 0xc),0);
+        if ((*(uint *)(param_1 + 0xa0) < iVar1 - 1U) ||
+           (local_8 = *(uint *)(iVar3 + 0x20) % *(uint *)(iVar3 + 0xc), local_8 == 0)) {
+          local_8 = *(uint *)(iVar3 + 0xc);
+        }
+        pcVar2 = *(code **)(*(int *)(param_1 + 0x1c4) + 4 + local_1c * 4);
+        local_c = *(int *)(param_2 + local_1c * 4);
+        local_18 = 0;
+        if (0 < (int)local_8) {
+          uVar6 = *(uint *)(iVar3 + 0x1c);
+          do {
+            iVar5 = *(int *)(iVar4 + local_18 * 4);
+            iVar7 = 0;
+            local_14 = 0;
+            if (uVar6 != 0) {
+              do {
+                (*pcVar2)(param_1,iVar3,iVar5,local_c,iVar7);
+                uVar6 = *(uint *)(iVar3 + 0x1c);
+                iVar7 = iVar7 + *(int *)(iVar3 + 0x24);
+                iVar5 = iVar5 + 0x80;
+                local_14 = local_14 + 1;
+              } while (local_14 < uVar6);
+            }
+            local_c = local_c + *(int *)(iVar3 + 0x24) * 4;
+            local_18 = local_18 + 1;
+          } while (local_18 < (int)local_8);
+        }
+      }
+      local_1c = local_1c + 1;
+      local_10 = local_10 + 1;
+      iVar3 = iVar3 + 0x54;
+    } while (local_1c < *(int *)(param_1 + 0x24));
+  }
+  uVar6 = *(int *)(param_1 + 0xa0) + 1;
+  *(uint *)(param_1 + 0xa0) = uVar6;
+  return 4 - (uint)(uVar6 < *(uint *)(param_1 + 0x144));
+}
+

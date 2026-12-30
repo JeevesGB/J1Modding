@@ -1,0 +1,23 @@
+// FUN_00f56e3c at 00f56e3c
+
+undefined4 * __fastcall FUN_00f56e3c(undefined4 *param_1)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 local_10;
+  undefined4 uStack_c;
+  undefined4 local_8;
+  
+  local_8 = 0xffffffff;
+  uStack_c = 0x41cae8;
+  local_10 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &local_10;
+  FUN_00f54a2c();
+  local_8 = 0;
+  *param_1 = FUN_0041e1a0;
+  FUN_00f56b1c();
+  param_1[0x4c] = 0;
+  *unaff_FS_OFFSET = local_10;
+  return param_1;
+}
+
