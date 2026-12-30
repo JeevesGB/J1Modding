@@ -1,6 +1,27 @@
+# Shortcuts // Save files are located in AppData/Roaming/THQ/Juiced/SAVE/
+SAVE - Shortcut.lnk 
 Juiced 1 - Shortcut.lnk
-Exports/
-GameData/
-#GhidraExports/Juiced.exe/
-#GhidraExports/JuicedConfig.exe/
-Prototypes/
+
+# Files exported via J1 Editor
+Exports/ui.dat/
+Exports/cars/
+Exports/scripts.dat/
+
+
+# Game Data 
+GameData/cars/
+GameData/carmesh.dat
+GameData/carmodels.dat 
+GameData/cartextures.dat 
+GameData/mesh.dat 
+GameData/models.dat 
+GameData/replay.dat 
+GameData/scripts.dat 
+GameData/steering.dat 
+GameData/textures.dat 
+GameData/ui.dat 
+
+# Prototypes for PS2
+Prototypes/Jul-28-2004-PS2-Proto/
+Prototypes/Jun-11-2004-PS2-Proto/
+Prototypes/Mar-28-2005-PS2-Proto/
