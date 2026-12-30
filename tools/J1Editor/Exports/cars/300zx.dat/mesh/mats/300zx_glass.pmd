@@ -1,9 +1,0 @@
-Material Program = Car Glass
-Side Fresnel = 0.286713
-Front Fresnel = 0.000000
-Base Opacity = 0.000000
-Start Fade = 0.000000
-End Fade = 3000.000000
-Colour = 0 0 0
-Texture = X:\data\cars\300ZX\textures\300zx_body.ptd
-Scratch = X:\data\cars\300ZX\textures\300zx_SCRATCHED.ptd

@@ -1,4 +1,3 @@
-"""Themes: a base Qt style, a palette, a font and a .qss file from the themes folder."""
 import os
 
 from PyQt6.QtCore import QSettings
@@ -15,7 +14,7 @@ THEMES = {
 }
 
 def saved():
-    name = QSettings("JFSStudio", "JFSStudio").value("theme", DEFAULT)
+    name = QSettings("J1 Editor", "J1 Editor").value("theme", DEFAULT)
     return name if name in THEMES else DEFAULT
 
 def apply(name, remember=False):
@@ -23,7 +22,7 @@ def apply(name, remember=False):
     if app.property("systemFont") is None: app.setProperty("systemFont", app.font())
     _, base, family, window, button, highlight, disabled, sheet = THEMES[name]
     app.setStyleSheet(""); app.setStyle(base)
-    p, R = QPalette(QColor(button), QColor(window)), QPalette.ColorRole    # the constructor derives the bevel colours
+    p, R = QPalette(QColor(button), QColor(window)), QPalette.ColorRole   
     for role, c in ((R.Window, window), (R.Button, button), (R.WindowText, "#000000"), (R.Text, "#000000"),
                     (R.ButtonText, "#000000"), (R.Base, "#ffffff"), (R.AlternateBase, "#ffffff" if family else "#f7f8fa"),
                     (R.Highlight, highlight), (R.HighlightedText, "#ffffff"), (R.PlaceholderText, "#6b6b6b"),
@@ -32,7 +31,7 @@ def apply(name, remember=False):
     for role in (R.WindowText, R.Text, R.ButtonText):
         p.setColor(QPalette.ColorGroup.Disabled, role, QColor(disabled))
     app.setPalette(p)
-    font = QFont(app.property("systemFont"))    # set here, not in the .qss, so editor zoom keeps working
+    font = QFont(app.property("systemFont"))    
     if family: font.setFamilies([family, "Tahoma", "Arial"]); font.setPointSize(8)
     app.setFont(font)
     if sheet:

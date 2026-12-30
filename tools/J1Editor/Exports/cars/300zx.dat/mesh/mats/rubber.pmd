@@ -1,7 +1,0 @@
-Material Program = Specular Opaque
-Shininess = 22.500000
-Specular Colour = 196 196 196
-Specular Highlight = 204.000000
-Double-sided = FALSE
-Z-Bias = 0.000000
-Opaque Texture = X:\data\cars\350z\textures\RUBBER.ptd

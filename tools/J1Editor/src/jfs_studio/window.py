@@ -1,4 +1,3 @@
-"""The main window."""
 import os
 
 from PyQt6.QtCore import Qt, QTimer
@@ -48,7 +47,7 @@ class Main(QMainWindow):
                 if on_toolbar: bar.addAction(a)
                 self.actions_by_name[label] = a
         self.actions_by_name["Word Wrap"].setCheckable(True)
-        themes = m.addMenu("Theme"); group = QActionGroup(self)    # m is still the View menu
+        themes = m.addMenu("Theme"); group = QActionGroup(self)    
         for key, (label, *_) in theme.THEMES.items():
             a = QAction(label, self, checkable=True); a.setChecked(key == theme.saved())
             a.triggered.connect(lambda _, key=key: self.safe(lambda: self.set_theme(key))); group.addAction(a); themes.addAction(a)
@@ -157,7 +156,7 @@ class Main(QMainWindow):
     def load_archive(self, p):
         if not self.ask_unsaved(self.dirty()): return
         is_dat = p.lower().endswith(".dat")
-        # Prefer the Juiced 1 name list we shipped when opening a .dat
+        # Prefer the Juiced 1 name list
         candidates = []
         if is_dat:
             candidates.append(os.path.join(os.path.dirname(__file__), "..", "..", "Juiced1_FileNames.list"))

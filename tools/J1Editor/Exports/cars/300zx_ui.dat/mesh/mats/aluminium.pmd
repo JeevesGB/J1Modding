@@ -1,7 +1,0 @@
-Material Program = Specular Opaque
-Shininess = 65.000000
-Specular Colour = 255 255 255
-Specular Highlight = 255.000000
-Double-sided = FALSE
-Z-Bias = 0.000000
-Opaque Texture = X:\data\cars\350z\textures\aluminium.ptd
