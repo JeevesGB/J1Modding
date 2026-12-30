@@ -23,7 +23,7 @@ KINDS = {"script": "Script", "text": "Text", "utf16": "UTF-16", "utf16bom": "UTF
 class Main(QMainWindow):
     def __init__(self):
         super().__init__(); self.src = None; self.names = builtin_names()
-        self.setWindowTitle("JFS Studio"); self.resize(1280, 800)
+        self.setWindowTitle("J1 Editor"); self.resize(1280, 800)
         self.font_size, self.wrap, self.actions_by_name = 11, False, {}
         bar = self.addToolBar("Main"); bar.setMovable(False)
         std = QKeySequence.StandardKey
@@ -74,7 +74,7 @@ class Main(QMainWindow):
 
     def safe(self, fn):
         try: fn()
-        except Exception as e: QMessageBox.critical(self, "JFS Studio", str(e))
+        except Exception as e: QMessageBox.critical(self, "J1 Editor", str(e))
     def editor(self): return self.tabs.currentWidget()
     def dirty(self): return [self.tabs.widget(i) for i in range(self.tabs.count()) if self.tabs.widget(i).document().isModified()]
     def ask_unsaved(self, editors):
