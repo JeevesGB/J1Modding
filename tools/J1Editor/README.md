@@ -1,4 +1,4 @@
-# JFS Studio (with Juiced 1 DAT support)
+# J1 Editor
 
 An archive browser and script editor originally for the `.jfs` files used by **Juiced 2**,  
 now also able to open **Juiced 1** `.dat` archives.
