@@ -1,0 +1,375 @@
+Address        Length   Type                   String
+----------------------------------------------------------------------------------------------------
+0040004d       44       ASCII (undefined)      !This program cannot be run in DOS mode.\r\r\n$
+00400118       4        ASCII (undefined)      Cg^B
+0040022f       7        ASCII (undefined)      `.rdata
+00400257       6        ASCII (undefined)      @.data
+004011e4       5        ASCII (undefined)      t$,Vj
+0040158d       5        ASCII (undefined)      L$$Qj
+00402355       4        ASCII (undefined)      D$0o
+0040276b       5        ASCII (undefined)      L$hQj
+0040285e       4        ASCII (undefined)      D$< 
+004028db       5        ASCII (undefined)      L$,Qj
+004028f9       5        ASCII (undefined)      L$4Qj
+0040291f       5        ASCII (undefined)      L$(Qj
+0040293d       5        ASCII (undefined)      L$@Qj
+0040295b       5        ASCII (undefined)      L$HQj
+004029c8       5        ASCII (undefined)      T$<Rj
+004029ee       5        ASCII (undefined)      T$PRj
+00402a50       5        ASCII (undefined)      t$hVj
+00402a95       4        ASCII (undefined)      T$@j
+00402ad8       5        ASCII (undefined)      T$0Rj
+00402b08       5        ASCII (undefined)      D$$Pj
+00402b8c       5        ASCII (undefined)      L$8Qj
+00402bbb       5        ASCII (undefined)      T$ Rj
+00402d6a       5        ASCII (undefined)      T$LRj
+00402dcf       5        ASCII (undefined)      D$LPj
+004044d9       5        ASCII (undefined)      t$dSj
+00404ce7       5        ASCII (undefined)      T$hRj
+00405021       5        ASCII (undefined)      L$hQj
+00405098       4        ASCII (undefined)      l$8j
+004052c7       4        ASCII (undefined)      T$`j
+004056d1       4        ASCII (undefined)      D$,$
+004056d9       4        ASCII (undefined)      D$4@
+0040625f       5        ASCII (undefined)      SVWUj
+00406267       4        ASCII (undefined)      htb@
+004062a8       4        ASCII (undefined)      h|b@
+004073c1       4        ASCII (undefined)      hss@
+0040930e       4        ASCII (undefined)      R95,
+00409712       4        ASCII (undefined)      uiSj
+0040ae0f       4        ASCII (undefined)      FVSj
+0040c194       4        ASCII (undefined)      Cg^B
+0040c1ac       7        ASCII                  Adapter
+0040c1b4       19       ASCII                  Software\THQ\Juiced
+0040c1c8       8        ASCII                  language
+0040c1d4       13       ASCII                  Juiced Config
+0040c1e8       7        ASCII                  AppMenu
+0040c1f4       7        ASCII                  AppIcon
+0040c1fc       8        ASCII                  game.ico
+0040c208       22       Unicode                szDirectXVersionLetter
+0040c238       21       Unicode                dwDirectXVersionMinor
+0040c264       21       Unicode                dwDirectXVersionMajor
+0040c290       17       Unicode                DxDiag_SystemInfo
+0040c2b4       9        ASCII                  threading
+0040c2c0       9        ASCII                  MultiTurn
+0040c2cc       10       ASCII                  widescreen
+0040c2d8       10       ASCII                  audioflags
+0040c2e4       8        ASCII                  Windowed
+0040c2f0       7        ASCII                  Shaders
+0040c2f8       12       ASCII                  Antialiasing
+0040c308       8        ASCII                  RezDepth
+0040c314       9        ASCII                  RezHeight
+0040c320       8        ASCII                  RezWidth
+0040c32c       14       ASCII                  g_iShaders %x\n
+0040c33c       18       ASCII                  vector<T> too long
+0040c350       27       ASCII                  invalid map/set<T> iterator
+0040c36c       19       ASCII                  map/set<T> too long
+0040c380       12       ASCII                  %dx%d %d-bit
+0040c390       6        ASCII                  Juiced
+0040c398       21       ASCII                  EAXDirectSoundCreate8
+0040c3b0       7        ASCII                  eax.dll
+0040c440       17       ASCII                  Unknown exception
+0040c46c       36       ASCII                  Microsoft Visual C++ Runtime Library
+0040c494       9        ASCII                  Program: 
+0040c4a8       22       ASCII                  <program name unknown>
+0040c4c0       159      ASCII                  A buffer overrun has been detected which has corrupted the program's\ninternal state.  The program cannot safely continue execution and must\nnow be terminated.\n
+0040c560       24       ASCII                  Buffer overrun detected!
+0040c580       176      ASCII                  A security error of unknown cause has been detected which has\ncorrupted the program's internal state.  The program cannot safely\ncontinue execution and must now be terminated.\n
+0040c634       34       ASCII                  Unknown security failure detected!
+0040c6a1       6        ASCII (undefined)      `h````
+0040c6c6       5        Unicode                null)
+0040c6d4       6        ASCII                  (null)
+0040c74c       14       ASCII                  CorExitProcess
+0040c75c       11       ASCII                  mscoree.dll
+0040c768       14       ASCII                  runtime error 
+0040c77c       13       ASCII                  TLOSS error\r\n
+0040c78c       12       ASCII                  SING error\r\n
+0040c79c       14       ASCII                  DOMAIN error\r\n
+0040c7b0       161      ASCII                  R6029\r\n- This application cannot run using the active version of the Microsoft .NET Runtime\nPlease contact the application's support team for more information.\r\n
+0040c854       36       ASCII                  R6028\r\n- unable to initialize heap\r\n
+0040c87c       52       ASCII                  R6027\r\n- not enough space for lowio initialization\r\n
+0040c8b4       52       ASCII                  R6026\r\n- not enough space for stdio initialization\r\n
+0040c8ec       37       ASCII                  R6025\r\n- pure virtual function call\r\n
+0040c914       52       ASCII                  R6024\r\n- not enough space for _onexit/atexit table\r\n
+0040c94c       40       ASCII                  R6019\r\n- unable to open console device\r\n
+0040c978       32       ASCII                  R6018\r\n- unexpected heap error\r\n
+0040c99c       44       ASCII                  R6017\r\n- unexpected multithread lock error\r\n
+0040c9cc       43       ASCII                  R6016\r\n- not enough space for thread data\r\n
+0040c9f8       149      ASCII                  \r\nThis application has requested the Runtime to terminate it in an unusual way.\nPlease contact the application's support team for more information.\r\n
+0040ca90       43       ASCII                  R6009\r\n- not enough space for environment\r\n
+0040cabc       41       ASCII                  R6008\r\n- not enough space for arguments\r\n
+0040cae8       36       ASCII                  R6002\r\n- floating point not loaded\r\n
+0040cb10       25       ASCII                  Runtime Error!\n\nProgram: 
+0040cb4c       23       ASCII                  GetProcessWindowStation
+0040cb64       25       ASCII                  GetUserObjectInformationA
+0040cb80       18       ASCII                  GetLastActivePopup
+0040cb94       15       ASCII                  GetActiveWindow
+0040cba4       11       ASCII                  MessageBoxA
+0040cbb0       10       ASCII                  user32.dll
+0040d130       23       ASCII                  invalid string position
+0040d148       15       ASCII                  string too long
+0040d161       5        ASCII                  :DEST
+0040d171       5        ASCII                  :DEST
+0040d3b8       54       ASCII (undefined)      d:\src\gameTools\JuicedConfig\Release\JuicedConfig.pdb
+0040da22       15       ASCII                  Direct3DCreate9
+0040da32       8        ASCII                  d3d9.dll
+0040da3e       20       ASCII                  InitCommonControlsEx
+0040da54       12       ASCII                  COMCTL32.dll
+0040da64       18       ASCII                  OutputDebugStringA
+0040da7a       22       ASCII                  GetProcessAffinityMask
+0040da94       17       ASCII                  GetCurrentProcess
+0040daa8       20       ASCII                  GetUserDefaultLangID
+0040dac0       19       ASCII                  WideCharToMultiByte
+0040dad6       14       ASCII                  GetProcAddress
+0040dae8       12       ASCII                  LoadLibraryA
+0040daf6       12       ASCII                  KERNEL32.dll
+0040db06       12       ASCII                  SendMessageA
+0040db16       10       ASCII                  GetDlgItem
+0040db24       11       ASCII                  LoadStringA
+0040db32       16       ASCII                  GetDesktopWindow
+0040db46       11       ASCII                  MessageBoxA
+0040db54       12       ASCII                  EnableWindow
+0040db64       14       ASCII                  RegisterClassA
+0040db76       12       ASCII                  UpdateWindow
+0040db86       10       ASCII                  ShowWindow
+0040db94       8        ASCII                  SetFocus
+0040dba0       11       ASCII                  FindWindowA
+0040dbae       11       ASCII                  LoadCursorA
+0040dbbc       9        ASCII                  LoadIconA
+0040dbc8       10       ASCII                  LoadImageA
+0040dbd6       16       ASCII                  UnregisterClassA
+0040dbea       9        ASCII                  EndDialog
+0040dbf6       15       ASCII                  DialogBoxParamA
+0040dc06       10       ASCII                  USER32.dll
+0040dc14       14       ASCII                  GetStockObject
+0040dc24       9        ASCII                  GDI32.dll
+0040dc30       11       ASCII                  RegCloseKey
+0040dc3e       16       ASCII                  RegQueryValueExA
+0040dc52       15       ASCII                  RegCreateKeyExA
+0040dc64       14       ASCII                  RegSetValueExA
+0040dc74       12       ASCII                  ADVAPI32.dll
+0040dc84       14       ASCII                  CoUninitialize
+0040dc96       16       ASCII                  CoCreateInstance
+0040dcaa       12       ASCII                  CoInitialize
+0040dcb8       9        ASCII                  ole32.dll
+0040dcc2       12       ASCII                  OLEAUT32.dll
+0040dcd2       11       ASCII                  ExitProcess
+0040dce0       14       ASCII                  RaiseException
+0040dcf2       9        ASCII                  RtlUnwind
+0040dcfe       16       ASCII                  GetModuleHandleA
+0040dd12       15       ASCII                  GetStartupInfoA
+0040dd24       15       ASCII                  GetCommandLineA
+0040dd36       13       ASCII                  GetVersionExA
+0040dd46       23       ASCII                  QueryPerformanceCounter
+0040dd60       12       ASCII                  GetTickCount
+0040dd70       18       ASCII                  GetCurrentThreadId
+0040dd86       19       ASCII                  GetCurrentProcessId
+0040dd9c       23       ASCII                  GetSystemTimeAsFileTime
+0040ddb6       18       ASCII                  GetModuleFileNameA
+0040ddcc       8        ASCII                  HeapFree
+0040ddd8       9        ASCII                  HeapAlloc
+0040dde4       27       ASCII                  SetUnhandledExceptionFilter
+0040de02       16       ASCII                  TerminateProcess
+0040de16       9        ASCII                  WriteFile
+0040de22       12       ASCII                  GetStdHandle
+0040de32       24       ASCII                  UnhandledExceptionFilter
+0040de4e       23       ASCII                  FreeEnvironmentStringsA
+0040de68       21       ASCII                  GetEnvironmentStrings
+0040de80       23       ASCII                  FreeEnvironmentStringsW
+0040de9a       12       ASCII                  GetLastError
+0040deaa       22       ASCII                  GetEnvironmentStringsW
+0040dec4       14       ASCII                  SetHandleCount
+0040ded6       11       ASCII                  GetFileType
+0040dee4       11       ASCII                  HeapDestroy
+0040def2       10       ASCII                  HeapCreate
+0040df00       11       ASCII                  VirtualFree
+0040df0e       19       ASCII                  InterlockedExchange
+0040df24       12       ASCII                  VirtualQuery
+0040df34       14       ASCII                  SetFilePointer
+0040df46       12       ASCII                  VirtualAlloc
+0040df56       11       ASCII                  HeapReAlloc
+0040df64       13       ASCII                  IsBadWritePtr
+0040df74       12       ASCII                  IsBadReadPtr
+0040df84       12       ASCII                  IsBadCodePtr
+0040df94       6        ASCII                  GetACP
+0040df9e       8        ASCII                  GetOEMCP
+0040dfaa       9        ASCII                  GetCPInfo
+0040dfb6       12       ASCII                  SetStdHandle
+0040dfc6       8        ASCII                  HeapSize
+0040dfd2       12       ASCII                  LCMapStringA
+0040dfe2       19       ASCII                  MultiByteToWideChar
+0040dff8       12       ASCII                  LCMapStringW
+0040e008       14       ASCII                  GetStringTypeA
+0040e01a       14       ASCII                  GetStringTypeW
+0040e02c       16       ASCII                  FlushFileBuffers
+0040e040       14       ASCII                  GetLocaleInfoA
+0040e052       14       ASCII                  VirtualProtect
+0040e064       13       ASCII                  GetSystemInfo
+0040e074       11       ASCII                  CloseHandle
+0041394c       6        ASCII (undefined)      IIIIII
+00413ddf       7        ASCII (undefined)      IIIIIII
+00413e68       4        ASCII (undefined)      IIII
+00414208       6        ASCII (undefined)      \nIIIII
+0041428e       4        ASCII (undefined)      IIII
+0041430d       12       ASCII (undefined)      \nIIIIIIIIIII
+0041438e       10       ASCII (undefined)      \nIIIIIIIII
+00414412       4        ASCII (undefined)      IIII
+0041448e       5        ASCII (undefined)      IIIII
+00414586       18       ASCII (undefined)      %/7777777777777/%\n
+0041461a       7        ASCII (undefined)      %////&I
+0041470f       5        ASCII (undefined)      %./&I
+00414798       5        ASCII (undefined)      &//&I
+00414801       4        ASCII (undefined)      IIII
+004148a5       4        ASCII (undefined)      IIII
+0041d7f4       5        ASCII (undefined)      \r\r\r\r\r
+0041d803       7        ASCII (undefined)      \r\r\r\r\r\r\r
+0041d854       8        ASCII (undefined)      \r\r\r\r\r\r\r\r
+0041d864       8        ASCII (undefined)      \r\r\r\r\r\r\r\r
+0041d9ce       4        ASCII (undefined)      3330
+0041da7c       4        ASCII (undefined)      wwwp
+0041e4dc       8        Unicode                Settings
+0041e4ee       10       Unicode                Paramètres
+0041e508       12       Unicode                Impostazioni
+0041e522       13       Unicode                Einstellungen
+0041e53e       13       Unicode                Configuración
+0041e55a       15       Unicode                Troubleshooting
+0041e57a       9        Unicode                Dépannage
+0041e58e       20       Unicode                Risoluzione problemi
+0041e5b8       14       Unicode                Fehlerbehebung
+0041e5d6       23       Unicode                Resolución de problemas
+0041e606       7        Unicode                Display
+0041e616       9        Unicode                Affichage
+0041e62a       7        Unicode                Schermo
+0041e63a       7        Unicode                Anzeige
+0041e64a       8        Unicode                Pantalla
+0041e65c       15       Unicode                Display Adapter
+0041e67c       15       Unicode                Carte graphique
+0041e69c       12       Unicode                Scheda video
+0041e6b8       15       Unicode                Anzeige-Adapter
+0041e6d8       21       Unicode                Adaptador de pantalla
+0041e704       12       Unicode                Display Mode
+0041e71e       16       Unicode                Mode d'affichage
+0041e740       24       Unicode                Modalità visualizzazione
+0041e772       13       Unicode                Anzeige-Modus
+0041e78e       16       Unicode                Modo de pantalla
+0041e7b0       12       Unicode                Antialiasing
+0041e7ca       13       Unicode                Anticrénelage
+0041e7e6       12       Unicode                Antialiasing
+0041e800       12       Unicode                Antialiasing
+0041e81a       9        Unicode                Antialias
+0041e82e       16       Unicode                Quality Level %d
+0041e850       19       Unicode                Degré de qualité %d
+0041e878       21       Unicode                Livello di qualità %d
+0041e8a4       17       Unicode                Qualitätsstufe %d
+0041e8c8       19       Unicode                Nivel de calidad %d
+0041e8f0       8        Unicode                Windowed
+0041e902       7        Unicode                Fenêtre
+0041e912       12       Unicode                Con finestra
+0041e92c       7        Unicode                Fenster
+0041e93c       7        Unicode                Ventana
+0041e94c       10       Unicode                Widescreen
+0041e962       11       Unicode                Grand écran
+0041e97a       4        Unicode                16:9
+0041e984       10       Unicode                Widescreen
+0041e99a       13       Unicode                Pantalla 16:9
+0041e9ce       7        Unicode                Aceptar
+0041e9e0       17       Unicode                Reset To Defaults
+0041ea04       19       Unicode                Rétablir par défaut
+0041ea2c       24       Unicode                Impostazioni predefinite
+0041ea5e       13       Unicode                Standardwerte
+0041ea7a       15       Unicode                Predeterminados
+0041ea9a       6        Unicode                Cancel
+0041eaa8       7        Unicode                Annuler
+0041eab8       7        Unicode                Annulla
+0041eac8       9        Unicode                Abbrechen
+0041eadc       8        Unicode                Cancelar
+0041eaee       5        Unicode                Video
+0041eafa       5        Unicode                Vidéo
+0041eb06       5        Unicode                Video
+0041eb12       5        Unicode                Video
+0041eb1e       5        Unicode                Vídeo
+0041eb2a       7        Unicode                Shaders
+0041eb40       7        Unicode                Shaders
+0041eb50       6        Unicode                Shader
+0041eb5e       6        Unicode                Shader
+0041eb6c       9        Unicode                Sombreado
+0041eb80       5        Unicode                Audio
+0041eb8c       5        Unicode                Audio
+0041eb98       5        Unicode                Audio
+0041eba4       5        Unicode                Audio
+0041ebb0       6        Unicode                Sonido
+0041ebbe       6        Unicode                Speech
+0041ebcc       4        Unicode                Voix
+0041ebd6       8        Unicode                Dialoghi
+0041ebe8       7        Unicode                Sprache
+0041ebf8       8        Unicode                Diálogos
+0041ec0a       5        Unicode                Music
+0041ec16       7        Unicode                Musique
+0041ec28       6        Unicode                Musica
+0041ec36       5        Unicode                Musik
+0041ec42       6        Unicode                Música
+0041ec50       15       Unicode                Hardware Mixing
+0041ec70       15       Unicode                Mixage matériel
+0041ec90       21       Unicode                Combinazione Hardware
+0041ecbc       18       Unicode                Hardware als Mixer
+0041ece2       19       Unicode                Mezcla por hardware
+0041ed0a       9        Unicode                All Audio
+0041ed1e       10       Unicode                Tout Audio
+0041ed34       12       Unicode                Attiva audio
+0041ed4e       17       Unicode                Alle Audioptionen
+0041ed72       11       Unicode                Todo sonido
+0041ed8a       10       Unicode                Shader 1.0
+0041eda0       10       Unicode                Shader 1.0
+0041edb6       10       Unicode                Shader 1.0
+0041edd0       10       Unicode                Shader 1.0
+0041ede6       13       Unicode                Sombreado 1.0
+0041ee02       10       Unicode                Shader 2.0
+0041ee18       10       Unicode                Shader 2.0
+0041ee2e       10       Unicode                Shader 2.0
+0041ee44       10       Unicode                Shader 2.0
+0041ee5a       13       Unicode                Sombreado 2.0
+0041ee76       10       Unicode                Shader 3.0
+0041ee8c       12       Unicode                Tous Shaders
+0041eea6       16       Unicode                Tutti gli shader
+0041eec8       11       Unicode                Alle Shader
+0041eee0       16       Unicode                Todos sombreados
+0041ef02       10       Unicode                No Shaders
+0041ef18       34       Unicode                Aucun Shaders, fonction fixe seule
+0041ef5e       14       Unicode                Nessuno shader
+0041ef7c       12       Unicode                Keine Shader
+0041ef98       13       Unicode                Sin sombreado
+0041efb4       58       Unicode                Your selection needs to be validated, press OK to proceed.
+0041f02a       60       Unicode                Votre choix doit être validé, appuyez sur OK pour continuer.
+0041f0a4       62       Unicode                La selezione deve essere convalidata, premi OK per continuare.
+0041f122       38       Unicode                Einstellungen bitte mit OK bestätigen.
+0041f170       65       Unicode                Es necesario validar la selección, pulsar Aceptar para continuar.
+0041f1f4       70       Unicode                Unable to validate your selection. Please select a smaller resolution.
+0041f282       71       Unicode                Impossible de valider le choix. Sélectionnez une résolution inférieure.
+0041f312       71       Unicode                Impossibile convalidare la selezione. Scegli una risoluzione inferiore.
+0041f3a2       58       Unicode                Einstellungen unzulässig. Bitte kleinere Auflösung wählen.
+0041f418       71       Unicode                No se ha podido validar la selección. Seleccionar una resolución menor.
+0041f4a8       42       Unicode                Your selection was validated successfully.
+0041f4fe       25       Unicode                Votre choix a été validé.
+0041f532       33       Unicode                La selezione è stata convalidata.
+0041f576       25       Unicode                Einstellungen übernommen.
+0041f5aa       42       Unicode                La selección se ha validado correctamente.
+0041f600       156      Unicode                You need to install DirectX9.0c runtime or better  on this computer\nin order for Juiced to work. You can download this from\nhttp://www.microsoft.com/directx
+0041f73a       191      Unicode                Il est nécessaire d'installer l'exécutable de DirectX9.0c ou ultérieur sur l'ordinateur\npour que Juiced puisse fonctionner. Vous pourrez le télécharger depuis\nhttp://www.microsoft.com/directx
+0041f8ba       194      Unicode                Devi installare il runtime di DirectX9.0c o versione successiva su questo computer\nper permettere a Juiced di funzionare. Puoi scaricarlo dall'indirizzo Internet\nhttp://www.microsoft.com/directx
+0041fa40       143      Unicode                Auf diesem PC muss DirectX9.0c oder besser installiert sein \ndamit Juiced gespielt werden kann. Bezugsadresse:\nhttp://www.microsoft.com/directx
+0041fb60       152      Unicode                Es necesario instalar DirectX9.0c o superior en este ordenador\n para que Juiced pueda ejecutarse. Se puede descargar en\nhttp://www.microsoft.com/directx
+0041fc92       5        Unicode                Input
+0041fc9e       6        Unicode                Entrée
+0041fcac       5        Unicode                Input
+0041fcb8       7        Unicode                Eingabe
+0041fcc8       7        Unicode                Entrada
+0041fcd8       16       Unicode                Multi-turn wheel
+0041fcfa       22       Unicode                Volant multi-rotations
+0041fd28       23       Unicode                Volante a giro multiplo
+0041fd58       20       Unicode                Volldrehungs-Lenkrad
+0041fd82       17       Unicode                Volante multigiro
+0041fda6       14       Unicode                MultiThreading
+0041fdc8       14       Unicode                MultiThreading
+0041fde6       14       Unicode                MultiThreading
+0041fe04       14       Unicode                MultiThreading
+0041fe22       14       Unicode                MultiThreading
