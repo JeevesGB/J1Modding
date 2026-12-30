@@ -1,0 +1,83 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 6 
+[BeginUI]
+
+	BeginBox FRAME_BG 0.000 0.000 1.000 1.000 
+		 Colour 255 0 0 0
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginText PARA1 0.078 0.148 0.844 0.150 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font Franklin_12 255 255 255 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 2.00 0.00  
+	EndText
+
+	BeginText PARA2 0.078 0.283 0.844 0.150 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font Franklin_12 255 255 255 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 2.00 0.00  
+	EndText
+
+	BeginText PARA3 0.078 0.418 0.844 0.150 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font Franklin_12 255 255 255 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 2.00 0.00  
+	EndText
+
+	BeginText PARA4 0.078 0.553 0.844 0.092 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font Franklin_12 255 255 255 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 2.00 0.00  
+	EndText
+
+	BeginText PARA5 0.078 0.638 0.844 0.126 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font Franklin_12 255 255 255 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 2.00 0.00  
+	EndText
+
+	BeginText PARA6 0.078 0.772 0.844 0.126 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font Franklin_12 255 255 255 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 2.00 0.00  
+	EndText
+
+	BeginBox JUICELOGO 0.078 0.079 0.200 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_legals_juice
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 2.00 0.00  
+	EndBox
+
+	BeginBox THQ 0.719 0.077 0.200 0.067 
+		 Colour 255 255 255 255
+		 Texture thq_logo
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 2.00 0.00  
+	EndBox
+
+[EndUI]

@@ -1,0 +1,524 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 34 
+[BeginUI]
+
+	BeginBox BOX1 0.081 0.129 0.453 0.121 
+		 VertexColour TOPLEFT 220 0 120 0
+		 VertexColour TOPRIGHT 180 0 0 120
+		 VertexColour BOTLEFT 180 0 120 0
+		 VertexColour BOTRIGHT 180 0 0 120
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	BeginBox BOX2 0.080 0.263 0.453 0.260 
+		 VertexColour TOPLEFT 220 0 120 0
+		 VertexColour TOPRIGHT 220 0 0 120
+		 VertexColour BOTLEFT 220 0 120 0
+		 VertexColour BOTRIGHT 220 0 0 120
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox BOX3 0.080 0.538 0.453 0.333 
+		 VertexColour TOPLEFT 220 0 120 0
+		 VertexColour TOPRIGHT 220 0 0 120
+		 VertexColour BOTLEFT 220 0 120 0
+		 VertexColour BOTRIGHT 220 0 0 120
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox BOX4 0.544 0.129 0.392 0.734 
+		 VertexColour TOPLEFT 220 0 0 120
+		 VertexColour TOPRIGHT 220 0 120 0
+		 VertexColour BOTLEFT 220 0 0 120
+		 VertexColour BOTRIGHT 220 0 120 0
+		 Transition FADEIN 0.40 0.60  
+	EndBox
+
+	BeginMenu BACKMENU 0.078 0.263 0.453 0.260 
+		 Colour 0 0 0 0
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 AddTexturedItem ""  ui_pan5_green -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_green -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_green -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_green -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_green -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_green -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_green -1 0.00 none -1 ADDITIVE
+		 Transition FADEIN 0.40 0.40  
+	EndMenu
+
+	BeginBox FRAME_CORNER_BLUETOP 0.001 0.862 0.499 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_green_pan2
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.498 0.862 0.501 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_green_pan1
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox TRIBAL02 0.202 0.739 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox BLUEBOX2 0.870 0.856 0.127 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox BLUEBOX 0.356 0.856 0.522 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.672 0.856 0.325 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox ICON_INDUCTION 0.550 0.167 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_airfilter_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox ICON_SUSPENSION 0.550 0.260 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_suspension_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox ICON_EXHAUST 0.550 0.354 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_backbox_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox ICON_BRAKES 0.550 0.448 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_brake_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox ICON_TYRES 0.550 0.542 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_tyre_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox ICON_TURBO 0.550 0.635 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_turbo_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox ICON_NOS 0.550 0.729 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_nitro_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox LOGO_TURBO 0.742 0.663 0.188 0.075 
+		 Colour 255 255 255 255
+		 Texture ui_garrett_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox LOGO_TYRES 0.742 0.569 0.188 0.075 
+		 Colour 255 255 255 255
+		 Texture ui_borla_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox LOGO_INDUCTION 0.742 0.194 0.188 0.075 
+		 Colour 255 255 255 255
+		 Texture ui_injen_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox LOGO_SUSPENSION 0.742 0.288 0.188 0.075 
+		 Colour 255 255 255 255
+		 Texture ui_spax_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox LOGO_BRAKES 0.742 0.476 0.188 0.075 
+		 Colour 255 255 255 255
+		 Texture ui_ferodo_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox LOGO_EXHAUST 0.742 0.382 0.188 0.075 
+		 Colour 255 255 255 255
+		 Texture ui_rage_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox LOGO_NOS 0.742 0.757 0.188 0.075 
+		 Colour 255 255 255 255
+		 Texture ui_koni_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginMenu MENU 0.078 0.262 0.453 0.260 
+		 Colour 0 0 0 0
+		 Font goodtime12_outline 255 255 255 255
+		 HighFont goodtime12_outline 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 AddItem 0 0.00 none -1 
+		 AddItem 1 0.00 none -1 
+		 AddItem 2 0.00 none -1 
+		 AddItem 3 0.00 none -1 
+		 AddItem 4 0.00 none -1 
+		 AddItem 5 0.00 none -1 
+		 AddItem 6 0.00 none -1 
+		 AddItem 7 0.00 none -1 
+		 Transition FADEIN 0.40 0.40  
+	EndMenu
+
+	BeginText BHPTEXT 0.086 0.594 0.262 0.038 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginText BHP 0.358 0.594 0.061 0.038 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 0 0 0
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginText CLASSTITLE 0.086 0.635 0.262 0.038 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginText PRICE 0.358 0.552 0.184 0.038 
+		 Colour 0 0 0 0
+		 Caption 000011
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 246 255 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginText CLASS 0.358 0.635 0.034 0.038 
+		 Colour 0 0 0 0
+		 Caption 000012
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 232 187 5
+		 Align Centre
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginText PRICETEX 0.086 0.552 0.262 0.038 
+		 Colour 0 0 0 0
+		 Caption 000013
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginBox FRAME_BOXBLUETOP 0.003 -0.035 1.008 0.046 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginText NEWTEXT 0.660 0.133 0.100 0.042 
+		 Colour 0 0 0 0
+		 Caption 000014
+		 Font goodtime10 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText BRAND 0.742 0.133 0.188 0.042 
+		 Colour 0 0 0 0
+		 Caption 000015
+		 Font goodtime10 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText MOD 0.542 0.133 0.117 0.042 
+		 Colour 0 0 0 0
+		 Caption 000016
+		 Font goodtime10 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText SKIPTEXT 0.081 0.142 0.453 0.042 
+		 Colour 0 0 0 0
+		 Caption 000017
+		 Font goodtime10 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText CARNAME 0.081 0.194 0.453 0.042 
+		 Colour 0 0 0 0
+		 Caption 000018
+		 Font goodtime10 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText LEVEL_INDUCTION 0.660 0.167 0.100 0.133 
+		 Colour 0 0 0 0
+		 Caption 000019
+		 Font sofachrome20 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText LEVEL_SUSPENSION 0.660 0.260 0.100 0.133 
+		 Colour 0 0 0 0
+		 Caption 000020
+		 Font sofachrome20 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText LEVEL_EXHAUST 0.660 0.354 0.100 0.133 
+		 Colour 0 0 0 0
+		 Caption 000021
+		 Font sofachrome20 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText LEVEL_BRAKES 0.660 0.448 0.100 0.133 
+		 Colour 0 0 0 0
+		 Caption 000022
+		 Font sofachrome20 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText LEVEL_TYRES 0.660 0.542 0.100 0.133 
+		 Colour 0 0 0 0
+		 Caption 000023
+		 Font sofachrome20 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText LEVEL_TURBO 0.660 0.635 0.100 0.133 
+		 Colour 0 0 0 0
+		 Caption 000024
+		 Font sofachrome20 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText LEVEL_NOS 0.660 0.729 0.100 0.133 
+		 Colour 0 0 0 0
+		 Caption 000025
+		 Font sofachrome20 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginBox SELECTA 0.519 0.850 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.575 0.862 0.119 0.042 
+		 Colour 0 0 0 0
+		 Caption 000026
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox BACK 0.727 0.850 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText BACK_TEXT 0.780 0.862 0.158 0.042 
+		 Colour 0 0 0 0
+		 Caption 000027
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText ACCELTEXT 0.086 0.802 0.262 0.038 
+		 Colour 0 0 0 0
+		 Caption 000028
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginMeter ACCEL 0.358 0.806 0.170 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_modchange_base
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_modchange_base
+		 MeterVertexColour TOPLEFT 255 1 236 1
+		 MeterVertexColour TOPRIGHT 255 1 236 1
+		 MeterVertexColour BOTLEFT 255 1 236 1
+		 MeterVertexColour BOTRIGHT 255 1 236 1
+		 Transition FADEIN 1.00 0.75  
+	EndMeter
+
+	BeginText SPEEDTEXT 0.086 0.760 0.262 0.038 
+		 Colour 0 0 0 0
+		 Caption 000029
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginMeter SPEED 0.358 0.765 0.170 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_modchange_base
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_modchange_base
+		 MeterVertexColour TOPLEFT 255 1 236 1
+		 MeterVertexColour TOPRIGHT 255 1 236 1
+		 MeterVertexColour BOTLEFT 255 1 236 1
+		 MeterVertexColour BOTRIGHT 255 1 236 1
+		 Transition FADEIN 1.00 0.75  
+	EndMeter
+
+	BeginText HANDLINGTEXT 0.086 0.719 0.262 0.038 
+		 Colour 0 0 0 0
+		 Caption 000030
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginMeter HANDLING 0.358 0.723 0.170 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_modchange_base
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_modchange_base
+		 MeterVertexColour TOPLEFT 255 0 236 1
+		 MeterVertexColour TOPRIGHT 255 0 236 1
+		 MeterVertexColour BOTLEFT 255 0 236 1
+		 MeterVertexColour BOTRIGHT 255 0 236 1
+		 Transition FADEIN 1.00 0.75  
+	EndMeter
+
+	BeginText BRAKINGTEXT 0.086 0.677 0.262 0.038 
+		 Colour 0 0 0 0
+		 Caption 000031
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 1.00 0.75  
+	EndText
+
+	BeginMeter BRAKING 0.358 0.681 0.170 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_modchange_base
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_modchange_base
+		 MeterVertexColour TOPLEFT 255 0 236 1
+		 MeterVertexColour TOPRIGHT 255 0 236 1
+		 MeterVertexColour BOTLEFT 255 0 236 1
+		 MeterVertexColour BOTRIGHT 255 0 236 1
+		 Transition FADEIN 1.00 0.75  
+	EndMeter
+
+	BeginMeter CLASSMETER 0.392 0.640 0.136 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_modchange_base
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_modchange_base
+		 MeterVertexColour TOPLEFT 255 255 0 1
+		 MeterVertexColour TOPRIGHT 255 0 236 1
+		 MeterVertexColour BOTLEFT 255 255 0 1
+		 MeterVertexColour BOTRIGHT 255 0 236 1
+		 Transition FADEIN 1.00 0.75  
+	EndMeter
+
+	BeginText ANALYSIS 0.556 0.406 0.364 0.206 
+		 Colour 0 0 0 0
+		 Caption 000032
+		 Font concielian14 255 0 180 255
+		 HighFont concielian14 255 0 180 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 0.40 0.80  
+	EndText
+
+[EndUI]

@@ -1,0 +1,17 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 1 
+[BeginUI]
+
+	BeginText TITLE 0.808 0.072 0.121 0.078 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Align Centre
+		 Transition FADEIN 1.00 0.00  
+	EndText
+
+[EndUI]

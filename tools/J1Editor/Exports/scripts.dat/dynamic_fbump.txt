@@ -1,0 +1,30 @@
+[BeginDynamicObject]
+
+MaxCollidees 3
+Name FBUMP
+Mass 70
+Inertia 0.1 0.1 0.1
+CentreOfGravity 0 0 0
+Sleep 1 1
+
+[BeginMeshCollider]
+ID 4
+File mesh\fbump_collider.ocd
+[EndMeshCollider]
+
+[BeginMeshCollidee]
+ID 4
+SurfaceType METAL
+Mu 0.6
+Restitution 0.0
+File mesh\fbump_collidee.ocd
+[EndMeshCollidee]
+
+[BeginRigidContact]
+ContactId 0
+MaxCompression 0.02
+Mu 0.7
+Restitution 0.6
+[EndRigidContact]
+
+[EndDynamicObject]

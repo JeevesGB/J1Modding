@@ -1,0 +1,415 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 11 
+[BeginUI]
+
+	BeginMovie FRAME_MOVIE 0.000 0.000 1.000 1.000 
+		 Colour 0 0 0 0
+		 Movie career_02
+	EndMovie
+
+	BeginBox FRAME_FADE 0.000 0.000 1.000 1.000 
+		 Colour 100 0 0 0
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.860 0.505 0.142 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.860 0.502 0.142 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE -0.002 0.138 1.008 0.046 
+		 Colour 255 0 0 255
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.505 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES2 -0.014 0.073 1.013 0.104 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_ONLINEBOX(C) 0.000 0.000 1.000 0.046 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox BOTTOMPANEL -0.473 0.852 1.563 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.672 0.852 0.325 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox SEL_BUT 0.398 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox BACK_BUT 0.681 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.454 0.858 0.218 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText BACK_TEXT 0.737 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.547 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginBox RESULT_GRAPH 0.086 0.194 0.828 0.542 
+		 Colour 240 100 100 130
+		 Texture ui_stats_tile
+		 UVs 0.00 10.00 0.00 5.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginButton 1 0.153 0.750 0.070 0.094 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font concielian18 255 0 180 255
+		 HighFont concielian18 255 0 180 255
+		 Highlight
+		 Align Centre
+		 RightButton 2
+	EndButton
+
+	BeginButton 2 0.237 0.754 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_tk
+		 UVs 0.00 1.00 0.00 1.00 
+		 Highlight
+		 Align Centre
+		 LeftButton 1
+		 RightButton 3
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginButton 3 0.318 0.754 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_biggi
+		 UVs 0.00 1.00 0.00 1.00 
+		 Align Centre
+		 LeftButton 2
+		 RightButton 4
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginButton 4 0.398 0.754 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_shystie
+		 UVs 0.00 1.00 0.00 1.00 
+		 Align Centre
+		 LeftButton 3
+		 RightButton 5
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginButton 5 0.478 0.754 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_maria
+		 UVs 0.00 1.00 0.00 1.00 
+		 Align Centre
+		 LeftButton 4
+		 RightButton 6
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginButton 6 0.558 0.754 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_jack
+		 UVs 0.00 1.00 0.00 1.00 
+		 Align Centre
+		 LeftButton 5
+		 RightButton 7
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginButton 7 0.637 0.755 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_melody
+		 UVs 0.00 1.00 0.00 1.00 
+		 Align Centre
+		 LeftButton 6
+		 RightButton 8
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginButton 8 0.719 0.754 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_poppa
+		 UVs 0.00 1.00 0.00 1.00 
+		 Align Centre
+		 LeftButton 7
+		 RightButton 9
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginButton 9 0.798 0.754 0.063 0.083 
+		 Colour 255 255 255 255
+		 Texture ui_leader_carlos
+		 UVs 0.00 1.00 0.00 1.00 
+		 Align Centre
+		 LeftButton 8
+		 Transition FADEIN 0.00 0.75  
+	EndButton
+
+	BeginBox SELECTION1 0.153 0.750 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION2 0.234 0.749 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION3 0.315 0.749 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION4 0.395 0.750 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION5 0.474 0.749 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION6 0.554 0.749 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION7 0.634 0.749 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION8 0.714 0.749 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTION9 0.795 0.750 0.070 0.094 
+		 Colour 255 0 180 255
+		 Texture ui_replayselect
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox TICK1 0.162 0.800 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK2 0.244 0.799 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK3 0.324 0.800 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK4 0.404 0.799 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK5 0.485 0.800 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK6 0.566 0.800 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK7 0.645 0.800 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK8 0.727 0.800 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK9 0.806 0.800 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText CASHTOP 0.755 0.198 0.158 0.031 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText CASHMID 0.753 0.447 0.158 0.031 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginBox PRICEBG 0.571 0.125 0.522 0.054 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 1.00 0.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginText CASH 0.589 0.135 0.323 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText RESPTXT1 0.099 0.659 0.158 0.031 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginText RESPTXT2 0.100 0.583 0.158 0.031 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginText RESPTXT3 0.100 0.479 0.158 0.031 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginText RESPTXT4 0.099 0.336 0.158 0.031 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+[EndUI]

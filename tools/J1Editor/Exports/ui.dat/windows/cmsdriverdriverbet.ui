@@ -1,0 +1,18 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+[BeginUI]
+
+	BeginText TITLE 0.761 0.069 0.121 0.078 
+		 Colour 0 0 0 0
+		 Caption 0
+		 Font Futura20 255 255 255 255
+		 HighFont Futura20 255 253 159 67
+		 Align Centre
+		 Transition FADEIN 1.00 0.00
+	EndText
+
+[EndUI]

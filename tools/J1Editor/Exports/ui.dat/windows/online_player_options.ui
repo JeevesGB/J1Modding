@@ -1,0 +1,102 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 3 
+[BeginUI]
+
+	BeginBox MENUBG2 0.098 0.698 0.811 0.160 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox MENUBG 0.098 0.188 0.811 0.500 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox BUTTONBOX 0.320 0.852 0.680 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTA 0.500 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.555 0.858 0.156 0.042 
+		 Colour 0 255 175 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox BACK 0.711 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText BACK_TEXT 0.766 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginMenu MENU 0.112 0.273 0.778 0.556 
+		 Colour 0 0 0 255
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 ClipMenu
+		 AutoArrows
+		 Align Left
+		 HelpText 0.000 1.250 1.000 0.050 concielian14 255 236 236 1 
+		 Transition FADEIN 0.50 0.50  
+	EndMenu
+
+	BeginText PLAYER_NAME 0.112 0.215 0.778 0.042 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+[EndUI]

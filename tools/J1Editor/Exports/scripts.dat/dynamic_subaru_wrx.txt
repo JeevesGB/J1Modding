@@ -1,0 +1,146 @@
+[BeginCar]
+
+MaxCollidees 10
+Primary
+Name SUBARU_WRX
+Mass 1340
+Inertia 0.9 1.0 0.8
+CentreOfGravity 0 0.4 0.23
+LocalGravity 2
+DragCoefficient 0.3
+TorqueCurveX 1000 1600 2000 2600 3200 5000 6000 7000 8000
+TorqueCurveY 0.6  0.78 0.88 0.97 1.0  0.99 0.93 0.73 0.0
+MaxTorque 360
+ReverseGearRatio -3.416
+ForwardGearRatios 3.64 2.38 1.76 1.35 0.97 0.76
+EngineInertia 1.5
+ClutchSpeed 5
+SteeringFactor 1.0
+SteeringSpeed 0.8
+PowerRangeMin 3800
+PowerRangeMax 7000
+ASR
+ABS
+
+[BeginLineCollider]
+ID 0
+Point -77 45 123
+End -77 -6.7 123
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 1
+Point 77 45 123
+End 77 -6.7 123
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 2
+Point -77 45 -127
+End -77 -6.7 -127
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 3
+Point 77 45 -127
+End 77 -6.7 -127
+[EndLineCollider]
+
+[BeginMeshCollider]
+ID 4
+File mesh\subaru_wrx_chass_shad.ocd
+[EndMeshCollider]
+
+[BeginMeshCollidee]
+ID 4
+Mu 0.8
+Restitution 0.0
+File mesh\subaru_wrx_chass_collidee.ocd
+[EndMeshCollidee]
+
+[BeginTyreContact]
+ContactId 0
+MaxCompression 0.18
+Mu 2.3
+Restitution 0.2
+Stiffness 60000
+DampingRatio 0.45
+WeightDistribution 0.3
+LateralStiffness 45000
+LongitudinalStiffness 45000
+LateralMu 2.3
+LongitudinalMu 2.3
+MagicFormulaB 0.714
+MagicFormulaC 1.7
+MagicFormulaD 1.0
+MagicFormulaE -0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 1
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 2
+MaxCompression 0.16
+Stiffness 40000
+WeightDistribution 0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 3
+[EndTyreContact]
+
+[BeginRigidContact]
+ContactId 4
+ClippingPlane 0 30 0 0 1 0
+MaxCompression 0.05
+Mu 0.8
+Restitution 0.0
+[EndRigidContact]
+
+[BeginSpringContact]
+ContactId 4
+ClippingPlane 0 30 0 0 -1 0
+MaxCompression 0.1
+Mu 0.8
+Restitution -1.0
+Stiffness 10000
+DampingRatio 0
+[EndSpringContact]
+
+[BeginWheel]
+WheelId 0
+WheelRadius 0.3099
+FinalDrive 4.444
+WheelInertia 1.2
+Width 0.2
+MaxSteerAngle 0.6
+BrakeMu 4000
+HandbrakeMu 0
+AxleMu 10
+Drive 1
+BaseHeight -0.067
+[EndWheel]
+
+[BeginWheel]
+WheelId 1
+[EndWheel]
+
+[BeginWheel]
+WheelId 2
+MaxSteerAngle 0
+BrakeMu 2500
+HandbrakeMu 15000
+BaseHeight -0.067
+[EndWheel]
+
+[BeginWheel]
+WheelId 3
+[EndWheel]
+
+[EndCar]
+
+
+
+

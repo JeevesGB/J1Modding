@@ -1,0 +1,189 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 9 
+[BeginUI]
+
+	BeginBox BG 0.000 0.179 1.000 0.679 
+		 Colour 225 0 0 0
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	BeginBox BOXBLUE 0.000 0.852 1.000 0.046 
+		 Colour 175 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.860 0.505 0.142 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.860 0.502 0.142 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE -0.002 0.138 1.008 0.046 
+		 Colour 255 0 0 255
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.505 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES2 -0.014 0.073 1.013 0.104 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_ONLINEBOX(C) 0.000 0.000 1.000 0.046 
+		 Colour 255 0 0 0
+		 Transition GROW_LEFT 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginText TITLE 0.081 0.117 0.669 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText AMOUNT 0.347 0.580 0.305 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian14 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.80  
+	EndText
+
+	BeginText CASH 0.347 0.517 0.305 0.040 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.60  
+	EndText
+
+	BeginText ODDS 0.347 0.392 0.305 0.040 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.20  
+	EndText
+
+	BeginText WINNINGS 0.347 0.455 0.305 0.040 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox BOTTOMPANEL 0.000 0.852 1.000 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginText CANCEL 0.729 0.858 0.194 0.042 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginBox BUTTON2 0.678 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+	BeginText PLACEBET 0.523 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginBox BUTTON1 0.469 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+	BeginText RAISEBET 0.114 0.858 0.352 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginBox ARROWS 0.084 0.863 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_arrow_mini
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+[EndUI]

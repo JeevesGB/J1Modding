@@ -1,0 +1,303 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 23 
+[BeginUI]
+
+	BeginBox COUNTDOWN1 0.463 0.321 0.077 0.100 
+		 Colour 255 255 255 255
+	EndBox
+
+	BeginText MPLAY1 0.080 0.709 0.194 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginBox DIGITAL_BG_COMBO1 0.727 0.254 0.200 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText MPLAY2 0.080 0.754 0.194 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginText MPLAY3 0.080 0.797 0.194 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginText RESPECT 0.814 0.380 0.106 0.052 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox RESPECT_ICON 0.818 0.286 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_hud_r
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText MSG1 0.081 0.355 0.841 0.057 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime14_outline 255 255 255 255
+		 HighFont goodtime14_outline 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox DIGITAL_BG_TIME1 0.080 0.110 0.200 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText TIME1 0.102 0.124 0.161 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font ds_digital 255 0 0 0
+		 HighFont ds_digital 255 0 0 0
+		 Align Right
+	EndText
+
+	BeginText CURRENT 0.080 0.079 0.297 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font concielian12 255 236 236 236
+		 Align Left
+	EndText
+
+	BeginBox DIGITAL_BG_SCORE1 0.727 0.109 0.200 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SCORE 0.750 0.124 0.161 0.042 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font ds_digital 255 0 0 0
+		 HighFont ds_digital 255 0 0 0
+		 Align Right
+	EndText
+
+	BeginText SCORETITLE 0.623 0.079 0.297 0.042 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font concielian12 255 236 236 236
+		 Align Right
+	EndText
+
+	BeginText COMBO 0.750 0.266 0.161 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font ds_digital 255 0 0 0
+		 HighFont ds_digital 255 255 55 55
+		 Align Right
+	EndText
+
+	BeginBox DIGITAL_BG_WORLD1 0.080 0.259 0.200 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText WR_TOPSCORE 0.123 0.273 0.141 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font ds_digital 255 0 0 0
+		 Align Right
+	EndText
+
+	BeginText WR_LAPTIME1 0.080 0.228 0.293 0.042 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font concielian12 255 236 236 236
+		 Align Left
+	EndText
+
+	BeginBox DIGITAL_BG_RECORD1 0.080 0.185 0.200 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText LR_LAPTIME1 0.083 0.153 0.292 0.042 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font concielian12 255 236 236 236
+		 Align Left
+	EndText
+
+	BeginText TOPSCORE 0.123 0.199 0.141 0.042 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font ds_digital 255 0 0 0
+		 Align Right
+	EndText
+
+	BeginBox NEWBOX 0.720 0.658 0.200 0.267 
+		 Colour 255 255 255 255
+		 Texture ui_dial_black
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox REVSBG1 0.723 0.660 0.200 0.267 
+		 Colour 255 250 167 12
+		 Texture ui_dial
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SPEED1 0.827 0.858 0.092 0.048 
+		 Colour 0 0 0 0
+		 Caption 000011
+		 Font ds_digital 1 0 0 0
+		 Align Right
+	EndText
+
+	BeginText GEAR1 0.871 0.770 0.055 0.042 
+		 Colour 0 255 255 255
+		 Caption 000012
+		 Font ds_digital 255 0 0 0
+		 HighFont ds_digital 255 236 236 236
+		 Align Centre
+	EndText
+
+	BeginBox GEARLIGHT1 0.892 0.735 0.019 0.025 
+		 Colour 255 255 255 255
+		 Texture ui_gauge_gearlight
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText MPH1 0.766 0.866 0.094 0.050 
+		 Colour 0 0 0 0
+		 Caption 000013
+		 Font concielian10 255 236 236 236
+		 HighFont concielian10 255 236 236 236
+		 Align Right
+	EndText
+
+	BeginDial REVS1 0.724 0.658 0.200 0.267 
+		 Colour 0 255 255 255
+		 NeedleTexture UI_HUD_NEEDLE 255 255 150 18
+		 NeedleData -2.36 0.52 0.50 0.50 0.50 0.08 0.15 
+	EndDial
+
+	BeginBox NOSBG 0.811 0.838 0.098 0.020 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginMeter NOSMETER1 0.816 0.841 0.093 0.015 
+		 Colour 0 0 0 0
+		 Texture ui_modchange_base
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_modchange_base
+		 MeterVertexColour TOPLEFT 255 255 0 0
+		 MeterVertexColour TOPRIGHT 255 0 255 0
+		 MeterVertexColour BOTLEFT 255 255 0 0
+		 MeterVertexColour BOTRIGHT 255 0 255 0
+		 Transition FADEIN 0.50 0.75  
+	EndMeter
+
+	BeginBox DIALTURBO 0.770 0.727 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_dial_turbo
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginDial TURBO1 0.769 0.731 0.105 0.131 
+		 Colour 0 0 0 0
+		 NeedleTexture ui_gauge_needle 255 255 255 255
+		 NeedleData -2.36 0.79 0.50 0.50 0.45 0.05 0.08 
+	EndDial
+
+	BeginBox NOSTEXT 0.827 0.809 0.050 0.025 
+		 Colour 200 255 255 255
+		 Texture ui_incar_nostext
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox DIGITAL_BG_BONUS 0.064 0.868 0.500 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText REGIONMESSAGE 0.096 0.880 0.361 0.042 
+		 Colour 0 0 0 0
+		 Caption 000014
+		 Font goodtime10_NONE 255 0 0 0
+		 HighFont goodtime11 255 0 0 0
+		 Align Left
+	EndText
+
+	BeginText BONUS_TEXT 0.080 0.841 0.578 0.042 
+		 Colour 0 0 0 0
+		 Caption 000015
+		 Font concielian12 255 236 236 236
+		 Align Left
+	EndText
+
+	BeginText COMBOTITLE 0.620 0.224 0.300 0.042 
+		 Colour 0 0 0 0
+		 Caption 000016
+		 Font concielian12 255 236 236 236
+		 Align Right
+	EndText
+
+	BeginBox DIGITAL_BG_POINTS 0.728 0.181 0.200 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SCORE 0.488 0.151 0.436 0.042 
+		 Colour 0 0 0 0
+		 Caption 000017
+		 Font concielian12 255 236 236 236
+		 Align Right
+	EndText
+
+	BeginMenu MENUPOINTS 0.987 -0.030 0.130 0.053 
+		 Colour 0 0 0 0
+		 Font ds_digital 255 0 0 0
+		 HighFont ds_digital 255 0 0 0
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Right
+		 AddItem 18 0.00 none -1 
+	EndMenu
+
+	BeginMenu MENU 0.238 0.166 0.527 0.328 
+		 Colour 0 255 255 255
+		 Font goodtime11 180 255 255 255
+		 HighFont goodtime16_outline 255 0 255 0
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 OptionCentered
+		 Align Centre
+		 AddItem 19 0.00 none -1 
+	EndMenu
+
+	BeginText POINTS 0.756 0.196 0.161 0.042 
+		 Colour 0 0 0 0
+		 Caption 000020
+		 Font ds_digital 255 0 0 0
+		 HighFont ds_digital 255 0 0 0
+		 Align Right
+	EndText
+
+[EndUI]

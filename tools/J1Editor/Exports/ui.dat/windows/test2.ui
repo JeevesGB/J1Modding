@@ -1,0 +1,100 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 11 
+[BeginUI]
+
+	BeginBox FRAME_BG01 0.000 0.000 1.000 1.000 
+		 VertexColour TOPLEFT 255 155 155 155
+		 VertexColour TOPRIGHT 255 155 155 155
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 255 0 0 0
+	EndBox
+
+	BeginBox CONTROLLER 0.299 0.275 0.397 0.533 
+		 Colour 255 255 255 255
+		 Texture ui_demo_controllerps2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText O_BUT 0.689 0.606 0.201 0.033 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText X_BUT 0.689 0.642 0.202 0.033 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText TRI_BUT 0.689 0.571 0.196 0.033 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText L1_BUT 0.054 0.383 0.240 0.033 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText L2_BUT 0.695 0.377 0.189 0.033 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText SQ_BUT 0.689 0.540 0.198 0.029 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText START_BUT 0.523 0.493 0.127 0.031 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText SELECT_BUT 0.251 0.490 0.204 0.031 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText RTHUMB 0.294 0.785 0.503 0.031 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText START_BUT(C) 0.021 0.583 0.268 0.031 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText LTHUMB 0.071 0.677 0.245 0.033 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+[EndUI]

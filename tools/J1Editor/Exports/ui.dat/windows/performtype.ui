@@ -1,0 +1,41 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 1 
+[BeginUI]
+
+	BeginTicker HELP 0.000 0.863 1.000 0.042 
+		 Colour 0 0 0 0
+		 Font concielian14 255 236 236 1
+		 TickerSpeed 0.15
+		 Transition FADEIN 0.20 0.00  
+	EndTicker
+
+	BeginBox MENUBG 0.000 0.769 1.000 0.083 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.40 0.00  
+	EndBox
+
+	BeginMenu MENU 0.000 0.769 1.000 0.083 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 255 255
+		 HighFont concielian16 255 0 236 0
+		 MenuType HORIZONTAL
+		 ItemHeight 0.100000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndMenu
+
+	BeginBox LOCKED 0.476 0.777 0.050 0.067 
+		 Colour 255 0 180 255
+		 Texture ui_locked
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+[EndUI]

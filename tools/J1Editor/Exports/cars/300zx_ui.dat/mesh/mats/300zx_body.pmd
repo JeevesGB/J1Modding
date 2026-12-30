@@ -1,0 +1,13 @@
+Material Program = Car Body
+Car Colour = 91 91 91
+Side Fresnel = 0.300000
+Front Fresnel = 0.000000
+Metallic Colour = 207 207 207
+Pearlescent Colour = 0 0 0
+Metallic Shininess = 12.000000
+Pearlescent Shininess = 0.000000
+Metallic = TRUE
+Double-sided = FALSE
+Z-Bias = 0.000000
+Paint Work = X:\data\cars\300ZX\textures\300zx_body.ptd
+Scratch & Reflect = X:\data\cars\300ZX\textures\300zx_SCRATCHED.ptd

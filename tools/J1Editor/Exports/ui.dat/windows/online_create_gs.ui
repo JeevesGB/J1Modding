@@ -1,0 +1,266 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 8 
+[BeginUI]
+
+	BeginBox FRAME_BG 0.000 0.000 1.000 1.000 
+		 Colour 255 255 255 255
+		 Texture ui_custom_static
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox MENUBG 0.098 0.160 0.369 0.715 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox FRAME_BLACKBOX 0.000 -0.001 1.000 0.043 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_METALLINE2 0.094 0.177 0.005 0.698 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition GROW_UP 0.50 0.20  
+	EndBox
+
+	BeginBox BLUEBOX 0.002 0.852 1.000 0.042 
+		 Colour 255 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.001 0.040 0.501 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_blue_yellow1
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_blue_yellow2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.856 0.505 0.144 
+		 Colour 255 255 255 255
+		 Texture ui_blue_yellow2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINESTOP 0.005 0.056 0.997 0.118 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 200 255 255 255
+		 VertexColour BOTLEFT 0 255 0 0
+		 VertexColour BOTRIGHT 200 255 255 255
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.856 0.502 0.144 
+		 Colour 255 255 255 244
+		 Texture ui_blue_yellow1
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_METALLINE1 0.002 0.189 1.000 0.008 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.30 0.00 1.00 
+		 Transition GROW_RIGHT 0.55 0.00  
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox MENUBG 0.098 0.188 0.823 0.663 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox BUTTONBOX 0.333 0.852 0.669 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTA 0.500 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.555 0.858 0.156 0.042 
+		 Colour 0 255 175 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox BACK 0.711 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText BACK_TEXT 0.766 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText NICK 0.114 0.252 0.405 0.100 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 239 192 3
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText EMAIL 0.114 0.408 0.405 0.177 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 239 192 3
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText PASSWORD 0.114 0.637 0.405 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 239 192 3
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText VERIFY 0.114 0.731 0.405 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 239 192 3
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginButton B_SUBMIT 0.114 0.783 0.405 0.042 
+		 Colour 0 0 0 255
+		 Caption 000002
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Highlight
+		 Align Left
+		 UpButton B_VERIFY
+		 DownButton B_NICK
+		 Transition FADEIN 0.50 0.75  
+	EndButton
+
+	BeginButton B_NICK 0.114 0.210 0.405 0.042 
+		 Colour 0 0 0 255
+		 Caption 000003
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton B_SUBMIT
+		 DownButton B_EMAIL
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton B_EMAIL 0.114 0.366 0.405 0.042 
+		 Colour 0 0 0 255
+		 Caption 000004
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton B_NICK
+		 DownButton B_PASSWORD
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton B_PASSWORD 0.114 0.596 0.405 0.042 
+		 Colour 0 0 0 255
+		 Caption 000005
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton B_EMAIL
+		 DownButton B_VERIFY
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton B_VERIFY 0.114 0.689 0.405 0.042 
+		 Colour 0 0 0 255
+		 Caption 000006
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton B_PASSWORD
+		 DownButton B_SUBMIT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginTicker TICKER 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 236 236 1
+		 TickerSpeed 0.25
+	EndTicker
+
+	BeginBox GAMESPY 0.680 0.090 0.200 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_powered_by_gamespy
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	BeginText TITLE 0.081 0.117 0.584 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+[EndUI]

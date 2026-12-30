@@ -1,0 +1,154 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 6 
+[BeginUI]
+
+	BeginBox FRAME_HEADER 0.000 0.000 1.000 0.167 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_FOOTER 0.000 0.833 1.000 0.167 
+		 InactivePos 0.000 0.792 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox BACKGROUND 0.000 0.000 1.000 1.000 
+		 Colour 0 0 0 0
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginText ATTRACT 0.000 0.858 1.000 0.042 
+		 Colour 35 0 0 0
+		 Caption 000000
+		 Font goodtime10 255 255 255 255
+		 HighFont goodtime10 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 1.00 2.00  
+	EndText
+
+	BeginBox RP_BOTTOMPANEL2 0.000 0.858 1.000 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginText RP_INFO 0.122 0.033 0.016 0.000 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 0 236 236 1
+		 HighFont goodtime11 0 235 236 1
+		 Align Centre
+		 Transition SLIDE_TB 0.50 0.00  
+	EndText
+
+	BeginMeter RP_METER 0.300 0.086 0.400 0.029 
+		 Colour 255 255 255 255
+		 Texture ui_progress_bar
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_progress_bar
+		 MeterVertexColour TOPLEFT 255 255 57 205
+		 MeterVertexColour TOPRIGHT 255 0 0 255
+		 MeterVertexColour BOTLEFT 255 255 57 205
+		 MeterVertexColour BOTRIGHT 255 0 0 255
+		 Transition FADEIN 0.50 0.50  
+	EndMeter
+
+	BeginMenu RP_MENU 0.212 0.104 0.541 0.067 
+		 Colour 0 0 0 0
+		 MenuType HORIZONTAL
+		 ItemHeight 0.050000
+		 Align Centre
+		 AddTexturedItem ui_video_closepanel  ui_video_closepanel_on -1 0.00 hide -1 
+		 AddTexturedItem ui_video_camera  ui_video_camera_on -1 0.00 next_car -1 
+		 AddTexturedItem ui_video_again  ui_video_again_on -1 0.00 rew -1 
+		 AddTexturedItem ui_video_slowmo  ui_video_slowmo_on -1 0.00 slow -1 
+		 AddTexturedItem ui_video_play  ui_video_play_on -1 0.00 play -1 
+		 AddTexturedItem ui_video_pause  ui_video_pause_on -1 0.00 stop -1 
+		 AddTexturedItem ui_video_ffwd  ui_video_ffwd_on -1 0.00 ff -1 
+		 AddTexturedItem ui_video_eject  ui_video_eject_on -1 0.00 eject -1 
+		 Transition FADEIN 0.50 0.50  
+	EndMenu
+
+	BeginText CRUISEMOVE 0.000 0.240 1.000 0.090 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 57 205
+		 Align Centre
+	EndText
+
+	BeginText RP_TOOLTIP 0.252 0.164 0.491 0.033 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox ATTRACT_LOGO 0.793 0.075 0.127 0.092 
+		 Colour 245 255 255 255
+		 Texture ui_logo
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 1.00 1.00  
+	EndBox
+
+	BeginBox RP_ANILINE3 0.630 0.859 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox RP_NEXT_BUT 0.078 0.853 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selectb
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox RP_SEL_BUT 0.408 0.853 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox RP_BACK_BUT 0.711 0.853 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText RP_NEXT_TEXT 0.133 0.865 0.245 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText RP_SEL_TEXT 0.463 0.865 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText RP_BACK_TEXT 0.766 0.865 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+[EndUI]

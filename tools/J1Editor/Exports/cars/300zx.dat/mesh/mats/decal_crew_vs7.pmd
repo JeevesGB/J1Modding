@@ -1,0 +1,5 @@
+Material Program = Standard Alpha Blend
+Z-Write = FALSE
+Disable Fog = FALSE
+Z-Bias = 0.400000
+Alpha Texture = X:\data\cars\350z\textures\DECAL_CREW_VS7.ptd

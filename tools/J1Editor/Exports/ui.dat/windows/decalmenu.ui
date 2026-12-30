@@ -1,0 +1,85 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 0 
+[BeginUI]
+
+	BeginBox DECAL_COLOUR_REFBOX 0.000 0.603 0.528 0.056 
+		 Colour 175 0 255 0
+		 Texture ui_topsweep
+		 UVs 1.00 0.00 1.00 0.00 
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox DECAL_COLOUR_COVER 0.284 0.654 0.431 0.184 
+		 Colour 150 0 0 0
+		 Transition FADEIN 0.75 0.50  
+	EndBox
+
+	BeginBox DECAL_COLOUR_COVER2 0.293 0.663 0.412 0.166 
+		 Colour 255 0 0 0
+		 Transition FADEIN 0.75 0.50  
+	EndBox
+
+	BeginMenu MENU 0.000 0.692 1.000 0.131 
+		 Colour 0 0 0 0
+		 Font sofachrome12 255 255 255 255
+		 HighFont sofachrome12 255 255 255 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.300000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 Transition FADEIN 1.00 0.00  
+	EndMenu
+
+	BeginTicker TIP 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 236 236 1
+		 TickerSpeed 0.15
+	EndTicker
+
+	BeginBox DECAL_COLOUR 0.300 0.671 0.398 0.152 
+		 Colour 255 255 255 255
+		 Texture ui_colourbar
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.25 0.00  
+	EndBox
+
+	BeginColourChart DECAL_COLOUR_CHART 0.300 0.671 0.398 0.152 
+		 Colour 0 0 0 0
+		 Transition FADEIN 0.25 0.00  
+	EndColourChart
+
+	BeginText DECAL_COLOUR_TITLE 0.083 0.599 0.108 0.050 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian12 255 0 200 255
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DECAL_COLOUR_GRIDX 0.195 0.603 0.044 0.054 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 236 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DECAL_COLOUR_GRIDY 0.271 0.603 0.041 0.054 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 236 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+[EndUI]

@@ -1,0 +1,37 @@
+[BeginDynamicObject]
+
+MaxCollidees 3
+Name spoiler
+Mass 70
+Inertia 0.1 0.07 0.1
+CentreOfGravity 0 0 0
+Sleep 1 1
+
+[BeginMeshCollider]
+ID 0
+[EndMeshCollider]
+
+[BeginSphereCollidee]
+SurfaceType METAL
+Mu 1.0
+Restitution 0.5
+Point 0 10 0
+Radius 48
+[EndSphereCollidee]
+
+[BeginSphereCollidee]
+SurfaceType METAL
+Mu 1.0
+Restitution 0.5
+Point 0 110 0
+Radius 48
+[EndSphereCollidee]
+
+[BeginRigidContact]
+ContactId 0
+MaxCompression 0.02
+Mu 0.7
+Restitution 0.6
+[EndRigidContact]
+
+[EndDynamicObject]

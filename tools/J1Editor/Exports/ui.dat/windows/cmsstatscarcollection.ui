@@ -1,0 +1,299 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 29 
+[BeginUI]
+
+	BeginBox FRAME_STATIC 0.000 0.000 1.000 1.000 
+		 Colour 255 255 255 255
+		 Texture ui_static_career
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BLACKBAR 0.001 0.850 1.000 0.042 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.860 0.505 0.142 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.860 0.502 0.142 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE -0.002 0.138 1.008 0.046 
+		 Colour 255 0 0 255
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.505 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES2 -0.014 0.073 1.013 0.104 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_ONLINEBOX(C) 0.000 -0.004 1.000 0.046 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox BOTTOMPANEL -0.126 0.852 0.624 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox BOTTOMPANELBAR 0.497 0.852 0.508 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.631 0.852 0.367 0.056 
+		 InactivePos 0.631 0.846 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox BACK_BUT 0.723 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText BACK_TEXT 0.778 0.858 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.800 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginBox FADE2 0.082 0.439 0.423 0.332 
+		 Colour 220 0 0 0
+	EndBox
+
+	BeginBox FADE3 0.000 0.794 1.000 0.050 
+		 InactivePos 0.131 0.794 
+		 Colour 220 0 0 0
+	EndBox
+
+	BeginBox FADE1 0.518 0.440 0.402 0.332 
+		 Colour 220 0 0 0
+	EndBox
+
+	BeginMenu FILTERMENU 0.084 0.796 0.836 0.041 
+		 Colour 0 255 255 255
+		 Font concielian12 255 255 255 255
+		 HighFont concielian12 255 0 200 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.200000
+		 OptionCentered
+		 Align Centre
+		 AddItem 2 0.00 none -1 
+		 AddItem 3 0.00 none -1 
+		 AddItem 4 0.00 none -1 
+		 AddItem 5 0.00 none -1 
+		 AddItem 6 0.00 none -1 
+		 AddItem 7 0.00 none -1 
+		 AddItem 8 0.00 none -1 
+		 AddItem 9 0.00 none -1 
+		 AddItem 10 0.00 none -1 
+	EndMenu
+
+	BeginMenu CARMENU 0.079 0.507 0.427 0.255 
+		 Colour 0 255 255 255
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 0 200 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Right
+		 AddItem 11 0.00 none -1 
+		 AddItem 12 0.00 none -1 
+		 AddItem 13 0.00 none -1 
+	EndMenu
+
+	BeginBox FADE4 0.082 0.204 0.838 0.207 
+		 Colour 220 0 0 0
+	EndBox
+
+	BeginMenu DATAMENU 0.522 0.505 0.393 0.256 
+		 Colour 0 255 255 255
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 0 200 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 AddItem 14 0.00 none -1 
+		 AddItem 15 0.00 none -1 
+		 AddItem 16 0.00 none -1 
+	EndMenu
+
+	BeginText CAR 0.090 0.447 0.188 0.038 
+		 Colour 0 0 0 0
+		 Caption 000017
+		 Font concielian12 255 0 200 255
+		 Align Left
+	EndText
+
+	BeginText CARSTITLE 0.083 0.213 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000018
+		 Font concielian12 255 0 200 255
+		 Align Centre
+	EndText
+
+	BeginText VALUETITLE 0.511 0.213 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000019
+		 Font concielian12 255 0 200 255
+		 Align Centre
+	EndText
+
+	BeginText SPENTTITLE 0.081 0.316 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000020
+		 Font concielian12 255 0 200 255
+		 Align Centre
+	EndText
+
+	BeginText WINNINGSTITLE 0.512 0.316 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000021
+		 Font concielian12 255 0 200 255
+		 Align Centre
+	EndText
+
+	BeginText DATATITLE 0.523 0.450 0.392 0.038 
+		 Colour 0 0 0 0
+		 Caption 000022
+		 Font concielian12 255 0 200 255
+		 Align Left
+	EndText
+
+	BeginText CARSVALUE 0.083 0.251 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000023
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText VALUEVALUE 0.511 0.250 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000024
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText SPENTVALUE 0.081 0.355 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000025
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText WINNINGVALUE 0.513 0.354 0.406 0.038 
+		 Colour 0 0 0 0
+		 Caption 000026
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox SEL_BUT 0.466 0.842 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.521 0.854 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000027
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox SEL2_TEXT 0.090 0.841 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selectb
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL2_TEXT 0.145 0.853 0.308 0.042 
+		 Colour 0 0 0 0
+		 Caption 000028
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+[EndUI]

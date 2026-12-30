@@ -1,0 +1,158 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 5 
+[BeginUI]
+
+	BeginButton DON_BUT 0.119 0.521 0.400 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Highlight
+		 Align Left
+		 UpButton SPEECH_BUT
+		 DownButton MUSIC_BUT
+		 Transition FADEIN 0.50 1.00  
+	EndButton
+
+	BeginTicker TRACK 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 57 205
+		 TickerSpeed 0.26
+	EndTicker
+
+	BeginButton MUSIC_BUT 0.119 0.208 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton DON_BUT
+		 DownButton SFX_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton SFX_BUT 0.119 0.313 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton MUSIC_BUT
+		 DownButton SPEECH_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton SPEECH_BUT 0.119 0.417 0.405 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton SFX_BUT
+		 DownButton DON_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginText TITLE 0.000 1.250 0.233 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 0 0 0 0
+		 HighFont goodtime11 0 0 0 0
+		 Align Left
+	EndText
+
+	BeginMeter MUSIC 0.152 0.260 0.200 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_opts_slider
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_opts_slider
+		 MeterVertexColour TOPLEFT 255 220 109 35
+		 MeterVertexColour TOPRIGHT 255 220 109 35
+		 MeterVertexColour BOTLEFT 255 220 109 35
+		 MeterVertexColour BOTRIGHT 255 220 109 35
+		 Transition FADEIN 0.50 0.50  
+	EndMeter
+
+	BeginMeter SFX 0.152 0.365 0.200 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_opts_slider
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_opts_slider
+		 MeterVertexColour TOPLEFT 255 220 109 35
+		 MeterVertexColour TOPRIGHT 255 220 109 35
+		 MeterVertexColour BOTLEFT 255 220 109 35
+		 MeterVertexColour BOTRIGHT 255 220 109 35
+		 Transition FADEIN 0.50 0.50  
+	EndMeter
+
+	BeginMeter SPEECH 0.152 0.469 0.200 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_opts_slider
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_opts_slider
+		 MeterVertexColour TOPLEFT 255 220 109 35
+		 MeterVertexColour TOPRIGHT 255 220 109 35
+		 MeterVertexColour BOTLEFT 255 220 109 35
+		 MeterVertexColour BOTRIGHT 255 220 109 35
+		 Transition FADEIN 0.50 0.50  
+	EndMeter
+
+	BeginBox MINUSSIGN1 0.118 0.258 0.025 0.035 
+		 Colour 255 255 255 255
+		 Texture ui_opts_minus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox MINUSSIGN2 0.118 0.360 0.025 0.035 
+		 Colour 255 255 255 255
+		 Texture ui_opts_minus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox MINUSSIGN3 0.118 0.465 0.025 0.035 
+		 Colour 255 255 255 255
+		 Texture ui_opts_minus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox PLUSSIGN1 0.362 0.258 0.025 0.035 
+		 Colour 255 255 255 255
+		 Texture ui_opts_plus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox PLUSSIGN2 0.362 0.360 0.025 0.035 
+		 Colour 255 255 255 255
+		 Texture ui_opts_plus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox PLUSSIGN3 0.362 0.465 0.025 0.035 
+		 Colour 255 255 255 255
+		 Texture ui_opts_plus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+[EndUI]

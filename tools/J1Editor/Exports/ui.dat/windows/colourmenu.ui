@@ -1,0 +1,71 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 8 
+[BeginUI]
+
+	BeginBox BUY_BOX 0.356 0.703 0.522 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 1.00 0.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox HELPBG 0.000 0.810 1.000 0.050 
+		 Colour 255 0 0 0
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox MENUBG 0.000 0.760 1.000 0.050 
+		 InactivePos 0.000 0.806 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.40 0.00  
+	EndBox
+
+	BeginMenu MENU 0.000 0.762 1.000 0.040 
+		 Colour 0 0 0 0
+		 Font concielian12 255 255 255 255
+		 HighFont concielian12 255 0 180 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.200000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 AddItem 0 0.00 base 1 
+		 AddItem 2 0.00 metal 3 
+		 AddItem 4 0.00 pearl 5 
+		 AddItem 6 0.00 wheel 7 
+		 HelpText 0.000 0.813 1.000 0.042 goodtime10 255 255 255 255 
+		 Transition FADEIN 0.40 0.40  
+	EndMenu
+
+	BeginBox LOCKED 0.475 0.750 0.050 0.067 
+		 Colour 255 0 180 255
+		 Texture ui_locked
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox BUY_ICON 0.526 0.697 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selectb
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox BUY_BOX2 0.870 0.703 0.127 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginText BUY_TEST 0.579 0.710 0.365 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition SLIDE_RL 0.50 0.00  
+	EndText
+
+[EndUI]

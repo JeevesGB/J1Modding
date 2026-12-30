@@ -1,0 +1,29 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 1 
+[BeginUI]
+
+	BeginBox ANIM 0.138 0.193 0.100 0.133 
+		 VertexColour TOPLEFT 255 239 194 8
+		 VertexColour TOPRIGHT 255 33 0 123
+		 VertexColour BOTLEFT 255 239 194 8
+		 VertexColour BOTRIGHT 255 33 0 123
+		 Texture ui_loading
+		 UVs 0.00 1.00 0.00 1.00 
+		 Animated 4 2 12
+		 Transition FADEIN 0.50 0.10  
+	EndBox
+
+	BeginText TEXT 0.098 0.231 0.566 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 255 255 255
+		 Align Left
+	EndText
+
+[EndUI]

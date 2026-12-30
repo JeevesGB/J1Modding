@@ -1,0 +1,131 @@
+[BeginActionMap]
+Name EDITOR
+Device ACTION_MAP
+;;GUID 0x33FF5F34-0x4E02-0x4fd2-0xB4-0x5D-0x1E-0x2F-0xC0-0x74-0xB7-0xF0
+GUID 0x5250FC51-0xA4d3-0x4f3b-0x83-0x21-0x90-0x51-0xc4-0x92-0x8a-0x3
+
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_LEFT 'Left'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control "DIKEYBOARD_LEFT 'Scroll Left'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_RIGHT 'Right'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control "DIKEYBOARD_RIGHT 'Scroll Right'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+;OneShot
+Control "DIKEYBOARD_UP 'Up'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control "DIKEYBOARD_UP 'Scroll Up'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+;OneShot
+Control "DIKEYBOARD_DOWN 'Down'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control "DIKEYBOARD_DOWN 'Scroll Down'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_LSHIFT 'Select'"
+[EndAction]
+
+[BeginAction]
+Name SELECT_REPEATING
+Type DIGITAL
+Control "DIKEYBOARD_LSHIFT 'Select'"
+[EndAction]
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_LCONTROL 'Select2'"
+[EndAction]
+
+[BeginAction]
+Name SELECT2_REPEATING
+Type DIGITAL
+Control "DIKEYBOARD_LCONTROL 'Select2'"
+[EndAction]
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_LCONTROL 'Select2'"
+[EndAction]
+
+[BeginAction]
+Name SELECT2_REPEATING
+Type DIGITAL
+Control "DIKEYBOARD_LCONTROL 'Select2'"
+[EndAction]
+
+[BeginAction]
+Name DELETE
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_DELETE 'Delete'"
+[EndAction]
+
+[BeginAction]
+Name SAVE
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_S 'Save'"
+[EndAction]
+
+[BeginAction]
+Name RELOAD
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_L 'Reload'"
+[EndAction]
+
+	  
+[EndActionMap]

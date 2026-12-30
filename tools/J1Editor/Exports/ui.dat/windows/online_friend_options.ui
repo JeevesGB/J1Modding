@@ -1,0 +1,86 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 2 
+[BeginUI]
+
+	BeginBox MENUBG 0.098 0.188 0.823 0.508 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox BUTTONBOX 0.333 0.852 0.669 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTA 0.500 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SEL_TEXT 0.555 0.858 0.156 0.042 
+		 Colour 0 255 175 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox BACK 0.711 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText BACK_TEXT 0.766 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginMenu MENU 0.114 0.281 0.789 0.542 
+		 Colour 0 0 0 0
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 ClipMenu
+		 AutoArrows
+		 Align Left
+	EndMenu
+
+	BeginText FRIEND_NAME 0.114 0.219 0.789 0.042 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox MENUBG2 0.098 0.706 0.823 0.150 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+[EndUI]

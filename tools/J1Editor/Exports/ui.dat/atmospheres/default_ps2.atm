@@ -1,0 +1,19 @@
+[BeginAtmosphere]
+	
+   FogColour               228 228 238
+	FogMin			0
+	FogMax			1
+	FogNear			0.0
+   FogFar         200000.0
+	AmbientColour 		110 110 130
+	LightColour1 		255 255 240
+	LightColour2 		0 0 0
+	LightColour3 		0 0 0
+	LightDirection1 	90.0 0.0
+	LightDirection2 	90.0 0.0
+	LightDirection3 	-90.0 0.0
+   SkyColour               193 232 255
+
+[EndAtmosphere]
+
+

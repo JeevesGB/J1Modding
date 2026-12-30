@@ -1,0 +1,39 @@
+[BeginAtmosphere]	0
+	
+	SkyColour			0 0 0
+	SkyAngle			50
+	HorizonColourFront	85 67 67
+	HorizonColourBack		85 56 67
+	SkyColourFront		88 90 95
+	SkyColourBack		88 90 95
+	ZenithColour		0 0 12
+	SkyHeightFactor		12.0
+
+        FogColourFront          20 30 40
+        FogColourBack           20 30 40
+        FogMin                  27
+        FogMax                  207
+	FogNear			0.0
+        FogFar                  10000.0
+	AmbientColour 	85 67 67
+	LightColour1 		40 60 80  
+      LightColour2            27 37 47  
+      LightColour3            -110 -110 -110
+	LightDirection1 	40.0 0
+	LightDirection2 	40.0 180
+	LightDirection3 	-90.0 0.0
+
+	SunShape	moon
+	SunFlare	sun_flare04
+	SunSize		15
+	SunFlareSize	0.0002	
+	Sunangle		20
+	SunReflection		sun01_env
+	SunReflectionSize	40
+
+	SkyLuminosity		0.05
+
+	Night
+	exposurebias -30
+	LightBlur	0.3
+[EndAtmosphere]

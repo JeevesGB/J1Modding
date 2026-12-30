@@ -1,0 +1,12 @@
+; Players Crew                               
+
+[BeginCollection]
+
+BeginCar CRX
+BaseColour   77 77 77
+MetallicColour   220 220 220
+EndCar
+
+[EndCollection]
+
+

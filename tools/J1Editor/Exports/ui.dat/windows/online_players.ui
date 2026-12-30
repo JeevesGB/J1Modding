@@ -1,0 +1,237 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 11 
+[BeginUI]
+
+	BeginBox FRAME_BLACKBOX 0.000 -0.001 1.000 0.043 
+		 Colour 255 0 0 0
+		 Transition GROW_LEFT 0.50 0.00  
+	EndBox
+
+	BeginBox MENUBG 0.098 0.188 0.811 0.500 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox MENUBG2 0.098 0.698 0.811 0.160 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox BUTTONBOX 0.320 0.852 0.680 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox SEL_BUT 0.500 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.555 0.858 0.156 0.042 
+		 Colour 0 255 175 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox BACK 0.711 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText BACK_TEXT 0.766 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginMenu M_PLAYER_NAME 0.114 0.204 0.680 0.475 
+		 Colour 0 0 0 0
+		 Font concielian10 255 255 255 255
+		 HighFont concielian10 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.060000
+		 OptionCentered
+		 ClipMenu
+		 Align Centre
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginTicker TICKER 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 75 0
+		 TickerSpeed 0.25
+	EndTicker
+
+	BeginMenu M_VOICE_ICON 0.800 0.204 0.047 0.475 
+		 Colour 0 0 0 0
+		 Font concielian10 255 255 255 255
+		 HighFont concielian12 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.060000
+		 OptionCentered
+		 ClipMenu
+		 Align Centre
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginMenu M_FRIEND_ICON 0.852 0.204 0.047 0.475 
+		 Colour 0 0 0 0
+		 Font concielian10 255 255 255 255
+		 HighFont concielian12 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.060000
+		 OptionCentered
+		 ClipMenu
+		 Align Centre
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginText RATING_LABEL 0.114 0.754 0.250 0.042 
+		 InactivePos 0.112 0.752 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RANK_LABEL 0.113 0.794 0.250 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText DISCONNECTS_LABEL 0.114 0.712 0.256 0.042 
+		 InactivePos 0.112 0.710 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText WON_LABEL 0.587 0.754 0.209 0.042 
+		 InactivePos 0.495 0.752 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText LOST_LABEL 0.587 0.796 0.209 0.042 
+		 InactivePos 0.495 0.794 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RATING 0.370 0.754 0.123 0.042 
+		 InactivePos 0.323 0.706 
+		 Colour 0 0 0 0
+		 Font Franklin_14 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RANK 0.370 0.798 0.123 0.042 
+		 InactivePos 0.325 0.750 
+		 Colour 0 0 0 0
+		 Font Franklin_14 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText WON 0.795 0.754 0.111 0.042 
+		 InactivePos 0.806 0.752 
+		 Colour 0 0 0 0
+		 Font Franklin_14 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText LOST 0.795 0.798 0.111 0.042 
+		 InactivePos 0.805 0.792 
+		 Colour 0 0 0 0
+		 Font Franklin_14 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText DISCONNECTS 0.370 0.712 0.123 0.042 
+		 InactivePos 0.420 0.708 
+		 Colour 0 0 0 0
+		 Font Franklin_14 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText COUNTDOWN 0.822 0.117 0.086 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font concielian16 255 255 255 255
+		 HighFont concielian16 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginText NO_OTHER_PLAYERS 0.084 0.400 0.833 0.083 
+		 Colour 0 0 0 0
+		 Font concielian12 255 0 180 255
+		 HighFont concielian12 255 0 0 0
+		 Align Centre
+	EndText
+
+	BeginText PERCENT 0.494 0.712 0.034 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+[EndUI]

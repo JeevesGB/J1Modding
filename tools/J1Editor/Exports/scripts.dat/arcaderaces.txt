@@ -1,0 +1,2595 @@
+;
+; .............................................................................................................................
+; .............................................................................................................................
+; .............................................................................................................................
+
+;
+;  Arcade races
+;
+
+; Type         Circuit  P2P  Sprint  ShowOff  Speed  PerfectLap  TimedLap 
+; Time         Morning  Afternoon  Evening  Night
+; Weather      Wet      Dry
+; NumCrew      1  2  3
+; Driver       Player   1 2 3 4 5 6 7 8
+; Challenge    Speed(mph)       Time(seconds)      Score(Showoff)
+
+; 1 Urban Maulerz
+; 2 Angel West Brotherhood
+; 3 Black Sunrise
+; 4 The Wild Cats			 
+; 5 Omega Tau                   	       
+; 6 Public Chaos
+; 7 The Lordz
+; 8 Legion
+
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 1
+   Track          Engstrom_r2_rev 
+   Track          Angel_North_Cruise01
+   BonusTrack     speedway_r2_rev
+   BonusTrack     anderson_r1     
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 2
+   Track          Angel_North_r1      
+   Track          Downtown_r2      
+   BonusTrack     anderson_sprint 
+   BonusTrack     Southside_r2_rev 
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 3
+   Track          Engstrom_r3_rev 
+   Track          speedway_r4
+   Track          Campbell_r4      
+   BonusTrack     Campbell_Cruise01
+   BonusTrack     AngelWest_r1           
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 4
+   Track          anderson_r3     
+   Track          Angel_North_r1_rev  
+   Track          Downtown_r4_rev  
+   BonusTrack     EAST_ANGEL_Sprint 
+   BonusTrack     EAST_ANGEL_r1_rev 
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 5
+   Track          Engstrom_r4     
+   Track          speedway_r4_rev
+   Track          Southside_r4     
+   BonusTrack     AngelWest_cruise01     
+   BonusTrack     AngelWest_r2           
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 6
+   Track          Campbell_P2P01   
+   Track          anderson_r2     
+   Track          Angel_North_r2_rev  
+   BonusTrack     Downtown_sprint  
+   BonusTrack     Downtown_P2P_rev
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 7
+   Track          Engstrom_p2p01  
+   Track          EAST_ANGEL_r4     
+   Track          Southside_p2p01  
+   BonusTrack     anderson_cruise01
+   BonusTrack     AngelWest_r2_rev       
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 8
+   Track          speedway_P2P_rev  
+   Track          anderson_r4     
+   Track          Angel_North_r3      
+   BonusTrack     EAST_ANGEL_P2P01_rev
+   BonusTrack     AngelWest_sprint01     
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 9
+   Track          Engstrom_p2p01_rev
+   Track          anderson_P2P01  
+   Track          Angel_North_r4_rev  
+   BonusTrack     speedway_cruise01
+   BonusTrack     AngelWest_r3_rev       
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 10
+   Track          Angel_North_r4      
+   Track          Angel_North_P2P01   
+   Track          AngelWest_r4_rev       
+   BonusTrack     Campbell_Sprint01
+   BonusTrack     AngelWest_p2p01_rev
+[EndUnlock]
+
+; ----------------------------------------------------------------------------------------------------------------
+[UnlockTracks] 11
+   Track          Angel_North_P2P_rev  
+   Track          Campbell_r3_rev  
+   Track          EAST_ANGEL_r3_rev 
+   BonusTrack     speedway_sprint01
+   BonusTrack     Southside_cruise01
+[EndUnlock]
+
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 01 (NOVICE)---------------------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 1
+
+   Type        Circuit
+   Location    Engstrom_r1
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      fto       3     
+   Car         1           celica_2  1
+   Car         2           prelude   1
+   Car         3           fto       1
+   Car         4           focus_2   1
+   Car         5           integra   1
+      
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	-20.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         0 0 138           0 4 34   0.12        0 2 16 0.08 
+   CarDecal          1                 218 141 0                                 ; Type              Colour
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           5 255 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 2
+
+    Type       Circuit
+
+   Location    speedway_R2
+   
+   NumLaps     2
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      celica    3     
+   Car         1           fto       1
+   Car         2           golf      1
+   Car         3           neon      1
+   Car         4           focus_2   1
+   Car         5           integra   1
+   
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	-30.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         104 29 0          191 142 6  1.0       191 68 13 0.03 
+   CarDecal          4                 0 72 128                                  ; Type              Colour
+   CarWheel          22                64 64 64                                  ; Type              Colour
+   CarNeon           255 150 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 3
+
+    Type       Sprint
+   Location    Engstrom_sprint01 
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      dodge_srt 3     
+   Car         7           fto       1
+   Car         6           golf      1
+   Car         8           celica_2  1
+   
+   Time        Night
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         69 69 69          191 191 191 1        1 1 5 0.04 
+   CarDecal          8                 0 72 128                                  ; Type              Colour
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           5 255 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 4
+
+   Type        Circuit
+   Location    anderson_r1_rev 
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      punto     3     
+   Car         1           CRX       1
+   Car         2           CRX       1
+   Car         3           corsa     1
+   Car         4           corsa     1
+   Car         5           punto     1
+      
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	-20.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         104 0 121         191 56 191  0.5      0 4 34 0.20 
+   CarDecal          13                 245 245 245                               ; Type              Colour
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 5
+
+    Type        Circuit
+   Location    Downtown_r1
+   
+;   NumLaps     1
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      eclipse   3     
+   Car         1           eclipse   2
+   Car         2           eclipse   2 
+   Car         3           eclipse   1 
+   Car         4           eclipse   1 
+   Car         5           eclipse   1 
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	-15.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 0 0           156 0 0  1.0         51 0 0 0.14
+   CarDecal          20                 128 128 128                               ; Type              Colour
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 02 (VODAFONE SERIES)----------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 6
+
+   Type        Circuit
+
+   Location    Campbell_r1
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      corsa     3     
+   Car         1           corsa     1
+   Car         2           corsa     1
+   Car         3           corsa     1
+      
+   Time        Afternoon
+   Weather     Wet
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         12 86 0	       0 0 0  0.0 	    0 10 2 0.10 
+   CarDecal          8                 165 54 0                                  ; Type              Colour
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           5 255 5
+         
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 7
+   Type        Circuit
+   Location    Engstrom_r1_rev 
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      prelude   3     
+   Car         1           prelude   1
+   Car         2           prelude   1
+   Car         3           prelude   1
+   Car         4           prelude   1
+   Car         5           prelude   1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         4 0 34            0 173 49 0.0 	    0 86 86  0.20 
+   CarDecal          17                128 128 128                               ; Type              Colour
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           0 0 235
+          
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 8
+
+    Type       Circuit
+   Location    Southside_r3     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      rsx       3     
+   Car         1           rsx       1
+   Car         2           rsx       1
+   Car         3           rsx       1
+   Car         4           rsx       1
+   Car         5           rsx       1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         86 0 86 	       138 0 78 1.0 	    0 0 86 0.20 
+   CarDecal          1                 245 245 245                               ; Type              Colour
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           255 50 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 9
+
+    Type       Circuit
+   Location    EAST_ANGEL_r3     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      neon      3     
+   Car         1           neon      1
+   Car         2           neon      1
+   Car         3           neon      1
+   Car         4           neon      1
+   Car         5           neon      1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         128 128 128       255 255 255  0.3      0 0 0 0.0
+   CarDecal          6                 128 128 128                               ; Type              Colour
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+ 
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 10
+
+   Type        Circuit
+   Location    Engstrom_r2     
+   
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      ac_integra 3     
+   Car         1           ac_integra 1
+   Car         2           ac_integra 1
+   Car         3           ac_integra 1
+   Car         4           ac_integra 1
+   Car         5           ac_integra 1
+   
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         191 150 13        0 0 0  0.0 	    191 110 1 0.20 
+   CarDecal          11                0 0 235                               ; Type              Colour
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           0 0 235
+       
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 03 (NIGHT)--------------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 11
+
+   Type        Circuit
+
+;   Location    Engstrom_r1
+;   
+;   NumLaps     1
+
+   Location    Downtown_r1_rev  
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      peugeot_206  3     
+   Car         3           peugeot_206  1
+   Car         4           peugeot_206  1
+   Car         5           peugeot_206  1
+      
+   Time        Night
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         59 0 104 	       14 0 104 0.67 	    0 138 78 0.09 
+   CarDecal          21                 128 128 128                               ; Type              Colour
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           50 255 255
+       
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 12
+
+   Type        Circuit
+   Location    Campbell_r1_rev  
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      CRX       3     
+   Car         3           CRX       1
+   Car         4           CRX       1
+   Car         5           CRX       1
+   
+   Time        Night
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         104 0 0           191 148 39 1.00 	    191 1 165 0.10 
+   CarDecal          19                 128 128 128                              ; Type              Colour
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           255 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 13
+
+   Type       Circuit
+   Location    speedway_R1_REV
+  
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      mx5       3     
+   Car         3           mx5       1
+   Car         4           mx5       1
+   Car         5           mx5       1
+   
+   Time        Night
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         86 0 36  	       191 1 110  0.5 	    69 0 69 0.20 
+   CarDecal          6                 245 245 245                               ; Type              Colour
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           255 5 255
+      
+
+[EndRace]   
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 14
+
+   Type        ShowOff  
+   Location    Engstrom_cruise01
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      clio      3     
+   
+   Time        Night
+   Weather     Dry
+   Challenge   25000.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         255 255 255       60 60 60 0.3         0 0 0 0.0
+   CarDecal          6                 109 0 165                                 ; Type              Colour
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           109 0 165
+      		     
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 15
+
+   Type       Circuit
+
+;   Location    Engstrom_r1
+;   
+;   NumLaps     1
+
+   Location    speedway_R3
+   
+   NumLaps     6
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      s2000     3     
+   Car         3           s2000     3
+   Car         4           s2000     3
+   Car         5           s2000     3
+   
+   Time        Night
+   Weather     Wet
+   Challenge   1.0
+
+   AILevel	20.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         0 0 86  	       0 118 138   0.48     0 4 34 0.13 
+   CarDecal          21                128 128 128                               ; Type              Colour
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255 ;blue 
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 04 (CHALLENGES)--------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 16
+
+   Type        TimedLap 
+   Location    Campbell_r2
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      corolla   3   
+      
+   Time        Evening
+   Weather     Wet
+   Challenge   47.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         0 3 17 	       9 0 13 0.01 	    0 0 0 0.20 
+   CarDecal          6                 0 30 64
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 17
+
+    Type       ShowOff
+   Location    EAST_ANGEL_Cruise01
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      golf      3  
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   80000
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         173 0 0 	       34 0 0 0.14 	    2 0 0 0.04 
+   CarDecal          8                 0 72 128
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 18
+
+    Type       PerfectLap
+   Location    Southside_r3_rev
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      focus     3     
+
+   Time        Night
+   Weather     Dry
+   Challenge   80.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         0 0 86  	       1 55 191 0.67 	    78 0 138 0.05 
+   CarDecal          5                 245 245 245                               ; Type              Colour
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 19
+
+    Type       Speed
+   Location    Downtown_r2_rev 
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      beetle    3     
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   60.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         191 150 13        0 0 0  0.0 	    191 110 1 0.20 
+   CarDecal          22                0 0 235                               ; Type              Colour
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           0 0 235
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 20
+
+    Type       Circuit
+   Location    Southside_r1     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      IMP       0     
+   Car         8           s2000     3
+   
+   Time        Night
+   Weather     Wet
+   Challenge   1.0
+
+   AILevel	100.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         24 51 104         43 107 179  	    0 2 16 0.04 
+   CarDecal          -1                245 245 245                               ; Type              Colour
+   CarWheel          -1                188 127 38
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 05 (POINT TO POINT)--------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 21
+
+   Type        Circuit
+   Location    Campbell_P2P01_rev
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      civic_97  3     
+   Car         1           civic_97  1
+   Car         2           civic_97  1
+   Car         3           civic_97  1
+   Car         4           civic_97  1
+   Car         5           civic_97  1
+      
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         12 86 0	       0 0 0  0.0 	    0 10 2 0.10 
+   CarDecal          1                 0 88 1                               ; Type              Colour
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           5 255 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 22
+
+    Type       Circuit
+   Location    Downtown_P2P     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      vw_corrado 3     
+   Car         1           vw_corrado 1
+   Car         2           vw_corrado 1
+   Car         3           vw_corrado 1
+   Car         4           vw_corrado 1
+   Car         5           vw_corrado 1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+    
+   ;                 Base              Metal                Perl
+   CarColour         0 3 17 	       9 0 13 0.01 	    0 0 0 0.20 
+   CarDecal          6                 0 30 64
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 23
+
+    Type       Circuit
+
+;   Location    Engstrom_r1
+;   
+;   NumLaps     1
+
+   Location    speedway_P2P
+
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      focus_2   3     
+   Car         1           focus_2   1
+   Car         2           focus_2   1
+   Car         3           focus_2   1
+   Car         4           focus_2   1
+   Car         5           focus_2   1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 111 0 	       191 177 13 1.00 	    34 4 0 0.16 
+   CarDecal          3                 188 127 38
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           255 255 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 24
+
+    Type       Circuit
+   Location    AngelWest_p2p01
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      celica_2  3
+   Car         1           celica_2  1
+   Car         2           celica_2  1
+   Car         3           celica_2  1
+   Car         4           celica_2  1
+   Car         5           celica_2  1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         104 0 121         191 56 191  0.5 	    0 4 34 0.20 
+   CarDecal          17                 218 141 0                                 ; Type              Colour
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           255 5 255 
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 25
+
+    Type       Circuit
+   Location    Southside_p2p01_rev
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      350z      3
+   Car         1           350z      3
+   Car         2           350z      3
+   Car         3           350z      3
+   Car         4           350z      3
+   Car         5           350z      3
+   
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 89 0  	       161 191 24 1.00 	    191 6 6 0.20 
+   CarDecal          22                128 128 128                               ; Type              Colour
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 150 5
+          
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 06 (JAP IMPORT)--------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 26
+
+   Type        Circuit
+   Location    EAST_ANGEL_r1     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      mr2       3     
+   Car         1           mr2       2
+   Car         2           mr2       2
+   Car         3           mr2       2
+   Car         4           mr2       2
+   Car         5           mr2       2
+      
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         191 150 13        0 0 0  0.0 	    191 110 1 0.20 
+   CarDecal          8                 128 0 24
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 27
+
+    Type       Circuit
+   Location    AngelWest_r1_rev       
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      civicR    3      
+   Car         1           civicR    1
+   Car         2           civicR    1
+   Car         3           civicR    1
+   Car         4           civicR    1
+   Car         5           civicR    1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+
+   ;                 Base              Metal                Perl
+   CarColour         121 0 0	       156 0 0 1.0 	    51 0 0 0.14 
+   CarDecal          -1                 0 72 128
+   CarWheel          -1                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1 
+   
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 28
+
+    Type       Circuit
+   Location    Engstrom_r3     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      integra2  3      
+   Car         1           integra2  2
+   Car         2           integra2  2
+   Car         3           integra2  2
+   Car         4           integra2  2
+   Car         5           integra2  2
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         0 0 0	       1 55 191 0.67 	    78 0 138 0.09 
+   CarDecal          16                 128 128 128                               ; Type              Colour
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 29
+
+    Type       PerfectLap  
+   Location    Campbell_r2_rev  
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      mrs       3      
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   45.0
+
+   AILevel	0.0
+
+   ;                 Base              Metal                Perl
+   CarColour         12 86 0 	       17 121 0 1.0 	    0 4 17 0.11 
+   CarDecal          9                 165 54 0
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           255 150 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 30
+
+    Type       Circuit
+   Location    anderson_P2P01_rev
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      RX8       3     
+   Car         1           RX8       1
+   Car         2           RX8       1
+   Car         3           RX8       1
+   Car         4           RX8       1
+   Car         5           RX8       1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         4 0 34 	       0 173 49 0.0 	    0 86 86  0.20 
+   CarDecal          10                0 183 155 
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           255 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 07 (V8)-----------------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 31
+
+   Type        Circuit
+   Location    Angel_North_r3_rev 
+   
+   NumLaps     2
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      monaro    3     
+   Car         1           monaro    1
+   Car         2           monaro    1
+   Car         3           monaro    1
+   Car         4           monaro    1
+   Car         5           monaro    1
+      
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         0 138 138 	       0 34 29 0 	    0 34 29 0.05 
+   CarDecal          6                 128 128 128                               ; Type              Colour
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 32
+
+    Type       TimedLap 
+   Location    Downtown_r4      
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      falcon    3     
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   45.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         255 255 255       60 60 60  0.3      0 0 0 0.0
+   CarDecal          5                 32 32 32
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 33
+
+    Type       Circuit
+   Location    EAST_ANGEL_r2_rev 
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      camaro    3     
+   Car         1           camaro    1
+   Car         2           camaro    1
+   Car         3           camaro    1
+   Car         4           camaro    1
+   Car         5           camaro    1
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	-10.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         191 150 13        0 0 0  0.0 	    191 110 1 0.20 
+   CarDecal          20                 128 128 128                               ; Type              Colour
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 34
+
+    Type       Circuit
+
+;   Location    Engstrom_r1
+;   
+;   NumLaps     1
+
+   Location    speedway_R3_REV
+
+   NumLaps     5
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      trans     3     
+   Car         1           trans     2
+   Car         2           trans     2
+   Car         3           trans     2
+   Car         4           trans     2
+   Car         5           trans     2
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0	      
+      
+   ;                 Base              Metal                Perl
+   CarColour         121 0 0 	       156 0 0 1.0 	    51 0 0 0.14 
+   CarDecal          3                 0 72 128
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 35
+
+    Type       Circuit
+   Location    Downtown_r3      
+   
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      mustang2   3     
+   Car         1           mustang2   3
+   Car         2           mustang2   3
+   Car         3           mustang2   3
+   Car         4           mustang2   3
+   Car         5           mustang2   3
+   
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         128 128 128       255 255 255  0.3      0 0 0 0.0
+   CarDecal          10                0 72 128
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 08 (ALL-WHEEL DRIVE) ---------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 36
+
+   Type        Circuit
+   Location    Angel_North_r2      
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      IMP       3     
+   Car         1           Evo8      2
+   Car         2           evo6      2 
+   Car         3           wrx2      2 
+   Car         4           eclipse   2
+   Car         5           IMP       2
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         104 0 121         191 56 191  0.5 	    0 4 34 0.20 
+   CarDecal          18                 218 141 0                                 ; Type              Colour
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           255 5 255 
+      
+[EndRace]      
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 37
+
+   Type        Circuit
+   Location    AngelWest_r4           
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      evo6      3     
+   Car         1           Evo8      2
+   Car         2           IMP       2 
+   Car         3           wrx2      2 
+   Car         4           eclipse   2
+   Car         5           evo6      2
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	-10.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         191 150 13        0 0 0  0.0 	    191 110 1 0.20 
+   CarDecal          22                128 0 24
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5
+      
+[EndRace]      
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 38
+
+   Type        Circuit
+   Location    EAST_ANGEL_r2     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      wrx2      3     
+   Car         1           Evo8      3
+   Car         2           evo6      3 
+   Car         3           IMP       3 
+   Car         4           eclipse   3
+   Car         5           wrx2      3
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         4 0 34 	       0 173 49 0.0 	    0 86 86  0.20 
+   CarDecal          10                0 183 155 
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           109 0 165
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 39
+
+   Type        Circuit
+   Location    Southside_r2     
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      Evo8      3     
+   Car         1           IMP       3
+   Car         2           evo6      3 
+   Car         3           wrx2      3 
+   Car         4           eclipse   3
+   Car         5           Evo8      3
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         121 0 0	       156 0 0 1.0 	    51 0 0 0.14 
+   CarDecal          8                 0 72 128
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255 
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 40
+
+   Type        Circuit
+   Location    Campbell_r3      
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      gtr       3     
+   Car         1           Evo8      3
+   Car         2           evo6      3 
+   Car         3           wrx2      3 
+   Car         4           gtr       3
+   Car         5           IMP       3
+
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	5.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         24 51 104         43 107 179  	    0 2 16 0.04 
+   CarDecal          13                 245 245 245                               ; Type              Colour
+   CarWheel          55                188 127 38
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 09 (AMERICAN MUSCLE) --------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 41
+
+   Type        Sprint  
+   Location    Southside_sprint01
+  
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      camaro70  3     
+   Car         1           vette_2   2
+   Car         2           mustang68 2 
+   Car         3           camaro70  2 
+
+
+   Time        Evening
+   Weather     Wet
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         86 0 86 	       138 0 78 1.0 	    0 0 86 0.20 
+   CarDecal          16                39 0 64
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           255 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 42
+
+   Type        Circuit
+   Location    AngelWest_r3
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      mustang68 3     
+   Car         1           charger   2
+   Car         2           mustang68 2 
+   Car         3           vette_2   2 
+   Car         4           charger   2
+   Car         5           camaro70  2
+
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 89 0  	       161 191 24 1.00 	    191 6 6 0.20 
+   CarDecal          15                128 128 128                               ; Type              Colour
+   CarWheel          22                128 128 128                               ; Type              Colour
+   CarNeon           255 150 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 43
+
+   Type        Circuit
+   Location    Engstrom_r4_rev 
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      vette_2   3     
+   Car         3           mustang68 2 
+   Car         5           charger   2
+   Car         6           camaro70  2
+
+   Time        Afternoon
+   Weather     Wet
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         0 51 6 	       6 87 191 0.62 	    51 0 44 0.12 
+   CarDecal          6                 245 245 245
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 44
+
+   Type        Circuit
+   Location    anderson_r2_rev
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      charger   3     
+   Car         3           charger   2
+   Car         4           mustang68 2 
+   Car         5           vette_2   2 
+   Car         6           vette_2   2
+   Car         7           camaro70  2
+
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+  
+   ;                 Base              Metal                Perl
+   CarColour         0 0 86  	       0 118 138   0.48     0 4 34 0.13 
+   CarDecal          21                 128 128 128                               ; Type              Colour
+   CarWheel          43                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 45
+
+   Type        P2P  
+   Location    EAST_ANGEL_P2P01  
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      vette_zo6 2     
+   Car         4           vette_zo6 2
+   Car         5           mustang68 4 
+   Car         8           vette_zo6 2 
+   Car         7           vette_2   4
+   Car         6           charger   4
+
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	25.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         12 86 0 	       0 0 0  0.0 	    0 10 2 0.10 
+   CarDecal          2                 218 141 0 
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 255 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 10 (JAP SUPER CAR)----------------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 46
+
+   Type        Circuit
+   Location    anderson_r3_rev 
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      300zx     3     
+   Car         1           300zx     1
+   Car         2           300zx     1
+   Car         3           300zx     1
+   Car         4           300zx     1
+   Car         5           300zx     1
+      
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         4 0 34 	       0 173 49 0.0 	    0 86 86  0.20 
+   CarDecal          10                0 183 155 
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           255 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 47
+
+    Type       Sprint
+   Location    Angel_North_Sprint01
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      supra     3    
+   Car         6           supra     3
+   Car         7           supra     3
+   Car         8           supra     3
+   
+   Time        Night
+   Weather     Wet
+   Challenge   1.0
+
+   AILevel	100.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         104 29 0          191 142 6  1.0       191 68 13 0.03 
+   CarDecal          4                 0 72 128                                  ; Type              Colour
+   CarWheel          22                64 64 64                                  ; Type              Colour
+   CarNeon           255 150 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 48
+
+    Type       ShowOff  
+   Location    Downtown_Cruise01
+   
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      3000gt    2     
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   250000.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         104 0 121         191 56 191  0.5      0 4 34 0.20 
+   CarDecal          13                245 245 245                               ; Type              Colour
+   CarWheel          33                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 49
+
+    Type       Circuit
+   Location    Southside_r1_rev 
+   
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      NSX       0     
+   Car         2           NSX       0
+   Car         3           NSX       0
+   Car         4           NSX       0
+  
+   Time        Night
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 0 0           156 0 0  1.0         51 0 0 0.14
+   CarDecal          -1                 128 0 24
+   CarWheel          -1                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1      
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 50
+
+    Type       Circuit
+
+;   Location    Engstrom_r1
+;   
+;   NumLaps     1
+
+   Location    speedway_R1 
+  
+   NumLaps     6
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      NSX       3     
+   Car         4           NSX       3
+   Car         5           NSX       3
+   Car         6           NSX       3
+   Car         7           NSX       3
+   Car         8           NSX       3
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	5.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         128 128 128       255 255 255  0.3      0 0 0 0.0
+   CarDecal          20                 128 128 128                               ; Type              Colour
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 255 5 
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- CHAMPIONSHIP 11 (GRAND FINAL) --------------------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 51
+
+   Type        Circuit
+   Location    anderson_r4_rev 
+  
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      RX7       3     
+   Car         1           RX7       2
+   Car         2           supra     2 
+   Car         3           RX8       1 
+   Car         4           RX7       1 
+   Car         5           350z      1 
+   
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	4.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         59 0 104 	       14 0 104 0.67 	    0 138 78 0.09 
+   CarDecal          0                 128 128 128                               ; Type              Colour
+   CarWheel          16                128 128 128                               ; Type              Colour
+   CarNeon           5 5 255
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 52
+
+   Type        Circuit
+   Location    Downtown_r3_rev 
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      supra     4     
+   Car         2           Evo8      2 
+   Car         3           RX8       4
+   Car         4           NSX       3
+   Car         5           supra     3 
+   Car         6           NSX       3 
+
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 89 0  	       161 191 24 1.00 	    191 6 6 0.20 
+   CarDecal          0                 128 128 128                               ; Type              Colour
+   CarWheel          22                188 127 38
+   CarNeon           255 150 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 53
+
+   Type        Circuit
+   Location    EAST_ANGEL_r4_rev 
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      ac_nsx    4
+   Car         3           viper     2 
+   Car         4           GTR       3
+   Car         5           viper     2 
+   Car         6           vette_zo6 3
+   Car         7           ac_nsx    3
+  
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	-15.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         0 3 17 	       9 0 13 0.01 	    0 0 0 0.20 
+   CarDecal          0                 128 128 128                               ; Type              Colour
+   CarWheel          43                128 0 24
+   CarNeon           255 5 5
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 54
+
+   Type        Circuit
+   Location    Campbell_r4_rev  
+   
+   NumLaps     3
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      viper     0     
+   Car         4           GTR       0
+   Car         5           viper     0 
+   Car         6           3000gt    0 
+   Car         7           vette_zo6 0 
+   Car         8           ac_nsx    0 
+   
+   Time        Afternoon
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	10.0
+  
+   ;                 Base              Metal                Perl
+   CarColour         0 0 0  	       1 55 191 0.67 	    78 0 138 0.09 
+   CarDecal          -1                128 0 24
+   CarWheel          -1                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 55
+
+   Type        Circuit
+   Location    Southside_r4_rev 
+   
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      viper     4     
+   Car         4           viper     4
+   Car         5           viper     4 
+   Car         6           viper     4 
+   Car         7           viper     4 
+   Car         8           viper     4 
+   
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 0 0           156 0 0  1.0         51 0 0 0.14
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5      
+      
+[EndRace]   
+
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- DEV CHALLENGE 1 (for completing Arcade) ---------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 56
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Campbell_r4_rev
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      beetle    4   
+      
+   Time        Morning
+   Weather     Dry
+   Challenge   122.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 69 0 	       138 78 0 1 	    17 0 0 0.16 
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1      
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 57
+
+   DevChallenge
+   Type        TimedLap 
+   Location    AngelWest_r4
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      eclipse   4  
+      
+   Time        aFTERNOON
+   Weather     Dry
+   Challenge   135.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 69 0 	       138 78 0 1 	    17 0 0 0.16 
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1        
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 58
+
+   DevChallenge
+   Type        TimedLap 
+   Location    speedway_P2P_rev
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      ac_integra 4
+      
+   Time        Night
+   Weather     Dry
+   Challenge   70.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 69 0 	       138 78 0 1 	    17 0 0 0.16 
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1      
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 59
+
+   DevChallenge
+   Type        TimedLap 
+   Location    EAST_ANGEL_r2
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      350z      4
+      
+   Time        Evening
+   Weather     Dry
+   Challenge   68.5
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 69 0 	       138 78 0 1 	    17 0 0 0.16 
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1      
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 60
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Downtown_r1_rev
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      charger   4
+      
+   Time        Night
+   Weather     Dry
+   Challenge   48.5
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         121 69 0 	       138 78 0 1 	    17 0 0 0.16 
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1      
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- DEV CHALLENGE 2 (for completing Arcade) ---------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 61
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Engstrom_r2_rev
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      mustang68 4
+      
+   Time        Evening
+   Weather     Dry
+   Challenge   67.5
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         69 69 69	       191 191 191 1	    1 1 5 0.04
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1  
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 62
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Downtown_P2P     
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      3000gt    4
+      
+   Time        Morning
+   Weather     Dry
+   Challenge   78.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         69 69 69	       191 191 191 1	    1 1 5 0.04
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1  
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 63
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Southside_r2     
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      Evo8      4
+      
+   Time        Evening
+   Weather     Dry
+   Challenge   66.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         69 69 69	       191 191 191 1	    1 1 5 0.04
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1     
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 64
+
+   DevChallenge
+   Type        TimedLap 
+   Location    speedway_r3
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      s2000     4
+      
+   Time        Evening
+   Weather     Dry
+   Challenge   36.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         69 69 69	       191 191 191 1	    1 1 5 0.04
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1  
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 65
+
+   DevChallenge
+   Type        TimedLap 
+   Location    anderson_r4
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      RX7       4
+      
+   Time        Afternoon
+   Weather     Dry
+   Challenge   55.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         69 69 69	       191 191 191 1	    1 1 5 0.04
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1  
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- DEV CHALLENGE 3 (for completing Arcade) ---------------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 66
+
+   DevChallenge
+   Type        TimedLap 
+   Location    anderson_P2P01_rev
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      vette_zo6 4
+      
+   Time        Night
+   Weather     Dry
+   Challenge   87.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 111 0	       191 177 13 1.00	    34 4 0 0.16
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1     
+
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 67
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Campbell_r3      
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      GTR       4
+      
+   Time        Morning
+   Weather     Dry
+   Challenge   90.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 111 0	       191 177 13 1.00	    34 4 0 0.16
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1     
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 68
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Downtown_r3_rev 
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      supra     4
+      
+   Time        Afternoon
+   Weather     Dry
+   Challenge   90.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 111 0	       191 177 13 1.00	    34 4 0 0.16
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1     
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 69
+
+   DevChallenge
+   Type        TimedLap 
+   Location    EAST_ANGEL_r4_rev 
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      ac_nsx    4
+      
+   Time        Evening
+   Weather     Dry
+   Challenge   120.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 111 0	       191 177 13 1.00	    34 4 0 0.16
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1     
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 70
+
+   DevChallenge
+   Type        TimedLap 
+   Location    Southside_r4_rev 
+   NumLaps     1
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+   Car         Player      viper     4
+      
+   Time        Afternoon
+   Weather     Dry
+   Challenge   123.0
+
+   AILevel	0.0
+   
+   ;                 Base              Metal                Perl
+   CarColour         156 111 0	       191 177 13 1.00	    34 4 0 0.16
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           1 1 1     
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+; -------------------------- EXTREME NITRO SERIES (for completing Career) ----------------------------------------
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 71
+
+   ExtremeNitro
+   Type        Circuit
+   Location    speedway_r1       
+   
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      eclipse   4
+   Car         4           eclipse   4
+   Car         5           eclipse   4
+   Car         6           eclipse   4
+   Car         7           eclipse   4
+   Car         8           eclipse   4
+
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         0 0 0             191 6 6 0.69         104 0 0 0.0
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5      
+      
+[EndRace]      
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 72
+
+   ExtremeNitro
+   Type        Circuit
+   Location    Engstrom_r1_rev 
+   
+   NumLaps     2
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      evo6      4
+   Car         4           evo6      4
+   Car         5           evo6      4
+   Car         6           evo6      4
+   Car         7           evo6      4
+   Car         8           evo6      4
+
+   Time        Evening
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         0 0 0             191 6 6 0.69         104 0 0 0.0
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5      
+      
+[EndRace]      
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 73
+
+   ExtremeNitro
+   Type        Circuit
+   Location    Campbell_r1      
+   
+   NumLaps     2
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      IMP       4
+   Car         4           IMP       4
+   Car         5           IMP       4
+   Car         6           IMP       4
+   Car         7           IMP       4
+   Car         8           IMP       4
+
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         0 0 0             191 6 6 0.69         104 0 0 0.0
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5      
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 74
+
+   ExtremeNitro
+   Type        Circuit
+   Location    speedway_r3
+   
+   NumLaps     4
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      wrx2      4
+   Car         4           wrx2      4
+   Car         5           wrx2      4
+   Car         6           wrx2      4
+   Car         7           wrx2      4
+   Car         8           wrx2      4
+
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         0 0 0             191 6 6 0.69         104 0 0 0.0
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5      
+      
+[EndRace]   
+
+; ----------------------------------------------------------------------------------------------------------------
+
+[Race] 75
+
+
+
+   ExtremeNitro
+   Type        Circuit
+   Location    Downtown_r3    
+   
+   NumLaps     2
+
+;              Driver      Car      ModLevel (0=Stock, 1, 2, 3, 4=Prototype)   
+
+   Car         Player      GTR       4
+   Car         4           GTR       4
+   Car         5           GTR       4
+   Car         6           GTR       4
+   Car         7           GTR       4
+   Car         8           GTR       4
+
+   Time        Morning
+   Weather     Dry
+   Challenge   1.0
+
+   AILevel	0.0
+      
+   ;                 Base              Metal                Perl
+   CarColour         0 0 0             191 6 6 0.69         104 0 0 0.0
+   CarDecal          0                 128 0 24
+   CarWheel          55                128 128 128                               ; Type              Colour
+   CarNeon           255 5 5      
+      
+[EndRace]   
+
+
+;; ----------------------------------------------------------------------------------------------------------------
+;; useful stuff 
+;; ----------------------------------------------------------------------------------------------------------------
+;  (sanricardo !!!)
+; Engstrom_r1     
+; Engstrom_r2     
+; Engstrom_r3     
+; Engstrom_r4     
+; Engstrom_r1_rev 
+; Engstrom_r2_rev 
+; Engstrom_r3_rev 
+; Engstrom_r4_rev 
+; Engstrom_cruise01
+; Engstrom_sprint01
+; Engstrom_p2p01  
+; 
+; AngelWest_r1           
+; AngelWest_r2           
+; AngelWest_r3           
+; AngelWest_r4           
+; AngelWest_r1_rev       
+; AngelWest_r3_rev       
+; AngelWest_r2_rev       
+; AngelWest_r4_rev       
+; AngelWest_cruise01     
+; AngelWest_sprint01     
+; AngelWest_p2p01        
+; 
+; Downtown_r1      
+; Downtown_r2      
+; Downtown_r3      
+; Downtown_r4      
+; Downtown_r1_rev  
+; Downtown_r2_rev  
+; Downtown_r3_rev 
+; Downtown_r4_rev  
+; Downtown_P2P     
+; Downtown_Cruise01
+; Downtown_sprint  
+; Downtown_P2P     
+; 
+; Angel_North_r1      
+; Angel_North_r2      
+; Angel_North_r3      
+; Angel_North_r4      
+; Angel_North_r1_rev  
+; Angel_North_r2_rev  
+; Angel_North_r3_rev  
+; Angel_North_r4_rev  
+; Angel_North_Cruise01
+; Angel_North_Sprint01
+; Angel_North_P2P01   
+; 
+; Campbell_r1      
+; Campbell_r2      
+; Campbell_r3      
+; Campbell_r4      
+; Campbell_r1_rev  
+; Campbell_r2_rev  
+; Campbell_r3_rev  
+; Campbell_r4_rev  
+; Campbell_Cruise01
+; Campbell_Sprint01
+; Campbell_P2P01   
+; 
+; Southside_r1     
+; Southside_r2     
+; Southside_r3     
+; Southside_r4     
+; Southside_r1_rev 
+; Southside_r2_rev 
+; Southside_r3_rev 
+; Southside_r4_rev 
+; Southside_cruise01
+; Southside_sprint01
+; Southside_p2p01  
+; 
+; EAST_ANGEL_r1     
+; EAST_ANGEL_r2     
+; EAST_ANGEL_r3     
+; EAST_ANGEL_r4     
+; EAST_ANGEL_r1_rev 
+; EAST_ANGEL_r2_rev 
+; EAST_ANGEL_r3_rev 
+; EAST_ANGEL_r4_rev 
+; EAST_ANGEL_Cruise01
+; EAST_ANGEL_Sprint 
+; EAST_ANGEL_P2P01  
+;   
+; anderson_r1     
+; anderson_r2     
+; anderson_r3     
+; anderson_r4     
+; anderson_r1_rev 
+; anderson_r2_rev 
+; anderson_r3_rev 
+; anderson_r4_rev 
+; anderson_cruise01
+; anderson_sprint 
+; anderson_P2P01  
+;   
+; // cars  
+; 
+; 300zx 
+; 350z 
+; 3000gt 
+; ac_integra 
+; ac_nsx 
+; beetle  
+; camaro 
+; camaro70
+; celica  
+; celica_2 
+; civicR 
+; civic_97
+; clio  
+; corsa
+; CRX  
+; charger 
+; corolla 
+; dodge_srt 
+; eclipse 
+; evo6 
+; Evo8
+; falcon
+; focus  
+; fto 
+; golf 
+; GTR  
+; integra
+; integra2 
+; IMP  
+; mr2 
+; mrs
+; mx5 
+; mustang2 
+; mustang68 
+; monaro 
+; neon 
+; NSX  
+; peugeot_206  
+; prelude
+; punto 
+; rsx 
+; RX7  
+; RX8
+; s2000 
+; supra 
+; trans 
+; vette_2 
+; vette_zo6  
+; viper 
+; vw_corrado
+; wrx2
+; 
+
+
+

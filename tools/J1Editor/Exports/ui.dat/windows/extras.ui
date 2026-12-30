@@ -1,0 +1,220 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 10 
+[BeginUI]
+
+	BeginMovie FRAME_HUB -0.002 -0.001 1.000 1.000 
+		 Colour 0 0 0 0
+		 Movie hub_01
+		 Looped
+		 PlayFast
+	EndMovie
+
+	BeginBox BUTTONBOX_RIGHT 0.500 0.000 0.488 0.000 
+		 InactivePos 0.500 0.708 
+		 Colour 255 164 84 0
+	EndBox
+
+	BeginBox BUTTONBOX_LEFT 0.502 0.615 0.000 0.000 
+		 Colour 255 164 84 0
+	EndBox
+
+	BeginBox FRAME_BLACKTOP 0.000 0.000 1.000 0.044 
+		 Colour 255 0 0 0
+		 Transition GROW_LEFT 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_BOXBLUE 0.002 0.855 1.008 0.046 
+		 Colour 175 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.859 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_pan1
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.858 0.502 0.140 
+		 Colour 255 255 255 244
+		 Texture ui_test_pan2
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_pan1
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.002 0.040 0.505 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_test_pan2
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINESTOP 0.005 0.056 0.997 0.118 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 200 255 255 255
+		 VertexColour BOTLEFT 0 255 0 0
+		 VertexColour BOTRIGHT 200 255 255 255
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox MENUBG 0.098 0.167 0.559 0.706 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginMenu BACKMENU 0.003 0.208 0.993 0.592 
+		 Colour 0 255 255 255
+		 Font goodtime11 255 0 0 0
+		 HighFont goodtime11 255 0 0 0
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 HighlightItemHeight 0.030000
+		 Align Centre
+		 AddTexturedItem ""  ui_pan5_ora -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_ora -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_ora -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_ora -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_ora -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_ora -1 0.00 none -1 ADDITIVE
+		 AddTexturedItem ""  ui_pan5_ora -1 0.00 none -1 ADDITIVE
+		 Transition SLIDE_LR 0.50 0.00  
+	EndMenu
+
+	BeginMenu MENU 0.106 0.202 0.750 0.611 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 255 255
+		 HighFont concielian16 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 HighlightItemHeight 0.020000
+		 ClipMenu
+		 Align Left
+		 AddItem 0 0.00 videos -1 
+		 AddItem 1 0.30 replay -1 
+		 AddItem 2 0.30 save -1 
+		 AddItem 3 0.00 hiscores -1 
+		 AddItem 4 0.30 credits -1 
+		 AddItem 5 0.00 cheats -1 
+		 AddItem 6 0.00 done -1 
+		 Transition FADEIN 0.50 0.00  
+	EndMenu
+
+	BeginBox FRAME_SILVER2 0.002 0.189 1.000 0.008 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.30 0.00 1.00 
+		 Transition GROW_RIGHT 0.55 0.00 SWOOSH 
+	EndBox
+
+	BeginBox FRAME_SILVER1 0.094 0.177 0.005 0.683 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.00 1.00 0.00 
+		 Transition GROW_UP 0.50 0.20  
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox BUTTONBOX_LEFT(c) 0.502 0.615 0.000 0.000 
+		 Colour 255 164 84 0
+	EndBox
+
+	BeginBox LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginText TITLE 0.081 0.117 0.547 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font concielian18 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox ONLINEBG 0.000 0.852 1.000 0.050 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginText ONLINE 0.127 0.858 0.381 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 99 0
+		 HighFont goodtime11 255 253 159 67
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginBox BUTTONBOX 0.309 0.852 0.691 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.60 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.631 0.852 0.367 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+	EndBox
+
+	BeginBox SELECTA 0.488 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox BACK 0.701 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SEL_TEXT 0.551 0.858 0.156 0.042 
+		 Colour 0 255 175 0
+		 Caption 000008
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+	BeginText BACK_TEXT 0.759 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+[EndUI]

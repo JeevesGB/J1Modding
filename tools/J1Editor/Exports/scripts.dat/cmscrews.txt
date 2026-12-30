@@ -1,0 +1,723 @@
+;
+; .............................................................................................................................
+; .............................................................................................................................
+; .............................................................................................................................
+
+;
+;  CMS Crew def file
+;
+
+
+; 0 "Players Crew"
+; 1 "Urban Maulerz"
+; 2 "Angel West Brotherhood"           
+; 3 "Vixens"                    
+; 4 "The Wild Cats"
+; 5 "Omega Tau"                   
+; 6 "Public Chaos"
+; 7 "The Lordz"
+; 8 "Legion"
+
+
+; angel north           Urban Maulerz 		TK (*)		Circuit
+; campbell hills	AWB			Biggi		Sprint
+; downtown		Vixens			Sue yen		Cruising		   
+; sanricardo            The Wild Cats		Maria		Crew (sanricardo = engstrom)
+; angel west side	Omega Tau		Jack Walker	Best Car
+; southside		Public Chaos		Melody (*)	Car collection 
+; east angel		The Lordz		Poppa zee (*)   Gambling
+; west anderson		Legion			Carlos		Unofficial
+
+; .............................................................................................................................
+; ..**** Players crew **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    0
+  
+   ; Speedway
+   ; crews track list:  track name              route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "Angel SuperSpeedway"    "Speedway_r1"               1.81     1
+   Circuit              "Angel SuperSpeedway"    "Speedway_r2"               1.88     2
+   Circuit              "Angel SuperSpeedway"    "Speedway_r3"               2.00     3
+   Circuit              "Angel SuperSpeedway"    "Speedway_r4"               1.69     4
+   Circuit              "Angel SuperSpeedway"    "Speedway_r1_rev"           1.81     5
+   Circuit              "Angel SuperSpeedway"    "Speedway_r2_rev"           1.88     6
+   Circuit              "Angel SuperSpeedway"    "Speedway_r3_rev"           2.00     7
+   Circuit              "Angel SuperSpeedway"    "Speedway_r4_rev"           1.69     8
+   
+   P2P                  "Angel SuperSpeedway"    "Speedway_p2p"              4.70
+   P2P                  "Angel SuperSpeedway"    "Speedway_p2p_rev"          4.70
+   Cruise               "Angel SuperSpeedway"    "Speedway_cruise01"         0.0
+   Sprint               "Angel SuperSpeedway"    "Speedway_sprint01"         2.82
+   Illegal              "Angel SuperSpeedway"    "Speedway_p2p"              4.70
+
+[EndCrew]
+
+; .............................................................................................................................
+; ..**** Urban Maulerz **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    1
+  
+                        ; base                  metallic                   perl
+   CarColours           191 150 13              0 0 0 0.5                  191 110 1 0.10
+   NeonColour           4    
+   Wheels               43           
+   WheelColor           18
+
+;   CarColours           173 123 0               191   110   1   1.00           191 142 6    0.2
+;   NeonColour           5    
+;   Wheels               43           
+;   WheelColor           6
+      
+   EntranceFee          0
+   PrizeMoney           5000   3000   1000
+  
+                                                ; drive ability, concentration
+   DriverName           "T.K."                     		50.0          35.0          ; leader name
+   DriverName           "Bob 'Nails' Smith"        	40.0          50.0
+   DriverName           "Jonny 'The Finger'"       	45.0          45.0
+   DriverName           "Spike"                    	50.0          30.0
+   
+   ShortDriverName      "T.K."  
+   ShortDriverName      "'Nails'"   
+   ShortDriverName      "'The Finger'"   
+   ShortDriverName      "Spike"                   
+     
+   ; SANRICHARDO     
+   ; crews track list:  track name              route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "Engstrom District"    "Engstrom_r1"               2.53     1
+   Circuit              "Engstrom District"    "Engstrom_r2"               2.95     2
+   Circuit              "Engstrom District"    "Engstrom_r3"               1.82     3
+   Circuit              "Engstrom District"    "Engstrom_r4"               2.27     4
+   Circuit              "Engstrom District"    "Engstrom_r1_rev"           2.53     5
+   Circuit              "Engstrom District"    "Engstrom_r2_rev"           2.95     6
+   Circuit              "Engstrom District"    "Engstrom_r3_rev"           1.82     7
+   Circuit              "Engstrom District"    "Engstrom_r4_rev"           2.27     8
+   
+   P2P                  "Engstrom District"    "Engstrom_p2p01"            2.90
+   P2P                  "Engstrom District"    "Engstrom_p2p01_rev"        2.90
+   Cruise               "Engstrom District"    "Engstrom_cruise01"         0.00
+   Sprint               "Engstrom District"    "Engstrom_sprint01"         1.27
+   Illegal              "Engstrom District"    "Engstrom_p2p01"            2.90
+
+   
+   WillAttendAt         "Urban Maulerz"                              
+   WillAttendAt         "Angel West Brotherhood"                                
+   WillAttendAt         "Vixens"                             
+   WillAttendAt         "The Wild Cats"         
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+                                                                                                
+   ; Respect factors - !*!*! Keep in this order !*!*!
+   RespectFactor      0       ; CarCollection                    
+   RespectFactor      0       ; BestCar                    
+   RespectFactor      0       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor    100       ; Circuit                
+   RespectFactor      0       ; Sprint                 
+   RespectFactor      0       ; Bets                   
+   RespectFactor      0       ; Cruise                 
+   RespectFactor      0       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          20
+   ProbCircuit      40 
+   ProbP2P          20
+   ProbCruising     10
+   ProbSprint       20
+   
+   ; probabilites to impose event criteria
+   ProbTerritory      0 
+   ProbMake           0
+   ProbModel          0
+   
+   ; car tates       (make or territory) 
+   CarPref           None       
+   
+[EndCrew]
+
+; .............................................................................................................................
+; ..**** Angel West Brotherhood **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    2
+
+                        ; base                  metallic                   perl
+   CarColours           39 66 191               24 79 191 0.59             0 0 0 0.2
+   NeonColour           5    
+   Wheels               35           
+   WheelColor           2
+      
+   EntranceFee          1000
+   PrizeMoney           9000   4000    500
+  
+   DriverName           "Biggi Mombassa"              	55.0          60.0      ; leader name
+   DriverName           "Brother Clide"               	60.0          40.0
+   DriverName           "Sister Joane"                	50.0          35.0
+   DriverName           "Dec Spilsby"                 	45.0          45.0
+   
+   ShortDriverName           "Biggi"      
+   ShortDriverName           "Clide"       
+   ShortDriverName           "Joane"        
+   ShortDriverName           "Dec"         
+     
+   ; CAMPBELL HILLS     
+   ; crews track list:  track name           route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "Campbell Hills"    "Campbell_r1"               1.77     1
+   Circuit              "Campbell Hills"    "Campbell_r2"               1.67     2
+   Circuit              "Campbell Hills"    "Campbell_r3"               4.04     3
+   Circuit              "Campbell Hills"    "Campbell_r4"               5.00     4
+   Circuit              "Campbell Hills"    "Campbell_r1_rev"           1.77     5
+   Circuit              "Campbell Hills"    "Campbell_r2_rev"           1.67     6
+   Circuit              "Campbell Hills"    "Campbell_r3_rev"           4.04     7
+   Circuit              "Campbell Hills"    "Campbell_r4_rev"           5.00     8
+                                                                        
+   P2P                  "Campbell Hills"    "Campbell_P2P01"            5.30
+   P2P                  "Campbell Hills"    "Campbell_P2P01_rev"        5.30
+   Cruise               "Campbell Hills"    "Campbell_Cruise01"         0.00   
+   Sprint               "Campbell Hills"    "Campbell_Sprint01"         1.69
+   Illegal              "Campbell Hills"    "Campbell_P2P01"            5.30
+
+   WillAttendAt         "Urban Maulerz"                              
+   WillAttendAt         "Angel West Brotherhood"                                
+   WillAttendAt         "Vixens"                             
+   WillAttendAt         "The Wild Cats"         
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+                                                                                                
+   ; Respect factors - !*!*! Keep in this order !*!*!
+   RespectFactor      0       ; CarCollection                    
+   RespectFactor      0       ; BestCar                    
+   RespectFactor      0       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor     85       ; Circuit                
+   RespectFactor    100       ; Sprint                 
+   RespectFactor      0       ; Bets                   
+   RespectFactor      0       ; Cruise                 
+   RespectFactor      0       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          30
+   ProbCircuit      30 
+   ProbP2P          30
+   ProbCruising      0
+   ProbSprint       40
+   
+   ; probabilites to impose event criteria
+   ProbTerritory     0 
+   ProbMake          0
+   ProbModel         0
+   
+   ; car tates       (make or territory) 
+   CarPref           Japan
+          
+[EndCrew]
+
+; .............................................................................................................................
+; ..**** Vixens **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    3       
+  
+                        ; base                  metallic                   perl
+   CarColours           59 0 104              14 0 104 0.67           0 138 78   0.09
+   NeonColour           2    
+   Wheels               35           
+   WheelColor           2
+
+;   CarColours           0  0   86              191 191  56  0.5            0  138   78   0.11
+;   NeonColour           2    
+;   Wheels               38           
+;   WheelColor           2
+    
+   EntranceFee          2000
+   PrizeMoney           12000    5000     2000
+   
+   DriverName           "Sue Yen"                	60.0          50.0 ; leader name
+   DriverName           "Smoothy"                	45.0          60.0
+   DriverName           "Sally Wong"             	55.0          45.0
+   DriverName           "Katie Jinx"              	60.0          35.0
+   
+   ShortDriverName      "Sue"           
+   ShortDriverName      "Smoothy"               
+   ShortDriverName      "Sally"            
+   ShortDriverName      "Katie"        
+     
+   ; DOWNTOWN
+   ; crews track list:  track name           route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "Downtown Angel City"    "Downtown_r1"          2.15     1
+   Circuit              "Downtown Angel City"    "Downtown_r2"          2.31     2
+   Circuit              "Downtown Angel City"    "Downtown_r3"          3.96     3
+   Circuit              "Downtown Angel City"    "Downtown_r4"          1.74     4
+   Circuit              "Downtown Angel City"    "Downtown_r1_rev"      2.15     5
+   Circuit              "Downtown Angel City"    "Downtown_r2_rev"      2.31     6
+   Circuit              "Downtown Angel City"    "Downtown_r3_rev"      3.96     7
+   Circuit              "Downtown Angel City"    "Downtown_r4_rev"      1.74     8
+   
+   P2P                  "Downtown Angel City"    "Downtown_P2P"         4.10   
+   P2P                  "Downtown Angel City"    "Downtown_P2P_rev"     4.10   
+   Cruise               "Downtown Angel City"    "Downtown_Cruise01"    0.00   
+   Sprint               "Downtown Angel City"    "Downtown_sprint"      2.02  
+   Illegal              "Downtown Angel City"    "Downtown_P2P"         4.10
+   
+   WillAttendAt         "Urban Maulerz"                              
+   WillAttendAt         "Angel West Brotherhood"                                
+   WillAttendAt         "Vixens"                             
+   WillAttendAt         "The Wild Cats"         
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+                                                                                                
+   ; Respect factors - add up to 100 - !*!*! Keep in this order !*!*!
+   RespectFactor      0       ; CarCollection                    
+   RespectFactor      0       ; BestCar                    
+   RespectFactor      0       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor     70       ; Circuit                
+   RespectFactor      0       ; Sprint                 
+   RespectFactor      0       ; Bets                   
+   RespectFactor    100       ; Cruise                 
+   RespectFactor      0       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          20
+   ProbCircuit      20 
+   ProbP2P          20
+   ProbCruising     50
+   ProbSprint       10
+   
+   ; probabilites to impose event criteria
+   ProbTerritory     0 
+   ProbMake          0
+   ProbModel         0
+   
+   ; car tates       (make or territory) 
+   CarPref           USA
+          
+[EndCrew]
+
+
+; .............................................................................................................................
+; ..**** The Wild Cats **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    4
+
+                        ; base                  metallic                   perl
+   CarColours           0 0 0                   191 6 6 0.69               104 0 0 0.0
+   NeonColour           0    
+   Wheels               41           
+   WheelColor           6
+
+;   CarColours           0  29   104            74 107  0  1.0            0  89   104  0.20
+;   ;   CarColours           0  0   86              191 191  56  0.5            0  138   78   0.11
+;   NeonColour           2    
+;   Wheels               38           
+;   WheelColor           2
+       
+   EntranceFee          4000
+   PrizeMoney           16000   10000    3500
+  
+   DriverName           "Maria"          		60.0          60.0  ; leader name
+   DriverName           "Tina"           		60.0          30.0
+   DriverName           "Soto Marquez"   		50.0          60.0
+   DriverName           "Carmona Ortiz"  		55.0          45.0
+   
+   ShortDriverName      "Maria"          
+   ShortDriverName      "Tina"           
+   ShortDriverName      "Soto"   
+   ShortDriverName      "Carmona"  
+     
+   WillAttendAt         "Urban Maulerz"                              
+   WillAttendAt         "Angel West Brotherhood"                                
+   WillAttendAt         "Vixens"                             
+   WillAttendAt         "The Wild Cats"         
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+                                                                                                
+   ; ANGEL NORTH     
+   ; crews track list:  track name           route name                    dist(km) track difficulty (1 easy)  
+   Circuit              "Angel North Central"    "Angel_North_r1"          2.97     1
+   Circuit              "Angel North Central"    "Angel_North_r2"          3.33     2
+   Circuit              "Angel North Central"    "Angel_North_r3"          5.51     3
+   Circuit              "Angel North Central"    "Angel_North_r4"          6.88     4   
+   Circuit              "Angel North Central"    "Angel_North_r1_rev"      2.97     5
+   Circuit              "Angel North Central"    "Angel_North_r2_rev"      3.33     6
+   Circuit              "Angel North Central"    "Angel_North_r3_rev"      5.51     7
+   Circuit              "Angel North Central"    "Angel_North_r4_rev"      6.88     8
+      
+   P2P                  "Angel North Central"    "Angel_North_P2P01"       7.53
+   P2P                  "Angel North Central"    "Angel_North_P2P_rev"   7.53
+   Cruise               "Angel North Central"    "Angel_North_Cruise01"    0.00   
+   Sprint               "Angel North Central"    "Angel_North_Sprint01"    4.42
+   Illegal              "Angel North Central"    "Angel_North_P2P01"       7.53
+   
+   ; Respect factors - !*!*! Keep in this order !*!*!
+   RespectFactor      0       ; CarCollection                    
+   RespectFactor      0       ; BestCar                    
+   RespectFactor    100       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor     50       ; Circuit                
+   RespectFactor      0       ; Sprint                 
+   RespectFactor      0       ; Bets                   
+   RespectFactor      0       ; Cruise                 
+   RespectFactor      0       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          20
+   ProbCircuit      20 
+   ProbP2P          20
+   ProbCruising     40
+   ProbSprint       20
+   
+   ; probabilites to impose event criteria
+   ProbTerritory     20 
+   ProbMake          0
+   ProbModel         0
+   
+   ; car tates       (make or territory) 
+   CarPref           Mitsubishi
+          
+[EndCrew]
+
+
+; .............................................................................................................................
+; ..**** Omega Tau **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    5
+
+                        ; base                  metallic                   perl
+
+   CarColours           191 191 191             77 191 186 0.56            0 4 17 0.2
+   NeonColour           2    
+   Wheels               30          
+   WheelColor           2
+
+;;   CarColours           0  24  86               6  115  191  0.15          0  24  86   0.0
+;;   NeonColour           2    
+;;   Wheels               50           
+;;   WheelColor           9
+      
+   EntranceFee          6000
+   PrizeMoney           20000   10000   5000
+  
+   DriverName           "Jack Walker"   		70.0          80.0     ; leader name
+   DriverName           "Art"          		60.0          55.0
+   DriverName           "Billy Brown"   		65.0          70.0
+   DriverName           "Chuck"         		65.0          60.0
+   
+   ShortDriverName           "Jack"   
+   ShortDriverName           "Art"           
+   ShortDriverName           "Billy"           
+   ShortDriverName           "Chuck"
+              
+   ; ANGEL WEST SIDE
+   ; crews track list:  track name           route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "ANGEL Westside"    "AngelWest_r1"              1.77     1 
+   Circuit              "ANGEL Westside"    "AngelWest_r2"              4.21     2
+   Circuit              "ANGEL Westside"    "AngelWest_r3"              3.08     3
+   Circuit              "ANGEL Westside"    "AngelWest_r4"              6.51     4
+   Circuit              "ANGEL Westside"    "AngelWest_r1_rev"          1.77     5
+   Circuit              "ANGEL Westside"    "AngelWest_r3_rev"          4.21     6
+   Circuit              "ANGEL Westside"    "AngelWest_r2_rev"          3.08     7
+   Circuit              "ANGEL Westside"    "AngelWest_r4_rev"          6.51     8
+   
+   P2P                  "ANGEL Westside"    "AngelWest_p2p01"           3.92
+   P2P                  "ANGEL Westside"    "AngelWest_p2p01_rev"       3.92
+   Cruise               "ANGEL Westside"    "AngelWest_cruise01"        0.00
+   Sprint               "ANGEL Westside"    "AngelWest_sprint01"        1.23
+   Illegal              "ANGEL Westside"    "AngelWest_p2p01"           3.92
+
+   WillAttendAt         "Angel West Brotherhood"                                
+   WillAttendAt         "Vixens"                             
+   WillAttendAt         "The Wild Cats"         
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+                                                                                                
+   ; Respect factors - !*!*! Keep in this order !*!*!
+   RespectFactor      0       ; CarCollection                    
+   RespectFactor    100       ; BestCar                    
+   RespectFactor      0       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor      0       ; Circuit                
+   RespectFactor      0       ; Sprint                 
+   RespectFactor      0       ; Bets                   
+   RespectFactor      0       ; Cruise                 
+   RespectFactor      0       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          50
+   ProbCircuit      20 
+   ProbP2P          30
+   ProbCruising     20
+   ProbSprint       20
+   
+   ; probabilites to impose event criteria
+   ProbTerritory     30 
+   ProbMake          20
+   ProbModel         0
+   
+   ; car tates       (make or territory) 
+   CarPref           Toyota
+          
+[EndCrew]
+
+; .............................................................................................................................
+; ..**** Public Chaos **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    6
+       
+                        ; base                  metallic                   perl
+;   CarColours           52  52  52              191  191  191  0.33        52  52  52   0.0
+;   NeonColour           3    
+;   Wheels               53           
+;   WheelColor           7
+
+   CarColours           86  0  0                 156  0  0  0.34            0  0  86   0.08
+   NeonColour           0    
+   Wheels               34           
+   WheelColor           2
+  
+   EntranceFee          8000
+   PrizeMoney           27000   8000     4000
+   
+   DriverName           "Melody"             		75.0          90.0   ; leader name
+   DriverName           "Laura 'No More'"    	67.0          70.0
+   DriverName           "Crystal"            		60.0          80.0
+   DriverName           "JJ Flipin'"         		70.0          65.0
+   
+   ShortDriverName           "Melody"            
+   ShortDriverName           "Laura"   
+   ShortDriverName           "Crystal"           
+   ShortDriverName           "JJ"        
+
+   ; crews track list:  track name           route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "SouthSide Beach"    "Southside_r1"             2.86     1
+   Circuit              "SouthSide Beach"    "Southside_r2"             3.14     2
+   Circuit              "SouthSide Beach"    "Southside_r3"             3.35     3
+   Circuit              "SouthSide Beach"    "Southside_r4"             6.42     4
+   Circuit              "SouthSide Beach"    "Southside_r1_rev"         2.86     5
+   Circuit              "SouthSide Beach"    "Southside_r2_rev"         3.14     6
+   Circuit              "SouthSide Beach"    "Southside_r3_rev"         3.35     7
+   Circuit              "SouthSide Beach"    "Southside_r4_rev"         6.42     8
+                                                                        
+   P2P                  "SouthSide Beach"    "Southside_p2p01"          5.10
+   P2P                  "SouthSide Beach"    "Southside_p2p01_rev"      5.10
+   Cruise               "SouthSide Beach"    "Southside_cruise01"       0.00   
+   Sprint               "SouthSide Beach"    "Southside_sprint01"       2.39
+   Illegal              "SouthSide Beach"    "Southside_p2p01"          5.10
+
+   WillAttendAt         "Vixens"                             
+   WillAttendAt         "The Wild Cats"         
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+                                                                                                
+   ; Respect factors - !*!*! Keep in this order !*!*!
+   RespectFactor    100       ; CarCollection                    
+   RespectFactor      0       ; BestCar                    
+   RespectFactor      0       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor      0       ; Circuit                
+   RespectFactor      0       ; Sprint                 
+   RespectFactor      0       ; Bets                   
+   RespectFactor      0       ; Cruise                 
+   RespectFactor      0       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          30
+   ProbCircuit      30 
+   ProbP2P          30
+   ProbCruising      5
+   ProbSprint       15
+   
+   ; probabilites to impose event criteria
+   ProbTerritory     20 
+   ProbMake          10
+   ProbModel         10
+   
+   ; car tates       (make or territory) 
+   CarPref           None
+          
+[EndCrew]
+
+; .............................................................................................................................
+; ..**** The Lords **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    7
+
+                        ; base                  metallic                   perl
+   CarColours           156 111 0               191 177 13 1.00            34 4 0   0.16
+   NeonColour           5    
+   Wheels               55           
+   WheelColor           4
+       
+   EntranceFee          10000
+   PrizeMoney           30000   5000   1000
+  
+   DriverName           "Poppa Zee"                 	80.0          75.0       ; leader name
+   DriverName           "Jeffo 'Aieeee'"            	80.0          40.0
+   DriverName           "Slacko"                    	60.0          90.0
+   DriverName           "Quickhand Pop"             	75.0          75.0
+   
+   ShortDriverName           "Poppa"                
+   ShortDriverName           "Jeffo"           
+   ShortDriverName           "Slacko"                   
+   ShortDriverName           "Quickhand"            
+     
+   ; EAST ANGEL     
+   ; crews track list:  track name           route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r1"          3.14     1
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r2"          3.36     2
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r3"          2.92     3
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r4"          6.49     4
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r1_rev"      3.14     5
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r2_rev"      3.36     6
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r3_rev"      2.92     7
+   Circuit              "EAST ANGEL ISLAND"    "EAST_ANGEL_r4_rev"      6.49     8
+                                                                        
+   P2P                  "EAST ANGEL ISLAND"    "EAST_ANGEL_P2P01"       6.58
+   P2P                  "EAST ANGEL ISLAND"    "EAST_ANGEL_P2P01_rev"   6.58
+   Cruise               "EAST ANGEL ISLAND"    "EAST_ANGEL_Cruise01"    0.00   
+   Sprint               "EAST ANGEL ISLAND"    "EAST_ANGEL_Sprint"      1.98
+   Illegal              "EAST ANGEL ISLAND"    "EAST_ANGEL_P2P01"       6.58
+
+   WillAttendAt         "The Wild Cats"         
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+                                                                                                
+   ; Respect factors - !*!*! Keep in this order !*!*!
+   RespectFactor      0       ; CarCollection                    
+   RespectFactor      0       ; BestCar                    
+   RespectFactor      0       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor      0       ; Circuit                
+   RespectFactor      0       ; Sprint                 
+   RespectFactor    100       ; Bets                   
+   RespectFactor      0       ; Cruise                 
+   RespectFactor      0       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          50
+   ProbCircuit      20 
+   ProbP2P          20
+   ProbCruising      5
+   ProbSprint       15
+   
+   ; probabilites to impose event criteria
+   ProbTerritory     30 
+   ProbMake          20
+   ProbModel         20
+   
+   ; car tates       (make or territory) 
+   CarPref           USA
+          
+[EndCrew]
+
+; .............................................................................................................................
+; ..**** Legion **** ...................................................................................................
+; .............................................................................................................................
+
+[BeginCrew]    8
+       
+                        ; base                  metallic                   perl
+   CarColours           0 86 0                  79 191 24 0.51             0 24 173 0.06
+   NeonColour           1    
+   Wheels               32           
+   WheelColor           2
+
+;   CarColours           0  51  0                24  0  173  0.36           191   13   191   0.07
+;   NeonColour           3    
+;   Wheels               32           
+;   WheelColor           1
+  
+   EntranceFee          15000
+   PrizeMoney           50000   2000   500
+   
+   DriverName           "Carlos Carillos"                   	90.0          90.0            ; leader name
+   DriverName           "Toraidio 'Backfist'"              	85.0          80.0
+   DriverName           "Emilio DeMilla"                 	80.0          90.0
+   DriverName           "12 Bullet Virgilio"                	90.0          60.0
+   
+   ShortDriverName           "Carlos"                  
+   ShortDriverName           "'Backfist'"              
+   ShortDriverName           "Emilio"                   
+   ShortDriverName           "Virgilio"               
+    
+   ; WEST ANDERSON     
+   ; crews track list:  track name           route name                 dist(km) track difficulty (1 easy)  
+   Circuit              "West Anderson"    "anderson_r1"                1.21     1
+   Circuit              "West Anderson"    "anderson_r2"                1.96     2
+   Circuit              "West Anderson"    "anderson_r3"                1.63     3
+   Circuit              "West Anderson"    "anderson_r4"                2.16     4
+   Circuit              "West Anderson"    "anderson_r1_rev"            1.21     5
+   Circuit              "West Anderson"    "anderson_r2_rev"            1.96     6
+   Circuit              "West Anderson"    "anderson_r3_rev"            1.63     7
+   Circuit              "West Anderson"    "anderson_r4_rev"            2.16     8
+                                                                        
+   P2P                  "West Anderson"    "anderson_P2P01"             4.70
+   P2P                  "West Anderson"    "anderson_P2P01_rev"         4.70
+   Cruise               "West Anderson"    "anderson_cruise01"          0.00   
+   Sprint               "West Anderson"    "anderson_sprint"            1.69
+   Illegal              "West Anderson"    "anderson_P2P01"             4.70
+   
+
+   WillAttendAt         "Omega Tau"                                  
+   WillAttendAt         "Public Chaos"                               
+   WillAttendAt         "The Lordz"                                  
+   WillAttendAt         "Legion"                                     
+
+   ; Respect factors - add up to 100 - !*!*! Keep in this order !*!*!
+   RespectFactor      0       ; CarCollection                    
+   RespectFactor      0       ; BestCar                    
+   RespectFactor      0       ; Crew                   
+   RespectFactor    100       ; Damage                 
+   RespectFactor      0       ; Circuit                
+   RespectFactor      0       ; Sprint                 
+   RespectFactor      0       ; Bets                   
+   RespectFactor      0       ; Cruise                 
+   RespectFactor    100       ; Illegal                
+   RespectFactor      0       ; Host                   
+   
+   ; probabilites to host event types
+   ProbMix          20
+   ProbCircuit      30 
+   ProbP2P          40
+   ProbCruising      5
+   ProbSprint       25
+   
+   ; probabilites to impose event criteria
+   ProbTerritory     0 
+   ProbMake          0
+   ProbModel         0
+   
+   ; car tates       (make or territory) 
+   CarPref           None
+          
+[EndCrew]
+
+  
+

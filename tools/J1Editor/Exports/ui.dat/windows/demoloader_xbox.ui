@@ -1,0 +1,170 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 11 
+[BeginUI]
+
+	BeginBox FRAME_BG01 0.000 0.000 1.000 1.000 
+		 Colour 255 255 255 255
+		 Texture ui_background_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_SMOKE 0.000 0.000 1.000 1.000 
+		 Colour 100 0 0 0
+	EndBox
+
+	BeginBox FRAME_BOXBLUE 0.002 0.853 1.008 0.046 
+		 Colour 175 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.859 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.858 0.502 0.140 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE -0.002 0.138 1.008 0.046 
+		 Colour 255 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.505 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES2 -0.014 0.073 1.013 0.104 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_ONLINEBOX(C) 0.000 -0.004 1.000 0.046 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 Additive
+	EndBox
+
+	BeginBox CONTROLLER 0.262 0.319 0.400 0.533 
+		 Colour 255 255 255 255
+		 Texture ui_demo_controllerxbox
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText A_BUT 0.661 0.541 0.250 0.031 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText WHITE_BUT 0.661 0.641 0.256 0.031 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText Y_BUT 0.661 0.464 0.258 0.031 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText RTRIGG 0.471 0.343 0.282 0.033 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText LTRIGG 0.170 0.343 0.262 0.033 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText LTHUMB 0.078 0.507 0.184 0.033 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText START_BUT 0.077 0.587 0.192 0.031 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText RTHUMB 0.184 0.787 0.661 0.035 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText X_BUT 0.662 0.386 0.237 0.045 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox GAMELOGO 0.520 0.081 0.400 0.267 
+		 Colour 255 255 255 255
+		 Texture ui_logo
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText DPAD_UP 0.080 0.690 0.188 0.031 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime11 255 255 255 255
+		 Align Right
+	EndText
+
+[EndUI]

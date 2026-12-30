@@ -1,0 +1,304 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 14 
+[BeginUI]
+
+	BeginBox PICBG 0.000 0.177 1.000 0.675 
+		 VertexColour TOPLEFT 200 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 200 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginButton DONE_BUT 0.112 0.791 0.806 0.048 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian14 255 255 255 255
+		 HighFont concielian16 255 0 180 255
+		 Highlight
+		 Align Left
+		 UpButton RESET_BUT
+		 DownButton BRIGHT_BUT
+		 Transition FADEIN 0.50 1.00  
+	EndButton
+
+	BeginTicker TRACK 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 0 180 255
+		 TickerSpeed 0.26
+	EndTicker
+
+	BeginButton SHADOWS_BUT 0.112 0.346 0.806 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font CONCIELIAN14 255 255 255 255
+		 HighFont CONCIELIAN14 255 0 180 255
+		 Align Left
+		 UpButton DETAIL_BUT
+		 DownButton REFLECTION_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton REFLECTION_BUT 0.112 0.429 0.806 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font CONCIELIAN14 255 255 255 255
+		 HighFont CONCIELIAN14 255 0 180 255
+		 Align Left
+		 UpButton SHADOWS_BUT
+		 DownButton MOBLUR_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginBox VIB_ARROW1 0.113 0.381 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox VIB_ARROW2 0.271 0.379 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 1.00 0.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox MAP_ARROW2 0.270 0.459 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 1.00 0.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginText SHADOWS 0.153 0.385 0.116 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 232 106 23
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText REFLECTION 0.153 0.463 0.116 0.042 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 232 106 23
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginButton DETAIL_BUT 0.112 0.268 0.806 0.042 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font CONCIELIAN14 255 255 255 255
+		 HighFont CONCIELIAN14 255 0 180 255
+		 Align Left
+		 UpButton BRIGHT_BUT
+		 DownButton SHADOWS_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton MOBLUR_BUT 0.112 0.505 0.806 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font CONCIELIAN14 255 255 255 255
+		 HighFont CONCIELIAN14 255 0 180 255
+		 Align Left
+		 UpButton REFLECTION_BUT
+		 DownButton GLOW_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton GLOW_BUT 0.112 0.585 0.806 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font CONCIELIAN14 255 255 255 255
+		 HighFont CONCIELIAN14 255 0 180 255
+		 Align Left
+		 UpButton MOBLUR_BUT
+		 DownButton DOF_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginButton DOF_BUT 0.112 0.670 0.806 0.042 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font CONCIELIAN14 255 255 255 255
+		 HighFont CONCIELIAN14 255 0 180 255
+		 Align Left
+		 UpButton GLOW_BUT
+		 DownButton RESET_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginBox MAP_ARROW1 0.112 0.461 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox ARROW 0.113 0.538 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox ARROW 0.113 0.619 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox ARROW 0.112 0.705 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginText MOBLUR 0.153 0.542 0.116 0.042 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime11 255 232 106 23
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText GLOW 0.153 0.623 0.116 0.042 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 232 106 23
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DOF 0.153 0.708 0.116 0.042 
+		 Colour 0 0 0 0
+		 Caption 000011
+		 Font goodtime11 255 232 106 23
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginBox ARROW 0.271 0.538 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 1.00 0.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox ARROW 0.271 0.619 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 1.00 0.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox MAP_ARROW2 0.270 0.705 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 1.00 0.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginMeter DETAIL 0.143 0.312 0.188 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_opts_slider
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_opts_slider
+		 MeterVertexColour TOPLEFT 255 232 106 23
+		 MeterVertexColour TOPRIGHT 255 232 106 23
+		 MeterVertexColour BOTLEFT 255 232 106 23
+		 MeterVertexColour BOTRIGHT 255 232 106 23
+		 Transition FADEIN 0.50 0.50  
+	EndMeter
+
+	BeginBox MINUSSIGN1 0.113 0.312 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_opts_minus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox PLUSSIGN1 0.334 0.310 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_opts_plus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginButton BRIGHT_BUT 0.112 0.192 0.806 0.042 
+		 Colour 0 0 0 0
+		 Caption 000012
+		 Font CONCIELIAN14 255 255 255 255
+		 HighFont CONCIELIAN14 255 0 180 255
+		 Align Left
+		 UpButton DONE_BUT
+		 DownButton DETAIL_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginBox MINUSSIGN1 0.113 0.234 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_opts_minus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox PLUSSIGN1 0.334 0.234 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_opts_plus
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginMeter BRIGHT 0.143 0.236 0.188 0.029 
+		 Colour 255 50 50 50
+		 Texture ui_opts_slider
+		 UVs 0.00 1.00 0.00 1.00 
+		 MeterType HORIZONTAL
+		 MeterTexture ui_opts_slider
+		 MeterVertexColour TOPLEFT 255 232 106 23
+		 MeterVertexColour TOPRIGHT 255 232 106 23
+		 MeterVertexColour BOTLEFT 255 232 106 23
+		 MeterVertexColour BOTRIGHT 255 232 106 23
+		 Transition FADEIN 0.50 0.50  
+	EndMeter
+
+	BeginButton RESET_BUT 0.112 0.753 0.807 0.048 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 255 255
+		 HighFont concielian16 255 0 180 255
+		 Align Left
+		 UpButton DOF_BUT
+		 DownButton DONE_BUT
+		 Transition FADEIN 0.50 1.00  
+	EndButton
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000013
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+	BeginBox FRAME_METALLINE2 0.094 0.177 0.008 0.677 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition GROW_UP 0.50 0.20  
+	EndBox
+
+[EndUI]

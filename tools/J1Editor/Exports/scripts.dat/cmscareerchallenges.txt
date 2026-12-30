@@ -1,0 +1,76 @@
+
+; .............................................................................................................................
+; .............................................................................................................................
+; .............................................................................................................................
+
+;
+;  Career challenges
+;
+
+;   Respect       "Urban Maulerz"                                    
+;   Respect       "Angel West Brotherhood"                                
+;   Respect       "Black Sunrise"                             
+;   Respect       "The Wild Cats"        
+;   Respect       "Omega Tau"                                   
+;   Respect       "Public Chaos"                               
+;   Respect       "The Lordz"                                  
+;   Respect       "Legion"                                     
+
+; start conditions   
+
+;   Cash                       50000
+;   Crew                       Amber
+;   Respect                    "The Wild Cats"      1000
+;   CarCollection              CRX                  Modded
+      
+; lose conditions
+
+;   TimeIsGreaterThan          365
+;   CashIsLessThan             10000
+;   RaceLossesIsGreaterThan    5
+   
+; win conditions
+
+;   CashIsGreaterThen           500000
+;   OwnCars                    20
+;   OwnCar                     SKYLINE    5       
+;   BetWinnings                100000
+;   RaceWinnings               50000
+;   HasBeatenCrew              "The Lordz"          5
+;   HasWonRaceType             "Circuit"            20
+;   HasWonAtLocation           "EAST ANGEL ISLAND"  5
+;   HasWonPinkslips            5        
+
+;
+;       100.0f,   //   ERights_Attend,
+;       300.0f,   //   ERights_Race,
+;       700.0f,   //   ERights_Host,
+;      1000.0f,   //   ERights_Illegal,
+
+; .............................................................................................................................
+; .............................................................................................................................
+[StartChallenge]
+
+; data
+
+;   Name                       "MILLIONNAIRE"
+;   Desc                       "you've got one year to make $1,000,000"
+   
+; start conditions   
+
+   Cash                       10000
+   Respect                    "Urban Maulerz"            800                              
+   Respect                    "Angel West Brotherhood"   600                        
+   Respect                    "Black Sunrise"            500
+                           
+   CarCollection              CRX                  Unmodded
+      
+; lose conditions
+
+   TimeIsGreaterThan          365
+   
+; win conditions
+
+   CashIsGreaterThen           1000000
+   
+[EndChallenge]

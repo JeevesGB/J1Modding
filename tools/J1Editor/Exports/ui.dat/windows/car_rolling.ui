@@ -1,0 +1,474 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 31 
+[BeginUI]
+
+	Begin3d FRAME_CAR3D 0.000 0.000 1.000 1.000 
+		 Colour 0 0 0 0
+		 MoveMode CAMERA_AUTO
+		 CameraPosition -400.00 120.00 0.00 
+		 CameraLookAt 650.00 0.00 0.00 
+		 Atmosphere rolling
+	End3d
+
+	BeginBox FRAME_BOXBLUETOP 0.000 0.000 1.008 0.046 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_BOXBLUETOP -0.002 0.136 1.008 0.046 
+		 Colour 175 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP(c) 0.000 0.040 0.503 0.138 
+		 Colour 255 255 255 245
+		 Texture ui_green_pan2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP(c) 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_green_pan1
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINESTOP 0.005 0.056 0.997 0.118 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 200 255 255 255
+		 VertexColour BOTLEFT 0 255 0 0
+		 VertexColour BOTRIGHT 200 255 255 255
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_BOXBLUE 0.002 0.852 1.008 0.046 
+		 Colour 175 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP(C)(c) 0.000 0.860 0.503 0.142 
+		 Colour 255 255 255 244
+		 Texture ui_green_pan2
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_RED(c) 0.498 0.860 0.502 0.142 
+		 Colour 255 255 255 255
+		 Texture ui_green_pan1
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox RESULT_BG 0.073 0.202 0.853 0.583 
+		 Colour 160 0 0 0
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox DATA_BACK 0.073 0.653 0.853 0.142 
+		 Colour 150 0 0 0
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginText DATA_SPEED 0.347 0.670 0.073 0.031 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_GEAR 0.682 0.707 0.094 0.031 
+		 Colour 0 255 255 255
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_TORQUE 0.347 0.745 0.073 0.031 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_MAXSPEED 0.426 0.670 0.094 0.031 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_REVS 0.681 0.670 0.094 0.031 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_MAXTORQUE 0.426 0.745 0.094 0.031 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_SPEED_TEXT 0.175 0.670 0.155 0.031 
+		 Colour 0 255 255 255
+		 Caption 000006
+		 Font goodtime10 255 56 251 0
+		 HighFont goodtime10 255 236 236 1
+		 Align Right
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_TEXT 0.507 0.670 0.155 0.031 
+		 Colour 0 255 255 255
+		 Caption 000007
+		 Font goodtime10 255 0 255 0
+		 HighFont goodtime11 255 236 236 1
+		 Align Right
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_TORQUE_TEXT 0.138 0.742 0.192 0.031 
+		 Colour 0 255 255 255
+		 Caption 000008
+		 Font goodtime10 255 73 254 29
+		 HighFont goodtime11 255 236 236 1
+		 Align Right
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_TEXT 0.507 0.707 0.155 0.031 
+		 Colour 0 255 255 255
+		 Caption 000009
+		 Font goodtime10 255 0 255 0
+		 HighFont goodtime11 255 236 236 1
+		 Align Right
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_MAXREVS 0.782 0.670 0.094 0.031 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RESULT_TITLE 0.147 0.202 0.702 0.050 
+		 Colour 0 0 0 0
+		 Caption 000011
+		 Font concielian12 255 0 180 255
+		 HighFont concielian12 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RESULT_TORQUETEXT 0.084 0.342 0.289 0.050 
+		 Colour 0 0 0 0
+		 Caption 000012
+		 Font goodtime11 255 0 255 0
+		 HighFont goodtime11 255 255 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RESULT_SPEEDTEXT 0.527 0.343 0.316 0.050 
+		 Colour 0 0 0 0
+		 Caption 000013
+		 Font goodtime11 255 0 255 0
+		 HighFont goodtime11 255 255 236 1
+		 Align Right
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RESULT_TORQUE 0.447 0.343 0.125 0.050 
+		 Colour 0 0 0 0
+		 Caption 000014
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText RESULT_SPEED 0.847 0.344 0.066 0.050 
+		 Colour 0 0 0 0
+		 Caption 000015
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText DATA_BHP_TEXT 0.175 0.707 0.155 0.031 
+		 Colour 0 255 255 255
+		 Caption 000016
+		 Font goodtime10 255 51 255 0
+		 HighFont goodtime11 255 236 236 1
+		 Align Right
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_BHP 0.347 0.707 0.073 0.031 
+		 Colour 0 0 0 0
+		 Caption 000017
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText DATA_MAXBHP 0.426 0.707 0.094 0.031 
+		 Colour 0 0 0 0
+		 Caption 000018
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginBox DATA_TCLIGHT 1.049 0.731 0.050 0.050 
+		 Colour 255 0 255 0
+	EndBox
+
+	BeginText RESULT_BHPTEXT 0.085 0.254 0.285 0.050 
+		 Colour 0 0 0 0
+		 Caption 000019
+		 Font goodtime11 255 0 255 1
+		 HighFont goodtime11 255 255 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RESULT_BHP 0.446 0.255 0.125 0.050 
+		 Colour 0 0 0 0
+		 Caption 000020
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginBox RESULT_GRAPH 0.162 0.425 0.419 0.342 
+		 Colour 100 190 190 190
+		 Texture ui_graph
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 1.00  
+	EndBox
+
+	BeginBox RESULT_KEY 0.605 0.635 0.025 0.033 
+		 Colour 255 78 172 212
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox RESULT_KEY2 0.605 0.594 0.025 0.033 
+		 Colour 255 236 236 1
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginText RESULT_KEY3 0.641 0.635 0.161 0.033 
+		 Colour 0 0 0 0
+		 Caption 000021
+		 Font goodtime10 255 57 255 0
+		 HighFont goodtime11 255 255 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RESULT_KEY4 0.641 0.594 0.161 0.033 
+		 Colour 0 0 0 0
+		 Caption 000022
+		 Font goodtime10 255 57 255 0
+		 HighFont goodtime11 255 255 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginBox RESULT_XAXIS 0.162 0.712 0.419 0.002 
+		 Colour 255 90 90 90
+		 Transition FADEIN 0.50 1.00  
+	EndBox
+
+	BeginBox RESULT_YAXIS 0.200 0.425 0.002 0.342 
+		 Colour 255 90 90 90
+		 Transition FADEIN 0.50 1.00  
+	EndBox
+
+	BeginText RESULT_RPM 0.498 0.729 0.077 0.042 
+		 Colour 0 0 0 0
+		 Caption 000023
+		 Font goodtime10 255 0 0 0
+		 Align Right
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText RESULT_GRAPH 0.162 0.425 0.412 0.048 
+		 Colour 0 0 0 0
+		 Caption 000024
+		 Font goodtime11 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText RESULT_TEXT 0.459 0.255 0.316 0.050 
+		 Colour 0 0 0 0
+		 Caption 000025
+		 Font goodtime11 255 0 255 1
+		 HighFont goodtime11 255 255 236 1
+		 Align Right
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RESULT_BHPREV 0.779 0.256 0.125 0.050 
+		 Colour 0 0 0 0
+		 Caption 000026
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText RESULT_BHP_OLD 0.446 0.296 0.125 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 239 105 86
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText RESULT_TORQUE_OLD 0.447 0.381 0.125 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 239 105 86
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText RESULT_SPEED_OLD 0.847 0.390 0.066 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 239 105 86
+		 HighFont goodtime11 255 156 195 206
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginBox RESULT_KEY2 0.605 0.677 0.025 0.033 
+		 Colour 255 239 105 86
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginText RESULT_KEY5 0.641 0.677 0.161 0.033 
+		 Colour 0 0 0 0
+		 Caption 000027
+		 Font goodtime10 255 0 255 0
+		 HighFont goodtime10 255 255 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginBox MSGBG 0.000 0.806 1.000 0.046 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.40 0.00  
+	EndBox
+
+	BeginText MSG 0.000 0.808 1.000 0.038 
+		 Colour 0 0 0 0
+		 Font concielian14 255 0 180 255
+		 HighFont concielian14 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.547 0.042 
+		 Colour 0 0 0 0
+		 Caption 000028
+		 Font concielian18 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox BLUEBOX 0.322 0.852 0.678 0.060 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_ANILINE3 0.628 0.854 0.367 0.060 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox SEL_BUT 0.502 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SEL_TEXT 0.556 0.858 0.156 0.042 
+		 Colour 0 255 175 0
+		 Caption 000029
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.60 0.00  
+	EndText
+
+	BeginBox BACK_BUT 0.712 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText BACK_TEXT 0.767 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000030
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.60 0.00  
+	EndText
+
+[EndUI]

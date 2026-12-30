@@ -1,0 +1,44 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 10 
+[BeginUI]
+
+	BeginMenu MENU 0.106 0.202 0.814 0.596 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 255 255
+		 HighFont concielian16 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 HighlightItemHeight 0.030000
+		 ClipMenu
+		 Align Left
+		 AddItem 0 0.00 audio 1 
+		 AddItem 2 0.00 game 3 
+		 AddItem 4 0.00 control 5 
+		 AddItem 6 0.00 graph -1 
+		 AddItem 7 0.00 done 8 
+		 HelpText 0.000 1.250 1.000 0.050 concielian14 255 236 236 1 
+		 Transition FADEIN 0.75 0.00  
+	EndMenu
+
+	BeginText INSTRUCTION 0.000 1.250 0.233 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 0 0 0 0
+		 HighFont goodtime11 0 0 0 0
+		 Align Left
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+[EndUI]

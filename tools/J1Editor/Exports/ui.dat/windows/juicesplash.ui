@@ -1,0 +1,26 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 0 
+[BeginUI]
+
+	BeginBox WHYISTHISHERE_LETMEKNOW_RICH -0.119 0.132 0.090 0.120 
+		 Colour 0 0 0 0
+	EndBox
+
+	BeginMovie SPLASH 0.000 0.000 1.000 1.000 
+		 InactivePos 0.000 0.050 
+		 Colour 0 0 0 0
+		 Movie juicegames
+	EndMovie
+
+	BeginBox ATTRACT_LOGO 0.786 0.081 0.134 0.096 
+		 Colour 255 255 255 255
+		 Texture ui_logo
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+[EndUI]

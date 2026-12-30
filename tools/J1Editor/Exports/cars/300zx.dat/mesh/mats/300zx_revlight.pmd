@@ -1,0 +1,5 @@
+Material Program = Standard Alpha Blend
+Z-Write = FALSE
+Disable Fog = FALSE
+Z-Bias = 0.000000
+Alpha Texture = X:\data\cars\300ZX\textures\300ZX_REVLIGHT.ptd

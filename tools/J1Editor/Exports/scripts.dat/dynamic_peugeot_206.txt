@@ -1,0 +1,150 @@
+[BeginCar]
+
+MaxCollidees 10
+Primary
+Name 206
+Mass 1125
+Inertia 0.9 1.0 0.7
+CentreOfGravity 0.02 0.35 0.05
+FrontWeightDistribution 0.64
+LocalGravity 1.5
+TorqueCurveX 1000 2000 2800 3800 4750 5500 6300 7000 7500
+TorqueCurveY 0.75 0.85 0.91 0.97 1.00 0.96 0.84 0.60 0.0
+MaxTorque 159
+ReverseGearRatio -3.333
+ForwardGearRatios 3.455 1.87 1.36 1.051 0.861
+EngineInertia 0.8
+ClutchSpeed 5
+SteeringFactor 1.2
+SteeringSpeed 0.8
+PowerRangeMin 3200
+PowerRangeMax 6000
+ABS
+ASR
+ASRFactor 0.7
+TimeFactor 1
+
+[BeginLineCollider]
+ID 0
+Point -72 45 123
+End -72 -10 123
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 1
+Point 76 45 123
+End 76 -10 123
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 2
+Point -72 45 -138
+End -72 -9.7 -138
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 3
+Point 76 45 -138
+End 76 -9.7 -138
+[EndLineCollider]
+
+[BeginMeshCollider]
+ID 4
+File mesh\peugeot_206_chass_shad.ocd
+[EndMeshCollider]
+
+[BeginMeshCollidee]
+ID 4
+SurfaceType METAL
+Mu 0.6
+Restitution 0.0
+File mesh\peugeot_206_chass_collidee.ocd
+[EndMeshCollidee]
+
+[BeginTyreContact]
+ContactId 0
+MaxCompression 0.16
+Mu 2.2
+Restitution 0.2
+Stiffness 35000
+DampingRatio 0.25
+WeightDistribution 0.32
+LateralStiffness 40000
+LongitudinalStiffness 40000
+LateralMu 2.2
+LongitudinalMu 2.2
+MagicFormulaB 0.714
+MagicFormulaC 1.7
+MagicFormulaD 1.0
+MagicFormulaE -0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 1
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 2
+MaxCompression 0.18
+Stiffness 30000
+WeightDistribution 0.18
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 3
+[EndTyreContact]
+
+[BeginRigidContact]
+ContactId 4
+ClippingPlane 0 30 0 0 1 0
+MaxCompression 0.05
+Mu 0.8
+Restitution 0.0
+[EndRigidContact]
+
+[BeginSpringContact]
+ContactId 4
+ClippingPlane 0 30 0 0 -1 0
+MaxCompression 0.1
+Mu 0.8
+Restitution -1.0
+Stiffness 10000
+DampingRatio 0
+[EndSpringContact]
+
+[BeginWheel]
+WheelId 0
+WheelRadius 0.2979
+FinalDrive 3.925
+WheelInertia 1.2
+Width 0.2
+MaxSteerAngle 0.5
+BrakeMu 4000
+HandbrakeMu 0
+AxleMu 10
+Drive 1
+BaseHeight -0.1
+[EndWheel]
+
+[BeginWheel]
+WheelId 1
+[EndWheel]
+
+[BeginWheel]
+WheelId 2
+MaxSteerAngle 0
+BrakeMu 2000
+HandbrakeMu 3000
+BaseHeight -0.097
+Drive 0
+[EndWheel]
+
+[BeginWheel]
+WheelId 3
+[EndWheel]
+
+[EndCar]
+
+
+
+

@@ -1,0 +1,76 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 4 
+[BeginUI]
+
+	BeginButton DON_BUT 0.123 0.302 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Highlight
+		 Align Left
+		 UpButton VIB_BUT
+		 DownButton VIB_BUT
+		 Transition FADEIN 0.50 0.75  
+	EndButton
+
+	BeginTicker TRACK 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 236 236 1
+		 TickerSpeed 0.26
+	EndTicker
+
+	BeginButton VIB_BUT 0.119 0.208 0.758 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 Align Left
+		 UpButton DON_BUT
+		 DownButton DON_BUT
+		 Transition FADEIN 0.50 0.50  
+	EndButton
+
+	BeginBox VIB_ARROW1 0.119 0.246 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox VIB_ARROW2 0.307 0.246 0.038 0.050 
+		 Colour 255 255 255 255
+		 Texture ui_arrows
+		 UVs 1.00 0.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginText VIB 0.159 0.250 0.147 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 220 109 35
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText NEWTEXT 0.000 1.250 0.233 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 0 0 0 0
+		 Align Left
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+[EndUI]

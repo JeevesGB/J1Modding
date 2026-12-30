@@ -1,0 +1,106 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 3 
+[BeginUI]
+
+	BeginBox PICBG 0.000 0.177 1.000 0.675 
+		 VertexColour TOPLEFT 200 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 200 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_METALLINE2 0.083 0.177 0.008 0.677 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition GROW_UP 0.50 0.20  
+	EndBox
+
+	BeginMenu SONGMENU 0.161 0.267 0.752 0.563 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 HighlightItemHeight 0.030000
+		 ClipMenu
+		 Align Left
+		 Transition FADEIN 0.50 1.00  
+	EndMenu
+
+	BeginText NEWTEXT 0.105 0.198 0.273 0.052 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian14 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginTicker HELP 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 236 236 1
+		 TickerSpeed 0.25
+	EndTicker
+
+	BeginMenu TICKMENU 0.117 0.267 0.038 0.563 
+		 Colour 0 0 0 0
+		 MenuType VERTICAL
+		 ItemHeight 0.040000
+		 HighlightItemHeight 0.030000
+		 ClipMenu
+		 Align Centre
+		 Transition FADEIN 0.50 1.00  
+	EndMenu
+
+	BeginBox GREENLIGHT 0.374 0.192 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_yes
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox BLUEBOX 0.352 0.183 0.649 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginText NEWTEXT 0.570 0.189 0.284 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+	BeginBox NEWBOX 0.518 0.177 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selectb
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox SCROLLARROWS 0.090 0.533 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_arrow_mini
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 1.00  
+	EndBox
+
+[EndUI]

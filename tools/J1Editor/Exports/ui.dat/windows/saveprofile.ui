@@ -1,0 +1,16 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 0 
+[BeginUI]
+
+	BeginBox FRAME_BG01 0.000 0.000 1.000 1.000 
+		 Colour 255 255 255 255
+		 Texture UI_BETSCREEN_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+[EndUI]

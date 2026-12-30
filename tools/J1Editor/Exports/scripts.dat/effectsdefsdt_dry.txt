@@ -1,0 +1,13 @@
+;[BeginEffect]	wheelspin_tarmac
+;SAME_AS		wheelspin_base
+;[EndEffect]
+
+
+[BeginEffect]	skid_Tarmac
+SAME_AS		skid_Base
+[EndEffect]
+
+[BeginEffect]	tracks_tarmac
+SAME_AS		tracks_base
+[EndEffect]
+

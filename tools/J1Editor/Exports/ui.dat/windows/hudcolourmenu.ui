@@ -1,0 +1,90 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 6 
+[BeginUI]
+
+	BeginBox BGBOX 0.395 0.338 0.220 0.369 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	BeginMenu COLOURMENU 0.000 0.670 1.000 0.250 
+		 Colour 0 0 0 0
+		 MenuType HORIZONTAL
+		 ItemHeight 0.200000
+		 OptionCentered
+		 TextXOffset -60
+		 UnselectedOffset 3
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 Transition FADEIN 0.50 0.00  
+	EndMenu
+
+	BeginTicker HELP 0.000 1.250 1.000 0.050 
+		 Colour 0 50 50 50
+		 Font concielian14 255 236 236 1
+		 TickerSpeed 0.25
+		 Transition FADEIN 1.00 0.00  
+	EndTicker
+
+	BeginBox TIME_BG 0.403 0.348 0.200 0.067 
+		 Colour 255 255 170 0
+		 Texture ui_hud_pan
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText CURRENT 0.404 0.390 0.161 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian12 255 236 236 236
+		 Align Left
+	EndText
+
+	BeginText TIME 0.437 0.363 0.141 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font ds_digital 255 0 0 0
+		 Align Left
+	EndText
+
+	BeginBox NEWBOX 0.406 0.426 0.200 0.267 
+		 Colour 255 255 255 255
+		 Texture ui_dial_black
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox REVSBG 0.406 0.425 0.200 0.267 
+		 Colour 255 250 167 12
+		 Texture ui_dial
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SPEED 0.508 0.607 0.092 0.048 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font ds_digital 1 0 0 0
+		 Align Right
+	EndText
+
+	BeginText MPH 0.445 0.634 0.105 0.050 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font concielian10 255 236 236 236
+		 HighFont concielian10 255 236 236 236
+		 Align Right
+	EndText
+
+	BeginText GEAR 0.555 0.533 0.055 0.042 
+		 Colour 0 255 255 255
+		 Caption 000004
+		 Font ds_digital 255 0 0 0
+		 HighFont ds_digital 255 236 236 236
+		 Align Centre
+	EndText
+
+[EndUI]

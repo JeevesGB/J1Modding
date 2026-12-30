@@ -1,0 +1,36 @@
+[BeginAtmosphere]	0
+	
+	SkyColour			0 0 0
+	SkyAngle			50
+	HorizonColourFront	35 35 40
+	HorizonColourBack		35 35 40
+SkyColourFront		88 90 95
+SkyColourBack		88 90 95
+	ZenithColour		0 0 10
+	SkyHeightFactor		10.0
+
+        FogColourFront          35 35 40
+        FogColourBack           35 35 40
+        FogMin                  27
+        FogMax                  207
+	FogNear			0.0
+        FogFar                  2000.0
+	AmbientColour 	65 65 70
+	LightColour1 		75 75 80  
+      LightColour2            60 50 20  
+      LightColour3            -90 -90 -90
+	LightDirection1 	40.0 0
+	LightDirection2 	40.0 180
+	LightDirection3 	90.0 0.0
+
+	SkyLuminosity		0.05
+
+	Night
+	Wet
+	exposurebias -60
+	LightBlur	0.4
+
+	WorldShadowColour	255 255 255 50
+	WorldShadowAdditive
+
+[EndAtmosphere]

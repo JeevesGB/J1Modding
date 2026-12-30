@@ -1,0 +1,363 @@
+
+; .............................................................................................................................
+; .............................................................................................................................
+; .............................................................................................................................
+
+; Should be 6 crewmates in all
+
+; Recover
+; How long the driver can drive on High aggression before making mistakes - will recover in med and low 
+
+
+; ..............................................................................................................
+[BeginCrewmate]   0
+
+Name              "Player"
+ShortName         Player
+JoinThreshold     0
+JoinCrewIdx       0
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       0             ; prob factor of mistake in med mode  
+DrivingLimit         0           
+Recover        0             ; time for driving ability to drop to zero
+RecoverLimit   0             ; max level for Recover
+LearnRate            0             ; points per race
+ForgetRate           0             ; points per idle month
+
+[EndCrewmate]
+   
+; ..............................................................................................................
+[BeginCrewmate]   1
+
+Name              "Vito Davinchi"
+ShortName         Vito
+JoinThreshold     650
+JoinCrewIdx       1
+PhoneNumber       0789252627
+
+DrivingAbility       20              
+DrivingLimit         40
+Recover              15            ; time for driving ability to drop to zero
+RecoverLimit         45            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   2
+
+Name              "Scars"
+ShortName         Scars
+JoinThreshold     650
+JoinCrewIdx       2
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       25              
+DrivingLimit         40
+Recover              15            ; time for driving ability to drop to zero
+RecoverLimit         35            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   3
+
+Name              "Tommy"
+ShortName         Tommy
+JoinThreshold     650
+JoinCrewIdx       3
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       20              
+DrivingLimit         50
+Recover              20            ; time for driving ability to drop to zero
+RecoverLimit         45            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   4
+
+Name              "Jarred"
+ShortName         Jarred
+JoinThreshold     300
+JoinCrewIdx       4
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       25              
+DrivingLimit         40
+Recover              20            ; time for driving ability to drop to zero
+RecoverLimit         55            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   5
+
+Name              "Sen Chung"
+ShortName         Sen
+JoinThreshold     300
+JoinCrewIdx       5
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       30              
+DrivingLimit         60
+Recover              20            ; time for driving ability to drop to zero
+RecoverLimit         65            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   6
+
+Name              "Hard Nut"
+ShortName         Nut
+JoinThreshold     300
+JoinCrewIdx       6
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       35              
+DrivingLimit         60
+Recover              10            ; time for driving ability to drop to zero
+RecoverLimit         75            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   7
+
+Name              "Amber"
+ShortName         Amber
+JoinThreshold     800
+JoinCrewIdx       1
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       40              
+DrivingLimit         65
+Recover              20            ; time for driving ability to drop to zero
+RecoverLimit         85            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   8
+
+Name              "Fatboy"
+ShortName         Fatboy
+JoinThreshold     900
+JoinCrewIdx       2
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       45              
+DrivingLimit         70
+Recover              15            ; time for driving ability to drop to zero
+RecoverLimit         65            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   9
+
+Name              "Chief"
+ShortName         Chief
+JoinThreshold     800
+JoinCrewIdx       3
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       50              
+DrivingLimit         65
+Recover              20            ; time for driving ability to drop to zero
+RecoverLimit         80            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   10
+
+Name              "Selena Leang"
+ShortName         Selena
+JoinThreshold     500
+JoinCrewIdx       4
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       55              
+DrivingLimit         80
+Recover              20            ; time for driving ability to drop to zero
+RecoverLimit         75            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   11
+
+Name              "Montombo"
+ShortName         Monty
+JoinThreshold     600
+JoinCrewIdx       5
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       55              
+DrivingLimit         70
+Recover              30            ; time for driving ability to drop to zero
+RecoverLimit         95            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   12
+
+Name              "Bruiser"
+ShortName         Bruiser
+JoinThreshold     600
+JoinCrewIdx       6
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       50              
+DrivingLimit         80
+Recover              50            ; time for driving ability to drop to zero
+RecoverLimit         85            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   13
+
+Name              "Lote"
+ShortName         Lote
+JoinThreshold     700
+JoinCrewIdx       4
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       60              
+DrivingLimit         90
+Recover              40            ; time for driving ability to drop to zero
+RecoverLimit         95            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   14
+
+Name              "Sue"
+ShortName         Sue
+JoinThreshold     800
+JoinCrewIdx       5
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       50              
+DrivingLimit         95
+Recover              45            ; time for driving ability to drop to zero
+RecoverLimit         80            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   15
+
+Name              "August"
+ShortName         August
+JoinThreshold     800
+JoinCrewIdx       6
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       55              
+DrivingLimit        100
+Recover              50            ; time for driving ability to drop to zero
+RecoverLimit         95            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   16
+
+Name              "Johny"
+ShortName         Johny
+JoinThreshold     900
+JoinCrewIdx       4
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       70              
+DrivingLimit         95
+Recover              60            ; time for driving ability to drop to zero
+RecoverLimit        100            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+; ..............................................................................................................
+[BeginCrewmate]   17
+
+Name              "Scars 8"
+ShortName         Scars8
+JoinThreshold     900
+JoinCrewIdx       5
+PhoneNumber       0789252627
+
+; Skills (0 - 100)
+DrivingAbility       50              
+DrivingLimit        100
+Recover              60            ; time for driving ability to drop to zero
+RecoverLimit        100            ; max level for Recover
+LearnRate            1.2           ; points per race
+ForgetRate           0.5           ; points per idle month
+
+[EndCrewmate]   
+
+
+
+
+
+
+
+
+
+
+
+

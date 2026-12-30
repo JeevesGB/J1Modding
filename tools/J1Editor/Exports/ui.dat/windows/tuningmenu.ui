@@ -1,0 +1,49 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 11 
+[BeginUI]
+
+	BeginBox INFOBOX 0.000 0.808 1.000 0.042 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginMenu MENU 0.078 0.635 0.842 0.204 
+		 Colour 0 0 0 0
+		 MenuType HORIZONTAL
+		 ItemHeight 0.150000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 AddTexturedItem ui_airfilter_off  ui_airfilter_on -1 1.00 induction 0 
+		 AddTexturedItem ui_suspension_off  ui_suspension_on -1 1.00 suspension 1 
+		 AddTexturedItem ui_spring_off  ui_spring_on -1 0.00 ride 2 
+		 AddTexturedItem ui_backbox_off  ui_backbox_on -1 1.00 exhaust 3 
+		 AddTexturedItem ui_gears_off  ui_gears_on -1 1.00 gears 4 
+		 AddTexturedItem ui_brake_off  ui_brake_on -1 1.00 brake 5 
+		 AddTexturedItem ui_tyre_off  ui_tyre_on -1 1.00 tyre 6 
+		 AddTexturedItem ui_turbo_off  ui_turbo_on -1 1.00 turbo 7 
+		 AddTexturedItem ui_nitro_off  ui_nitro_on -1 1.00 nitro 8 
+		 AddTexturedItem ui_computer_off  ui_computer_on -1 0.00 chip 9 
+		 HelpText 0.000 0.808 1.000 0.042 goodtime10 255 255 255 255 
+		 Transition FADEIN 1.00 0.00  
+	EndMenu
+
+	BeginText VIEWCARTEXT 0.132 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox VIEWCARBUT 0.081 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selectb
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+[EndUI]

@@ -1,0 +1,1329 @@
+;;
+;;
+;;
+;; UI CONTROLS
+;;
+;;
+;;
+;;
+
+[BeginActionMap]
+Name UI
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+;OneShot
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+;OneShot
+Control GAMEPAD_LEFT_THUMB_X
+Sign NEGATIVE
+Deadzone 0.6
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_X
+Sign NEGATIVE
+Deadzone 0.6
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+;OneShot
+Control GAMEPAD_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+;OneShot
+Control GAMEPAD_LEFT_THUMB_X
+Deadzone 0.6
+[EndAction]
+
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control GAMEPAD_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_X
+Deadzone 0.6
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+;OneShot
+Control GAMEPAD_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+;OneShot
+Control GAMEPAD_LEFT_THUMB_Y
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control GAMEPAD_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_Y
+Deadzone 0.6
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+;OneShot
+Control GAMEPAD_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+;OneShot
+Control GAMEPAD_LEFT_THUMB_Y
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control GAMEPAD_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_Y
+Sign NEGATIVE
+Deadzone 0.6
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control GAMEPAD_CROSS
+[EndAction]
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control GAMEPAD_TRIANGLE
+[EndAction]
+
+[BeginAction]
+Name BACK2
+Type DIGITAL
+OneShot
+Control GAMEPAD_TRIANGLE
+[EndAction]
+
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name SELECT3
+Type DIGITAL
+OneShot
+Control GAMEPAD_SQUARE
+[EndAction]
+
+[BeginAction]
+Name SELECT4
+Type DIGITAL
+OneShot
+Control GAMEPAD_R1
+[EndAction]
+
+[BeginAction]
+Name SELECT5
+Type DIGITAL
+OneShot
+Control GAMEPAD_L1
+[EndAction]
+
+[BeginAction]
+Name START
+Type DIGITAL
+OneShot
+Control GAMEPAD_START
+[EndAction]
+
+[BeginAction]
+Name AXIS1_X
+Type ANALOGUE
+Control GAMEPAD_LEFT_THUMB_X
+Deadzone 0.3
+[EndAction]
+
+[BeginAction]
+Name AXIS1_Y
+Type ANALOGUE
+Control GAMEPAD_LEFT_THUMB_Y
+Deadzone 0.3
+[EndAction]
+
+[BeginAction]
+Name AXIS2_X
+Type ANALOGUE
+Control GAMEPAD_RIGHT_THUMB_X
+Deadzone 0.3
+[EndAction]
+
+[BeginAction]
+Name AXIS2_Y
+Type ANALOGUE
+Control GAMEPAD_RIGHT_THUMB_Y
+Deadzone 0.3
+[EndAction]
+
+[BeginAction]
+Name START
+Type DIGITAL
+OneShot
+Control WHEEL_START
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control WHEEL_CROSS
+[EndAction]
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control WHEEL_TRIANGLE
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control WHEEL_ACCELERATOR
+[EndAction]
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control WHEEL_BRAKE
+[EndAction]
+
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control WHEEL_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name SELECT3
+Type DIGITAL
+OneShot
+Control WHEEL_SQUARE
+[EndAction]
+
+[BeginAction]
+Name SELECT4
+Type DIGITAL
+OneShot
+Control WHEEL_R1
+[EndAction]
+
+[BeginAction]
+Name SELECT5
+Type DIGITAL
+OneShot
+Control WHEEL_L1
+[EndAction]
+
+
+[BeginAction]
+Name UP
+Type DIGITAL
+Control WHEEL_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control WHEEL_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+Control WHEEL_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control WHEEL_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+Control WHEEL_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control WHEEL_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+Control WHEEL_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control WHEEL_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name AXIS2_X
+Type ANALOGUE
+Control WHEEL_STEERING
+Deadzone 0.0
+[EndAction]
+
+[BeginAction]
+Name AXIS2_Y
+Type ANALOGUE
+Control WHEEL_L1
+Control2 WHEEL_R1
+[EndAction]
+
+[EndActionMap]
+
+;;
+;;
+;;
+;; DRIVER OPTION 1 CONTROLS
+;;
+;;
+;;
+;;
+
+[BeginActionMap]
+Name DRIVER1
+
+[BeginAction]
+Name NEXTCAR
+Type DIGITAL
+OneShot
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+OneShot
+Control GAMEPAD_START
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control GAMEPAD_CROSS
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control GAMEPAD_LEFT_THUMB_X
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control GAMEPAD_CROSS
+Attack 5
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control GAMEPAD_SQUARE
+Attack 10
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control GAMEPAD_L1
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control GAMEPAD_TRIANGLE
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_L2
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_R2
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control GAMEPAD_SELECT
+[EndAction]
+
+[BeginAction]
+Name RESET
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control GAMEPAD_R1
+[EndAction]
+
+[BeginAction]
+Name DRIVER_HORN
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_UP
+Type DIGITAL
+Control GAMEPAD_DPAD_UP
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_RIGHT
+Type DIGITAL
+Control GAMEPAD_DPAD_RIGHT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_DOWN
+Type DIGITAL
+Control GAMEPAD_DPAD_DOWN
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_LEFT
+Type DIGITAL
+Control GAMEPAD_DPAD_LEFT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_UP
+Type DIGITAL
+Control GAMEPAD_R2
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_DOWN
+Type DIGITAL
+Control GAMEPAD_L2
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_CAMERA_PAN
+Type ANALOGUE
+Control GAMEPAD_RIGHT_THUMB_X
+Deadzone 0.3
+[EndAction]
+
+[EndActionMap]
+
+;;
+;;
+;;
+;; DRIVER OPTION 2 CONTROLS
+;;
+;;
+;;
+;;
+
+[BeginActionMap]
+Name DRIVER2
+
+[BeginAction]
+Name NEXTCAR
+Type DIGITAL
+OneShot
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+OneShot
+Control GAMEPAD_START
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control GAMEPAD_CROSS
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control GAMEPAD_LEFT_THUMB_X
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control GAMEPAD_RIGHT_THUMB_Y
+Sign POSITIVE
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control GAMEPAD_RIGHT_THUMB_Y
+Sign NEGATIVE
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control GAMEPAD_L1
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control GAMEPAD_TRIANGLE
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_L2
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_R2
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control GAMEPAD_SELECT
+[EndAction]
+
+[BeginAction]
+Name RESET
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control GAMEPAD_R1
+[EndAction]
+
+[BeginAction]
+Name DRIVER_HORN
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_UP
+Type DIGITAL
+Control GAMEPAD_DPAD_UP
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_RIGHT
+Type DIGITAL
+Control GAMEPAD_DPAD_RIGHT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_DOWN
+Type DIGITAL
+Control GAMEPAD_DPAD_DOWN
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_LEFT
+Type DIGITAL
+Control GAMEPAD_DPAD_LEFT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_UP
+Type DIGITAL
+Control GAMEPAD_R2
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_DOWN
+Type DIGITAL
+Control GAMEPAD_L2
+OneShot
+[EndAction]
+
+
+;[BeginAction]
+;Name DRIVER_CAMERA_PAN
+;Type ANALOGUE
+;Control GAMEPAD_RIGHT_THUMB_X
+;Deadzone 0.3
+;[EndAction]
+
+[EndActionMap]
+
+
+;;
+;;
+;;
+;; DRIVER OPTION 3 CONTROLS
+;;
+;;
+;;
+;;
+
+[BeginActionMap]
+Name DRIVER3
+
+[BeginAction]
+Name NEXTCAR
+Type DIGITAL
+OneShot
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+OneShot
+Control GAMEPAD_START
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control GAMEPAD_CROSS
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control GAMEPAD_LEFT_THUMB_X
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control GAMEPAD_CROSS
+Attack 5
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control GAMEPAD_SQUARE
+Attack 10
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control GAMEPAD_L1
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control GAMEPAD_TRIANGLE
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_RIGHT_THUMB_Y
+Sign NEGATIVE
+Deadzone 0.6
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_RIGHT_THUMB_Y
+Sign POSITIVE
+Deadzone 0.6
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control GAMEPAD_SELECT
+[EndAction]
+
+[BeginAction]
+Name RESET
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control GAMEPAD_R1
+[EndAction]
+
+[BeginAction]
+Name DRIVER_HORN
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_UP
+Type DIGITAL
+Control GAMEPAD_DPAD_UP
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_RIGHT
+Type DIGITAL
+Control GAMEPAD_DPAD_RIGHT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_DOWN
+Type DIGITAL
+Control GAMEPAD_DPAD_DOWN
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_LEFT
+Type DIGITAL
+Control GAMEPAD_DPAD_LEFT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_UP
+Type DIGITAL
+Control GAMEPAD_R2
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_DOWN
+Type DIGITAL
+Control GAMEPAD_L2
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_CAMERA_PAN
+Type ANALOGUE
+Control GAMEPAD_L2 
+Control2 GAMEPAD_R2
+[EndAction]
+
+[EndActionMap]
+
+;;
+;;
+;;
+;; DEBUG CONTROLS
+;;
+;;
+;;
+;;
+
+[BeginActionMap]
+Name DEBUG
+
+[BeginAction]
+Name DEBUG_LDPAD_LEFT
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_RIGHT
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_LEFT_REPEAT
+Type DIGITAL
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_RIGHT_REPEAT
+Type DIGITAL
+Control GAMEPAD_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_UP_REPEAT
+Type DIGITAL
+Control GAMEPAD_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_DOWN_REPEAT
+Type DIGITAL
+Control GAMEPAD_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_LEFT
+Type DIGITAL
+OneShot
+Control GAMEPAD_SQUARE
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_RIGHT
+Type DIGITAL
+OneShot
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_TRIANGLE
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_CROSS
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RTHUMB
+Type DIGITAL
+OneShot
+Control GAMEPAD_RIGHT_THUMB
+Deadzone 0.3
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ZOOM_IN
+Type ANALOGUE
+Control GAMEPAD_R1
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ZOOM_OUT
+Type ANALOGUE
+Control GAMEPAD_L1
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE1_X
+Type ANALOGUE
+Control GAMEPAD_LEFT_THUMB_Y
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE1_Y
+Type ANALOGUE
+Control GAMEPAD_LEFT_THUMB_X
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE2_X
+Type ANALOGUE
+Control GAMEPAD_RIGHT_THUMB_Y
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE2_Y
+Type ANALOGUE
+Control GAMEPAD_RIGHT_THUMB_X
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_AXIS_X
+Type ANALOGUE
+Control GAMEPAD_DPAD_LEFT
+Control2 GAMEPAD_DPAD_RIGHT
+Attack 1
+Decay 2
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_AXIS_Y
+Type ANALOGUE
+Control GAMEPAD_DPAD_DOWN
+Control2 GAMEPAD_DPAD_UP
+Attack 1
+Decay 2
+[EndAction]
+
+[BeginAction]
+Name DEBUG_BACK
+Type DIGITAL
+Control GAMEPAD_SELECT
+OneShot
+[EndAction]
+
+[EndActionMap]
+
+
+;;
+;;
+;;
+;; WHEEL RACING CONTROLS
+;;
+;; class A device - doesnt have full complement of buttons
+;; use gamepad for tactics and reset. Have gears (up/down), nos, reverse, handbrake, rearview (and change camera if poss)
+
+
+[BeginActionMap]
+Name WHEELA
+
+[BeginAction]
+Name NEXTCAR
+Type DIGITAL
+OneShot
+Control GAMEPAD_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+OneShot
+Control GAMEPAD_START
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control GAMEPAD_CROSS
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control WHEEL_BUTTON2
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control WHEEL_BUTTON3
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control WHEEL_BUTTON4
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control WHEEL_BUTTON5
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control WHEEL_BUTTON6
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+OneShot
+Control WHEEL_BUTTON7
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control WHEEL_STEERING
+Deadzone 0.0
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control WHEEL_ACCELERATOR
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control WHEEL_BRAKE
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control WHEEL_LEFT_PADDLE
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control WHEEL_RIGHT_PADDLE
+[EndAction]
+
+
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control GAMEPAD_SELECT
+[EndAction]
+
+[BeginAction]
+Name RESET
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_UP
+Type DIGITAL
+Control GAMEPAD_DPAD_UP
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_RIGHT
+Type DIGITAL
+Control GAMEPAD_DPAD_RIGHT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_DOWN
+Type DIGITAL
+Control GAMEPAD_DPAD_DOWN
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_LEFT
+Type DIGITAL
+Control GAMEPAD_DPAD_LEFT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_L2
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_R2
+[EndAction]
+
+
+
+[EndActionMap]
+
+
+
+;;
+;;
+;;
+;; WHEEL RACING CONTROLS
+;;
+;; class B device - has all PS2 buttons 
+;;
+
+
+[BeginActionMap]
+Name WHEELB
+
+[BeginAction]
+Name NEXTCAR
+Type DIGITAL
+OneShot
+Control WHEEL_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+OneShot
+Control GAMEPAD_START
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+OneShot
+Control WHEEL_START
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control WHEEL_CROSS
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control WHEEL_CROSS
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control WHEEL_CIRCLE
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control WHEEL_TRIANGLE
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control WHEEL_SQUARE
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control WHEEL_SELECT
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control WHEEL_STEERING
+Deadzone 0.0
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control WHEEL_ACCELERATOR
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control WHEEL_BRAKE
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control WHEEL_L1
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control WHEEL_R1
+[EndAction]
+
+
+[BeginAction]
+Name RESET
+Type DIGITAL
+OneShot
+Control WHEEL_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_UP
+Type DIGITAL
+Control WHEEL_DPAD_UP
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_RIGHT
+Type DIGITAL
+Control WHEEL_DPAD_RIGHT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_DOWN
+Type DIGITAL
+Control WHEEL_DPAD_DOWN
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_LEFT
+Type DIGITAL
+Control WHEEL_DPAD_LEFT
+OneShot
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control WHEEL_L2
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control WHEEL_R2
+[EndAction]
+
+[EndActionMap]

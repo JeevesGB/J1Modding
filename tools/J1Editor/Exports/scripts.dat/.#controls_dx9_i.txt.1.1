@@ -1,0 +1,1402 @@
+[BeginActionMap]
+Name UI
+Device ACTION_MAP
+GUID 0x33FF5F34-0x4E02-0x4fd2-0xB4-0x5D-0x1E-0x2F-0xC0-0x74-0xB7-0xF0
+
+;Control Semantic "name" flags
+;  where flags is zero or more of APPFIXED, APPMAPPED, APPNOMAP, FORCEFEEDBACK, NORANGE
+;  Semantic is eg. DIAXIS_DRIVINGR_STEER or DIBUTTON_ANY(3)
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+OneShot
+Control "DIAXIS_ANY_X_1 'Left'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_LEFT 'Left'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control "DIAXIS_ANY_X_1 'Scroll Left'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control "DIKEYBOARD_LEFT 'Scroll Left'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+OneShot
+Control "DIAXIS_ANY_X_1 'Right'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_RIGHT 'Right'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control "DIAXIS_ANY_X_1 'Scroll Right'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control "DIKEYBOARD_RIGHT 'Scroll Right'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+;OneShot
+Control "DIAXIS_ANY_Y_1 'Up'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+;OneShot
+Control "DIKEYBOARD_UP 'Up'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control "DIAXIS_ANY_Y_1 'Scroll Up'"
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control "DIKEYBOARD_UP 'Scroll Up'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+;OneShot
+Control "DIAXIS_ANY_Y_1 'Down'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+;OneShot
+Control "DIKEYBOARD_DOWN 'Down'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control "DIAXIS_ANY_Y_1 'Scroll Down'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control "DIKEYBOARD_DOWN 'Scroll Down'"
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control "DIBUTTON_ANY(0) 'Select'"
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_RETURN 'Select'"
+[EndAction]
+
+[BeginAction]
+Name SELECT_REPEATING
+Type DIGITAL
+Control "DIBUTTON_ANY(0) 'Select'"
+[EndAction]
+
+[BeginAction]
+Name SELECT_REPEATING
+Type DIGITAL
+Control "DIKEYBOARD_RETURN 'Select'"
+[EndAction]
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control "DIBUTTON_ANY(1) 'Select 2'"
+[EndAction]
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_NEXT 'Select 2'"
+[EndAction]
+
+[BeginAction]
+Name SELECT3
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_TAB 'Select 3'"
+[EndAction]
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control "DIBUTTON_ANY(2) 'Back'"
+[EndAction]
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_ESCAPE 'Back'"
+[EndAction]
+
+[BeginAction]
+Name BACK2
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_ESCAPE 'Back2'"
+[EndAction]
+
+[BeginAction]
+Name SELECT4
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_F2 'Select 4'"
+[EndAction]
+
+[BeginAction]
+Name SELECT5
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_F1 'Select 5'"
+[EndAction]
+
+[BeginAction]
+Name AXIS1_X
+Type ANALOGUE
+Control "DIKEYBOARD_NUMPAD7 'Rotate Left 2'"
+Control2 "DIKEYBOARD_NUMPAD9 'Rotate Right 2'"
+[EndAction]
+
+[BeginAction]
+Name AXIS1_Y
+Type ANALOGUE
+Control "DIKEYBOARD_NUMPAD0 'Rotate Down 2'"
+Control2 "DIKEYBOARD_NUMPAD1 'Rotate Up 2'"
+[EndAction]
+
+[BeginAction]
+Name AXIS2_X
+Type ANALOGUE
+Control "DIKEYBOARD_NUMPAD4 'Rotate Left'"
+Control2 "DIKEYBOARD_NUMPAD6 'Rotate Right'"
+[EndAction]
+
+[BeginAction]
+Name AXIS2_Y
+Type ANALOGUE
+Control "DIKEYBOARD_NUMPAD2 'Rotate Down'"
+Control2 "DIKEYBOARD_NUMPAD8 'Rotate Up'"
+[EndAction]
+
+[EndActionMap]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[BeginActionMap]
+Name DRIVER1
+Device ACTION_MAP
+GUID 0x2E5615A0-0x8211-0x4bb4-0x81-0xBA-0x7C-0xB6-0x21-0xBF-0x90-0x1F
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+Control "DIBUTTON_DRIVINGR_MENU 'Pause'"
+[EndAction]
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+Control "DIKEYBOARD_ESCAPE 'Pause'"
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control "DIBUTTON_ANY(1) 'Change View'"
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_V 'Change View'"
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control "DIBUTTON_ANY(2) 'Nitro'"
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control "DIKEYBOARD_RSHIFT 'Nitro'"
+[EndAction]
+
+[BeginAction]
+Name DRIVER_HORN
+Type DIGITAL
+Control "DIBUTTON_ANY(1) 'Horn'"
+[EndAction]
+
+[BeginAction]
+Name DRIVER_HORN
+Type DIGITAL
+Control "DIKEYBOARD_H 'Horn'"
+[EndAction]
+
+
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control "DIAXIS_DRIVINGR_STEER 'Steering'"
+Deadzone 0.01
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control "DIAXIS_ANY_X_1 'Steering'"
+Deadzone 0.01
+;Attack 1.5
+;Decay 3.0
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control "DIKEYBOARD_LEFT 'Steer Left'"
+Control2 "DIKEYBOARD_RIGHT 'Steer Right'"
+Attack 1.5
+Decay 3.0
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Sign NEGATIVE
+Control "DIAXIS_DRIVINGR_ACCEL_AND_BRAKE 'Throttle'"
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Sign NEGATIVE
+Control "DIAXIS_DRIVINGR_ACCELERATE 'Throttle'"
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control "DIAXIS_ANY_A_1 'Throttle'"
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control "DIKEYBOARD_UP 'Throttle'"
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control "DIAXIS_ANY_Y_1 'Throttle'"
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control "DIBUTTON_ANY(0) 'Throttle'"
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control "DIAXIS_DRIVINGR_ACCEL_AND_BRAKE 'Brake'"
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Sign NEGATIVE
+Control "DIAXIS_DRIVINGR_BRAKE 'Brake'"
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Sign NEGATIVE
+Control "DIAXIS_ANY_B_1 'Brake'"
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control "DIBUTTON_ANY(3) 'Brake'"
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control "DIKEYBOARD_DOWN 'Brake'"
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control "DIBUTTON_ANY(4) 'Handbrake'"
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control "DIKEYBOARD_B 'Handbrake'"
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control "DIBUTTON_ANY(5) 'Reverse'"
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control "DIKEYBOARD_END 'Reverse'"
+[EndAction]
+
+;[BeginAction]
+;Name RESET
+;Type DIGITAL
+;OneShot
+;Control "DIBUTTON_ANY(6) 'Reset Car'"
+;[EndAction]
+
+;[BeginAction]
+;Name RESET
+;Type DIGITAL
+;OneShot
+;Control "DIKEYBOARD_R 'Reset Car'"
+;[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control "DIBUTTON_ANY(7) 'Rear View'"
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control "DIKEYBOARD_SPACE 'Rear View'"
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control "DIBUTTON_DRIVINGR_SHIFTDOWN 'Gear Down'"
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_LBRACKET 'Gear Down'"
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control "DIBUTTON_DRIVINGR_SHIFTUP 'Gear Up'"
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_RBRACKET 'Gear Up'"
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control "DIBUTTON_DRIVINGR_VIEW 'Change View'"
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+OneShot
+Control "DIBUTTON_DRIVINGR_BOOST 'Nitro'"
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control "DIBUTTON_ANY(8) 'Gear Down'"
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control "DIBUTTON_ANY(9) 'Gear Up'"
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+Control "DIBUTTON_ANY(10) 'Select'"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+Control "DIKEYBOARD_RETURN 'Select'"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_UP
+Type DIGITAL
+Control "DIKEYBOARD_W 'Driver 1 up' APPFIXED"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_RIGHT
+Type DIGITAL
+Control "DIKEYBOARD_S 'Driver 2 up' APPFIXED"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_DOWN
+Type DIGITAL
+Control "DIKEYBOARD_Q 'Driver 1 down' APPFIXED"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_LEFT
+Type DIGITAL
+Control "DIKEYBOARD_A 'Driver 2 down' APPFIXED"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_UP
+Type DIGITAL
+Control "DIKEYBOARD_X 'Driver 3 up' APPFIXED"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS3_DOWN
+Type DIGITAL
+Control "DIKEYBOARD_Z 'Driver 3 down' APPFIXED"
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_CAMERA_PAN
+Type ANALOGUE
+Control "DIAXIS_ANY_X_2 'Pan Camera'"
+[EndAction]
+
+[BeginAction]
+Name DRIVER_CAMERA_PAN
+Type ANALOGUE
+Control "DIKEYBOARD_N 'Glance Left'"
+Control2 "DIKEYBOARD_M 'Glance Right'"
+[EndAction]
+
+[EndActionMap]
+
+
+
+
+
+
+
+
+[BeginActionMap]
+Name DEBUG
+Device ACTION_MAP
+GUID 0xba3f36fe-0x24b9-0x4ef3-0xaa-0x7a-0x7-0xa6-0x9b-0xa0-0x44-0xbe
+
+[BeginAction]
+Name DEBUG_LDPAD_LEFT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_LEFT 'DEBUG_LDPAD_LEFT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_RIGHT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_RIGHT 'DEBUG_LDPAD_RIGHT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_UP
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_UP 'DEBUG_LDPAD_UP'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_DOWN
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_DOWN 'DEBUG_LDPAD_DOWN'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_LEFT_REPEAT
+Type DIGITAL
+Control "DIKEYBOARD_LEFT 'DEBUG_LDPAD_LEFT_REPEAT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_RIGHT_REPEAT
+Type DIGITAL
+Control "DIKEYBOARD_RIGHT 'DEBUG_LDPAD_RIGHT_REPEAT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_UP_REPEAT
+Type DIGITAL
+Control "DIKEYBOARD_UP 'DEBUG_LDPAD_UP_REPEAT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_DOWN_REPEAT
+Type DIGITAL
+Control "DIKEYBOARD_DOWN 'DEBUG_LDPAD_DOWN_REPEAT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_LEFT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_NUMPAD4 'DEBUG_RDPAD_LEFT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_RIGHT
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_NUMPAD6 'DEBUG_RDPAD_RIGHT'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_UP
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_NUMPAD8 'DEBUG_RDPAD_UP'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_DOWN
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_NUMPAD2 'DEBUG_RDPAD_DOWN'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RTHUMB
+Type DIGITAL
+OneShot
+Control "DIKEYBOARD_RCONTROL 'DEBUG_RTHUMB'"
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ZOOM_IN
+Type ANALOGUE
+Control "DIKEYBOARD_ADD 'DEBUG_ZOOM_IN'"
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ZOOM_OUT
+Type ANALOGUE
+Control "DIKEYBOARD_MINUS 'DEBUG_ZOOM_OUT'"
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE1_X
+Type ANALOGUE
+Control "DIKEYBOARD_E 'DEBUG_ROTATE1_X'"
+Control2 "DIKEYBOARD_D 'DEBUG_ROTATE1_X'"
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE1_Y
+Type ANALOGUE
+Control "DIKEYBOARD_Q 'DEBUG_ROTATE1_Y'"
+Control2 "DIKEYBOARD_W 'DEBUG_ROTATE1_Y'"
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE2_X
+Type ANALOGUE
+Control "DIKEYBOARD_R 'DEBUG_ROTATE2_X'"
+Control2 "DIKEYBOARD_F 'DEBUG_ROTATE2_X'"
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE2_Y
+Type ANALOGUE
+Control "DIKEYBOARD_A 'DEBUG_ROTATE2_Y'"
+Control2 "DIKEYBOARD_S 'DEBUG_ROTATE2_Y'"
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_AXIS_X
+Type ANALOGUE
+Control "DIKEYBOARD_Z 'DEBUG_LDPAD_AXIS_X'"
+Control2 "DIKEYBOARD_X 'DEBUG_LDPAD_AXIS_X'"
+Attack 1
+Decay 2
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_AXIS_Y
+Type ANALOGUE
+Control "DIKEYBOARD_T 'DEBUG_LDPAD_AXIS_Y'"
+Control2 "DIKEYBOARD_G 'DEBUG_LDPAD_AXIS_Y'"
+Attack 1
+Decay 2
+[EndAction]
+
+[BeginAction]
+Name DEBUG_BACK
+Type DIGITAL
+Control "DIKEYBOARD_F6 'DEBUG_BACK'"
+OneShot
+[EndAction]
+
+
+[EndActionMap]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[BeginActionMap]
+Name UI
+Device KEYBOARD_MOUSE
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+OneShot
+Control KEY_LEFT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control KEY_LEFT
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+OneShot
+Control KEY_RIGHT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control KEY_RIGHT
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+OneShot
+Control KEY_UP
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control KEY_UP
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+OneShot
+Control KEY_DOWN
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control KEY_DOWN
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control KEY_RETURN
+[EndAction]
+
+[BeginAction]
+Name SELECT_REPEATING
+Type DIGITAL
+Control KEY_RETURN
+[EndAction]
+
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control KEY_ESCAPE
+[EndAction]
+
+[BeginAction]
+Name BACK2
+Type DIGITAL
+OneShot
+Control KEY_ESCAPE
+[EndAction]
+
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control KEY_NEXT
+[EndAction]
+
+[BeginAction]
+Name SELECT3
+Type DIGITAL
+OneShot
+Control KEY_PRIOR
+[EndAction]
+
+
+[BeginAction]
+Name START
+Type DIGITAL
+OneShot
+Control KEY_F1
+[EndAction]
+
+;[BeginAction]
+;Name AXIS1_X
+;Type ANALOGUE
+;Control MOUSE_BUTTON_LEFT_AXIS_X
+;[EndAction]
+;
+;[BeginAction]
+;Name AXIS1_Y
+;Type ANALOGUE
+;Control MOUSE_BUTTON_LEFT_AXIS_Y
+;[EndAction]
+;
+;[BeginAction]
+;Name AXIS2_X
+;Type ANALOGUE
+;Control MOUSE_BUTTON_RIGHT_AXIS_X
+;[EndAction]
+;
+;[BeginAction]
+;Name AXIS2_Y
+;Type ANALOGUE
+;Control MOUSE_BUTTON_RIGHT_AXIS_Y
+;[EndAction]
+
+[EndActionMap]
+
+
+[BeginActionMap]
+Name UI
+Device GAME_DEVICE
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+OneShot
+Control AXIS_X
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control AXIS_X
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+OneShot
+Control AXIS_X
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control AXIS_X
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+OneShot
+Control AXIS_Y
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control AXIS_Y
+Sign NEGATIVE
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+OneShot
+Control AXIS_Y
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control AXIS_Y
+Deadzone 0.4
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control BUTTON_1
+[EndAction]
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control BUTTON_3
+[EndAction]
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control BUTTON_2
+[EndAction]
+
+[BeginAction]
+Name START
+Type DIGITAL
+OneShot
+Control BUTTON_9
+[EndAction]
+
+[EndActionMap]
+
+
+[BeginActionMap]
+Name DRIVER1
+Device KEYBOARD_MOUSE
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+Control KEY_ESCAPE
+OneShot
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+Control KEY_DELETE
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control KEY_LEFT
+Control2 KEY_RIGHT
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control KEY_UP
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control KEY_DOWN
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control KEY_LCONTROL
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control KEY_SPACE
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control KEY_R
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control KEY_PGDN
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control KEY_PGUP
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control KEY_INSERT
+[EndAction]
+
+[BeginAction]
+Name RESET
+Type DIGITAL
+OneShot
+Control KEY_END
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+Control KEY_N
+[EndAction]
+
+
+[BeginAction]
+Name DRIVER_TACTICS_UP
+Type DIGITAL
+Control KEY_W
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_RIGHT
+Type DIGITAL
+Control KEY_S
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_DOWN
+Type DIGITAL
+Control KEY_Q
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_TACTICS_LEFT
+Type DIGITAL
+Control KEY_A
+OneShot
+[EndAction]
+
+[BeginAction]
+Name DRIVER_CAMERA_PAN
+Type ANALOGUE
+Control KEY_NUMPAD1
+Control2 KEY_NUMPAD3
+[EndAction]
+
+
+[EndActionMap]
+
+
+[BeginActionMap]
+Name DRIVER1
+Device GAME_DEVICE
+
+[BeginAction]
+Name PAUSE
+Type DIGITAL
+Control BUTTON_9
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+Control BUTTON_8
+[EndAction]
+
+[BeginAction]
+Name STEERING
+Type ANALOGUE
+Control AXIS_X
+[EndAction]
+
+[BeginAction]
+Name THROTTLE
+Type ANALOGUE
+Control BUTTON_1
+[EndAction]
+
+[BeginAction]
+Name BRAKE
+Type ANALOGUE
+Control BUTTON_0
+[EndAction]
+
+[BeginAction]
+Name HANDBRAKE
+Type ANALOGUE
+Control BUTTON_3
+[EndAction]
+
+[BeginAction]
+Name REAR_VIEW
+Type DIGITAL
+Control BUTTON_6
+[EndAction]
+
+[BeginAction]
+Name REVERSE
+Type ANALOGUE
+Control BUTTON_2
+[EndAction]
+
+[BeginAction]
+Name GEAR_DOWN
+Type DIGITAL
+OneShot
+Control BUTTON_7
+[EndAction]
+
+[BeginAction]
+Name GEAR_UP
+Type DIGITAL
+OneShot
+Control BUTTON_5
+[EndAction]
+
+[BeginAction]
+Name CHANGE_CAMERA
+Type DIGITAL
+OneShot
+Control BUTTON_4
+[EndAction]
+
+[BeginAction]
+Name RESET
+Type DIGITAL
+OneShot
+Control BUTTON_4
+[EndAction]
+
+[BeginAction]
+Name NITRO
+Type DIGITAL
+OneShot
+Control BUTTON_4
+[EndAction]
+
+[EndActionMap]
+
+
+[BeginActionMap]
+Name DEBUG
+Device KEYBOARD_MOUSE
+
+[BeginAction]
+Name DEBUG_LDPAD_LEFT
+Type DIGITAL
+OneShot
+Control KEY_LEFT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_RIGHT
+Type DIGITAL
+OneShot
+Control KEY_RIGHT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_UP
+Type DIGITAL
+OneShot
+Control KEY_UP
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_DOWN
+Type DIGITAL
+OneShot
+Control KEY_DOWN
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_LEFT_REPEAT
+Type DIGITAL
+Control KEY_LEFT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_RIGHT_REPEAT
+Type DIGITAL
+Control KEY_RIGHT
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_UP_REPEAT
+Type DIGITAL
+Control KEY_UP
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_DOWN_REPEAT
+Type DIGITAL
+Control KEY_DOWN
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_LEFT
+Type DIGITAL
+OneShot
+Control KEY_B
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_RIGHT
+Type DIGITAL
+OneShot
+Control KEY_M
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_UP
+Type DIGITAL
+OneShot
+Control KEY_J
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RDPAD_DOWN
+Type DIGITAL
+OneShot
+Control KEY_M
+[EndAction]
+
+[BeginAction]
+Name DEBUG_RTHUMB
+Type DIGITAL
+OneShot
+Control KEY_RCONTROL
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ZOOM_IN
+Type ANALOGUE
+Control KEY_COMMA
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ZOOM_OUT
+Type ANALOGUE
+Control KEY_PERIOD
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE1_X
+Type ANALOGUE
+Control KEY_E
+Control2 KEY_D
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE1_Y
+Type ANALOGUE
+Control KEY_Q
+Control2 KEY_W
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE2_X
+Type ANALOGUE
+Control KEY_R
+Control2 KEY_F
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_ROTATE2_Y
+Type ANALOGUE
+Control KEY_A
+Control2 KEY_S
+Attack 2
+Decay 4
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_AXIS_X
+Type ANALOGUE
+Control KEY_Z
+Control2 KEY_X
+Attack 1
+Decay 2
+[EndAction]
+
+[BeginAction]
+Name DEBUG_LDPAD_AXIS_Y
+Type ANALOGUE
+Control KEY_T
+Control2 KEY_G
+Attack 1
+Decay 2
+[EndAction]
+
+[BeginAction]
+Name DEBUG_BACK
+Type DIGITAL
+Control KEY_F6
+OneShot
+[EndAction]
+
+
+[EndActionMap]

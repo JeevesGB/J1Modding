@@ -1,0 +1,36 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 0 
+[BeginUI]
+
+	BeginBox FRAME_FOOTER 0.000 0.852 1.008 0.148 
+		 Colour 125 0 0 0
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_HEADER 0.000 0.000 1.000 0.175 
+		 Colour 125 0 0 0
+	EndBox
+
+	BeginBox FRAME_ONLINEBOX 0.000 -0.004 1.000 0.046 
+		 Colour 255 0 0 0
+		 Transition GROW_LEFT 0.50 0.00  
+	EndBox
+
+[EndUI]

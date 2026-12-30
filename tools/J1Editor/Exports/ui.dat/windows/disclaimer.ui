@@ -1,0 +1,68 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 7 
+[BeginUI]
+
+	BeginBox FRAME_BG 0.000 0.000 1.000 1.000 
+		 Colour 255 0 0 0
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginText TITLE 0.094 0.129 0.813 0.079 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 164 84 0
+		 Align Centre
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+	BeginText BOX01 0.094 0.240 0.813 0.292 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 164 84 0
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 0.10 0.10  
+	EndText
+
+	BeginText BOX02 0.094 0.531 0.813 0.154 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 164 84 0
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+	BeginText BOX03 0.094 0.688 0.813 0.154 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 164 84 0
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+	BeginBox THQ 0.719 0.077 0.200 0.067 
+		 Colour 255 255 255 255
+		 Texture thq_logo
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox JUICELOGO 0.087 0.077 0.200 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_legals_juice
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+[EndUI]

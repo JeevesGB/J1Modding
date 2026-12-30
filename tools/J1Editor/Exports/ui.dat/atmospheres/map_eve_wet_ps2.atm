@@ -1,0 +1,41 @@
+[BeginAtmosphere]	0
+	
+        	SkyColour		109 114 117
+	SkyAngle		140
+	HorizonColourFront	164 147 115
+	HorizonColourBack	      164 147 115
+
+	SkyColourFront		120 108 86
+	SkyColourBack		120 108 86		
+	ZenithColour		35 32 25
+	SkyHeightFactor		4.0
+
+        FogColourFront          154 138 108
+        FogColourBack           154 138 108
+
+        FogMin                  0
+        FogMax                  207
+	FogNear			0.0
+        FogFar                  100000.0
+	AmbientColour 		82 78 76
+	LightColour1 		92 93 67
+        LightColour2            81 81 79
+        LightColour3            -50 -50 -50
+	LightDirection1 	35.0 125
+	LightDirection2 	70.0 125
+	LightDirection3 	90.0 0.0
+
+	SkyLuminosity		0.3
+	exposurebias -50
+	Wet
+      MinRoadWetness 0.0	
+	MaxRoadWetness 1.0	
+	RoadWetnessTime 200
+	MinRainOnTime 0	
+	MaxRainOnTime 60	
+	MinRainOffTime 0	
+	MaxRainOffTime 30
+	LightBlur	0.3
+
+[EndAtmosphere]
+

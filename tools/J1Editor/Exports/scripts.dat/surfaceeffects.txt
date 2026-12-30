@@ -1,0 +1,53 @@
+[BeginSurfaceEffect] TARMAC_DRY
+WHEELSPIN	SkidSoundTarmacDry
+SKID		skid_tarmac
+TRACKS		tracks_tarmac
+SPARKS		chassis_sparks
+FLAKES		chassis_flakes
+RUSH		ground_rush_street
+[EndSurfaceEffect]
+
+[BeginSurfaceEffect] SAND_DRY
+WHEELSPIN	SkidSoundGravel
+SKID		skid_sand
+TRACKS		tracks_sand
+SPARKS		skid_sand
+FLAKES		chassis_flakes
+RUSH		ground_rush_scrub
+[EndSurfaceEffect]
+
+[BeginSurfaceEffect] GRASS_DRY
+WHEELSPIN	SkidSoundGravel
+SKID		skid_base
+TRACKS		tracks_grass
+SPARKS		skid_base
+FLAKES		chassis_flakes
+RUSH		ground_rush_scrub
+[EndSurfaceEffect]
+
+[BeginSurfaceEffect] TARMAC_WET
+WHEELSPIN	SkidSoundTarmacWet
+SKID		wet_Tarmac
+TRACKS		tracks_tarmac
+SPARKS		chassis_sparks
+FLAKES		chassis_flakes
+RUSH		ground_rush_street
+[EndSurfaceEffect]
+
+[BeginSurfaceEffect] SAND_WET
+WHEELSPIN	SkidSoundGravel
+SKID		skid_base
+TRACKS		tracks_grass
+SPARKS		skid_base
+FLAKES		chassis_flakes
+RUSH		ground_rush_scrub
+[EndSurfaceEffect]
+
+[BeginSurfaceEffect] GRASS_WET
+WHEELSPIN	SkidSoundGravel
+SKID		skid_base
+TRACKS		tracks_grass
+SPARKS		skid_base
+FLAKES		chassis_flakes
+RUSH		ground_rush_scrub
+[EndSurfaceEffect]

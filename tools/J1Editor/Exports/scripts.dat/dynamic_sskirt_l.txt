@@ -1,0 +1,20 @@
+[BeginDynamicObject]
+
+MaxCollidees 3
+Name sskirt_l
+Mass 20
+Inertia 4 4 0.2
+Sleep 1 1
+
+[BeginMeshCollider]
+ID 0
+[EndMeshCollider]
+
+[BeginRigidContact]
+ContactId 0
+MaxCompression 0.05
+Mu 0.3
+Restitution 0.3
+[EndRigidContact]
+
+[EndDynamicObject]

@@ -1,0 +1,354 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 23 
+[BeginUI]
+
+	BeginBox FRAME_BGIMAGE 0.000 0.000 1.000 1.000 
+		 InactivePos 0.000 0.002 
+		 Colour 255 255 255 255
+		 Texture UI_BETSCREEN_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture UI_ARCADE_RED2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.502 0.138 
+		 VertexColour TOPLEFT 255 255 255 255
+		 VertexColour TOPRIGHT 255 255 255 255
+		 VertexColour BOTLEFT 255 255 255 244
+		 VertexColour BOTRIGHT 255 255 255 244
+		 Texture UI_ARCADE_RED1
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINESTOP 0.005 0.056 0.997 0.118 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 200 255 255 255
+		 VertexColour BOTLEFT 0 255 0 0
+		 VertexColour BOTRIGHT 200 255 255 255
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_BLACKBOX 0.000 0.000 1.000 0.044 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.860 0.505 0.142 
+		 Colour 255 255 255 255
+		 Texture UI_ARCADE_RED2
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE 0.000 0.854 1.000 0.010 
+		 Colour 255 235 197 5
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.860 0.502 0.142 
+		 Colour 255 255 255 244
+		 Texture UI_ARCADE_RED1
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES -0.017 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox NEWBOX 0.553 0.192 0.366 0.368 
+		 Colour 175 0 0 0
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginText CAR 0.562 0.203 0.340 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 235 197 5
+		 HighFont goodtime11 255 236 236 1
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	Begin3d CAR3D 0.558 0.202 0.352 0.352 
+		 Colour 0 0 0 0
+		 MoveMode MODEL_AUTO
+		 CameraPosition 0.00 0.00 0.00 
+		 CameraLookAt 0.00 0.00 0.00 
+		 Atmosphere arcadecars
+	End3d
+
+	BeginBox MENU_BG 0.080 0.193 0.464 0.366 
+		 Colour 175 0 0 0
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	BeginText CHALLENGE 0.081 0.189 0.454 0.039 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian10 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginMenu RACE_MENU 0.116 0.338 0.418 0.205 
+		 Colour 0 255 255 255
+		 Font concielian12 255 255 255 255
+		 HighFont concielian12 255 235 197 5
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 ClipMenu
+		 AutoArrows
+		 Align Left
+		 AddItem 2 0.00 none -1 
+		 AddItem 3 0.00 none -1 
+		 AddItem 4 0.00 none -1 
+		 AddItem 5 0.00 none -1 
+		 AddItem 6 0.00 none -1 
+	EndMenu
+
+	BeginBox MENU_BG 0.626 0.572 0.294 0.277 
+		 Colour 175 0 0 0
+		 Transition FADEIN 0.40 0.60  
+	EndBox
+
+	BeginText LAPTEXT 0.631 0.583 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText LAP 0.631 0.617 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime11 255 235 197 5
+		 Align Left
+	EndText
+
+	BeginText TIMETEXT 0.631 0.650 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText TIME 0.631 0.679 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 235 197 5
+		 Align Left
+	EndText
+
+	BeginText WEATHERTEXT 0.631 0.712 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000011
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText WEATHER 0.631 0.746 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000012
+		 Font goodtime11 255 235 197 5
+		 Align Left
+	EndText
+
+	BeginText OPPONENTSTEXT 0.631 0.775 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000013
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText OPPONENTS 0.631 0.802 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000014
+		 Font goodtime11 255 235 197 5
+		 Align Left
+	EndText
+
+	BeginBox MAP_BG 0.080 0.572 0.533 0.278 
+		 Colour 175 0 0 0
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	Begin3d MAP3D 0.089 0.582 0.514 0.256 
+		 Colour 255 180 180 210
+		 MoveMode MODEL_AUTO
+		 CameraPosition 0.00 200000.00 -300000.00 
+		 CameraLookAt 0.00 0.00 0.00 
+		 Atmosphere map
+		 SetModel 0.00 0.00 0.00 Angel_City
+		 ModelOrientation 0.00 0.00 0.00 
+		 ModelRotation 0.00 0.00 0.00 
+	End3d
+
+	BeginText WORLD_NAME 0.095 0.586 0.504 0.035 
+		 Colour 0 0 0 0
+		 Caption 000015
+		 Font concielian12 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText ROUTE 0.095 0.626 0.505 0.029 
+		 Colour 0 0 0 0
+		 Caption 000016
+		 Font concielian12 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox CROSS 0.097 0.483 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture ui_cross
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK1 0.098 0.350 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture UI_TICK
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK2 0.097 0.385 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture UI_TICK
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK3 0.097 0.420 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture UI_TICK
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox TICK4 0.097 0.457 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture UI_TICK
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText TITLE 0.081 0.110 0.547 0.042 
+		 Colour 0 0 0 0
+		 Caption 000017
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginText TARGET 0.631 0.777 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000018
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText TARGETVAL 0.631 0.804 0.283 0.031 
+		 Colour 0 0 0 0
+		 Caption 000019
+		 Font goodtime11 255 235 197 5
+		 Align Left
+	EndText
+
+	BeginBox LOGO 0.709 0.287 0.200 0.267 
+		 Colour 0 255 255 255
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+	BeginBox TICK5 0.098 0.486 0.025 0.033 
+		 Colour 255 255 255 255
+		 Texture UI_TICK
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox NEWBOX 0.097 0.301 0.025 0.267 
+		 Colour 255 255 255 255
+		 Texture ui_grid
+		 UVs 0.00 1.00 0.00 1.00 
+		 Orient 2 
+	EndBox
+
+	BeginBox FADEBOX 0.553 0.192 0.366 0.368 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox TOPPAN 0.387 0.852 0.402 0.056 
+		 Colour 255 235 197 5
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.30 0.00  
+	EndBox
+
+	BeginBox SELECTA 0.500 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.555 0.858 0.156 0.042 
+		 Colour 0 255 175 0
+		 Caption 000020
+		 Font goodtime10_NONE 255 0 0 0
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox TOPPAN 0.784 0.852 0.211 0.056 
+		 Colour 255 235 197 5
+		 Transition SLIDE_RL 0.30 0.00  
+	EndBox
+
+	BeginBox BACK 0.711 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox ANILINE3 0.636 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginText BACK_TEXT 0.766 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000021
+		 Font goodtime10_NONE 255 0 0 0
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+[EndUI]

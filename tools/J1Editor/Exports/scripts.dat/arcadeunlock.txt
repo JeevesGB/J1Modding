@@ -1,0 +1,144 @@
+;;; arcade unlock list.
+
+Level          ; H
+
+Car   punto
+Car   corsa
+Car   peugeot_206
+Car   CRX
+Car   beetle
+Car   mx5
+Car   corolla
+
+;--------------------------------------------------------------------------
+
+Level          ; G
+
+Car   golf
+Car   clio
+Car   neon
+Car   civic_97
+Car   prelude
+Car   civicR
+Car   mrs
+Car   vw_corrado
+Car   focus
+Car   focus_2
+
+
+; -------------------------------------------------------------------------
+
+Level          ; F
+
+Car   fto
+Car   rsx
+Car   celica
+Car   celica_2
+Car   integra
+Car   integra2
+Car   ac_integra
+Car   dodge_srt
+Car   mr2
+
+; -------------------------------------------------------------------------
+
+Level          ; E
+
+Car   camaro70
+Car   mustang68
+Car   vette_2
+Car   charger
+
+; -------------------------------------------------------------------------
+
+Level          ; D
+
+Car   supra
+Car   300zx
+Car   eclipse
+Car   evo6
+Car   IMP
+
+; -------------------------------------------------------------------------
+
+Level          ; C
+Car   RX7
+Car   RX8
+Car   350z
+Car   s2000
+Car   monaro
+Car   falcon
+Car   Evo8
+Car   wrx2
+
+
+; -------------------------------------------------------------------------
+
+Level          ; B
+
+Car   viper
+Car   vette_zo6
+Car   nsx
+Car   ac_nsx
+Car   3000gt
+Car   GTR
+Car   mustang2
+Car   camaro
+Car   trans
+
+; -------------------------------------------------------------------------
+
+Level          ; A
+Car   punto
+Car   corsa
+Car   peugeot_206
+Car   CRX
+Car   clio
+Car   civic_97
+Car   corolla
+Car   focus
+Car   focus_2
+Car   neon
+Car   golf
+Car   dodge_srt
+Car   mx5
+Car   beetle
+Car   vw_corrado
+Car   civicR
+Car   fto
+Car   mrs
+Car   integra
+Car   prelude
+Car   mr2
+Car   rsx
+Car   celica
+Car   celica_2
+Car   integra2
+Car   eclipse
+Car   evo6
+Car   ac_integra
+Car   camaro70
+Car   mustang68
+Car   vette_2
+Car   charger
+Car   camaro
+Car   trans
+Car   mustang2
+Car   vette_zo6
+Car   monaro
+Car   falcon
+Car   RX7
+Car   RX8
+Car   350z
+Car   s2000
+Car   Evo8
+Car   300zx
+Car   3000gt
+Car   IMP
+Car   wrx2
+Car   GTR
+Car   nsx
+Car   supra
+Car   ac_nsx
+Car   viper
+

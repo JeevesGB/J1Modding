@@ -1,0 +1,151 @@
+[BeginCar]
+
+MaxCollidees 10
+Primary
+Name Impreza
+Mass 1267
+Inertia 0.9 1.0 0.8
+CentreOfGravity 0 0.32 0.115
+FrontWeightDistribution 0.5
+;CentreOfGravity 0 0.4 0.23
+;FrontWeightDistribution 0.57
+LocalGravity 1.5
+DragCoefficient 0.76
+TorqueCurveX 1000 2000 2500 3000 3200 4000 5000 6000 7300
+TorqueCurveY 0.75 0.90 0.95 0.99 1.00 0.97 0.88 0.70 0.00
+MaxTorque 356
+ReverseGearRatio -4.444
+ForwardGearRatios 3.080 2.060 1.550 1.350 0.938 
+EngineInertia 1.5
+ClutchSpeed 5
+SteeringFactor 1.0
+;SteeringFactor 1.4
+SteeringSpeed 1
+PowerRangeMin 3300
+PowerRangeMax 6600
+ASR
+ABS
+ASRFactor 1.0
+
+[BeginLineCollider]
+ID 0
+Point -77 45 123
+End -77 -6.7 123
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 1
+Point 77 45 123
+End 77 -6.7 123
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 2
+Point -77 45 -127
+End -77 -6.7 -127
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 3
+Point 77 45 -127
+End 77 -6.7 -127
+[EndLineCollider]
+
+[BeginMeshCollider]
+ID 4
+File mesh\imp_chass_shad.ocd
+[EndMeshCollider]
+
+[BeginMeshCollidee]
+ID 4
+Mu 0.8
+Restitution 0.0
+File mesh\imp_chass_collidee.ocd
+[EndMeshCollidee]
+
+[BeginTyreContact]
+ContactId 0
+MaxCompression 0.18
+Mu 2.3
+Restitution 0.2
+Stiffness 61000
+DampingRatio 0.35
+WeightDistribution 0.29
+LateralStiffness 45000
+LongitudinalStiffness 45000
+LateralMu 2.3
+LongitudinalMu 2.3
+MagicFormulaB 0.714
+MagicFormulaC 1.7
+MagicFormulaD 1.0
+MagicFormulaE -0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 1
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 2
+MaxCompression 0.16
+Stiffness 39000
+WeightDistribution 0.21
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 3
+[EndTyreContact]
+
+[BeginRigidContact]
+ContactId 4
+ClippingPlane 0 30 0 0 1 0
+MaxCompression 0.05
+Mu 0.8
+Restitution 0.0
+[EndRigidContact]
+
+[BeginSpringContact]
+ContactId 4
+ClippingPlane 0 30 0 0 -1 0
+MaxCompression 0.1
+Mu 0.8
+Restitution -1.0
+Stiffness 10000
+DampingRatio 0
+[EndSpringContact]
+
+[BeginWheel]
+WheelId 0
+WheelRadius 0.3099
+FinalDrive 3.420
+WheelInertia 0.8
+Width 0.2
+MaxSteerAngle 0.6
+BrakeMu 5000
+HandbrakeMu 0
+AxleMu 10
+Drive 1
+BaseHeight -0.067
+[EndWheel]
+
+[BeginWheel]
+WheelId 1
+[EndWheel]
+
+[BeginWheel]
+WheelId 2
+MaxSteerAngle 0
+BrakeMu 3000
+HandbrakeMu 15000
+BaseHeight -0.067
+[EndWheel]
+
+[BeginWheel]
+WheelId 3
+[EndWheel]
+
+[EndCar]
+
+
+
+

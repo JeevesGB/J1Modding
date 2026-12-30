@@ -1,0 +1,150 @@
+[BeginCar]
+
+MaxCollidees 10
+Primary
+Name Evo8
+Mass 1410
+Inertia 0.9 1.0 0.8
+CentreOfGravity 0 0.32 0.0
+FrontWeightDistribution 0.5
+;CentreOfGravity 0 0.4 0.376
+;FrontWeightDistribution 0.6
+LocalGravity 1.5
+DragCoefficient 0.97
+TorqueCurveX 1000 2000 3000 4000 4500 5000 5750 6500 7000
+TorqueCurveY 0.70 0.82 0.91 0.96 0.99 1.00 0.95 0.60 0.00
+MaxTorque 400
+ReverseGearRatio -2.707
+ForwardGearRatios 2.909 1.944 1.434 1.100 0.868 0.693
+EngineInertia 1
+ClutchSpeed 5
+SteeringFactor 1.0
+;SteeringFactor 1.4
+SteeringSpeed 1
+PowerRangeMin 3600
+PowerRangeMax 6200
+ASR
+ABS
+ASRFactor 1.0
+
+[BeginLineCollider]
+ID 0
+Point -75 45 142
+End -75 -7.4 142
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 1
+Point 75 45 142
+End 75 -7.4 142
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 2
+Point -75 45 -119
+End -75 -7.4 -119
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 3
+Point 75 45 -119
+End 75 -7.4 -119
+[EndLineCollider]
+
+[BeginMeshCollider]
+ID 4
+File mesh\evo8_chass_shad.ocd
+[EndMeshCollider]
+
+[BeginMeshCollidee]
+ID 4
+Mu 0.8
+Restitution 0.0
+File mesh\evo8_chass_collidee.ocd
+[EndMeshCollidee]
+
+[BeginTyreContact]
+ContactId 0
+MaxCompression 0.18
+Mu 2.4
+Restitution 0.2
+Stiffness 57000
+DampingRatio 0.35
+WeightDistribution 0.3
+LateralStiffness 40000
+LongitudinalStiffness 40000
+LateralMu 2.4
+LongitudinalMu 2.4
+MagicFormulaB 0.714
+MagicFormulaC 1.7
+MagicFormulaD 1.0
+MagicFormulaE -0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 1
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 2
+MaxCompression 0.16
+Stiffness 48000
+WeightDistribution 0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 3
+[EndTyreContact]
+
+[BeginRigidContact]
+ContactId 4
+ClippingPlane 0 30 0 0 1 0
+MaxCompression 0.05
+Mu 0.8
+Restitution 0.0
+[EndRigidContact]
+
+[BeginSpringContact]
+ContactId 4
+ClippingPlane 0 30 0 0 -1 0
+MaxCompression 0.1
+Mu 0.8
+Restitution -1.0
+Stiffness 10000
+DampingRatio 0
+[EndSpringContact]
+
+[BeginWheel]
+WheelId 0
+WheelRadius 0.3217
+FinalDrive 4.583
+WheelInertia 0.8
+Width 0.2
+MaxSteerAngle 0.6
+BrakeMu 4000
+HandbrakeMu 0
+AxleMu 10
+Drive 1
+BaseHeight -0.074
+[EndWheel]
+
+[BeginWheel]
+WheelId 1
+[EndWheel]
+
+[BeginWheel]
+WheelId 2
+MaxSteerAngle 0
+BrakeMu 2500
+HandbrakeMu 15000
+[EndWheel]
+
+[BeginWheel]
+WheelId 3
+[EndWheel]
+
+[EndCar]
+
+
+
+

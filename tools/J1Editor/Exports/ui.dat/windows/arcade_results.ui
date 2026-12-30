@@ -1,0 +1,178 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 4 
+[BeginUI]
+
+	BeginBox BLACBOXBG 0.000 0.014 1.000 1.000 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox IMAGEBOX2 0.000 0.040 1.000 1.000 
+		 InactivePos 0.102 0.250 
+		 Colour 255 255 255 255
+		 Texture UI_BETSCREEN_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox IMAGEBOX1 0.000 0.040 1.000 1.000 
+		 InactivePos 0.102 0.235 
+		 Colour 255 255 255 255
+		 Texture UI_BETSCREEN_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE 0.000 0.854 1.000 0.010 
+		 Colour 255 235 197 5
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.860 0.505 0.142 
+		 Colour 255 255 255 255
+		 Texture UI_ARCADE_RED2
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture UI_ARCADE_RED2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.502 0.138 
+		 VertexColour TOPLEFT 255 255 255 255
+		 VertexColour TOPRIGHT 255 255 255 255
+		 VertexColour BOTLEFT 255 255 255 244
+		 VertexColour BOTRIGHT 255 255 255 244
+		 Texture UI_ARCADE_RED1
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 InactivePos 0.005 0.000 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINESTOP 0.005 0.056 0.997 0.118 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 200 255 255 255
+		 VertexColour BOTLEFT 0 255 0 0
+		 VertexColour BOTRIGHT 200 255 255 255
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_BLACKBOX 0.000 0.000 1.000 0.044 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.860 0.502 0.142 
+		 Colour 255 255 255 244
+		 Texture UI_ARCADE_RED1
+		 UVs 0.00 1.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox BUTTONBOX_LEFT 0.000 0.000 0.000 0.000 
+		 Colour 0 0 0 0
+	EndBox
+
+	BeginBox ANILINE3 0.631 0.853 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox BOTTOMPANEL 0.589 0.852 0.411 0.056 
+		 Colour 255 235 197 5
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.35 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.720 0.852 0.280 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginText SEL_TEXT 0.764 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime10_NONE 255 0 0 0
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox SEL_BUT 0.709 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText TITLE 0.081 0.111 0.547 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginBox TEXBG1 0.000 0.531 1.000 0.160 
+		 InactivePos 0.100 0.531 
+		 Colour 200 0 0 0
+	EndBox
+
+	BeginText COMMENT 0.102 0.530 0.798 0.156 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox TEXBG3 0.000 0.265 1.000 0.083 
+		 InactivePos 0.102 0.265 
+		 Colour 200 0 0 0
+	EndBox
+
+	BeginText TITLE2 0.103 0.274 0.794 0.064 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font concielian16 255 255 255 255
+		 Align Centre
+	EndText
+
+[EndUI]

@@ -1,0 +1,398 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 29 
+[BeginUI]
+
+	BeginBox FRAME_BG 0.000 0.000 1.000 1.000 
+		 Colour 255 255 255 255
+		 Texture ui_background_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox INFOBG 0.534 0.199 0.387 0.334 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox MENUBG 0.077 0.599 0.845 0.127 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox BOXBLUE 0.002 0.853 1.008 0.046 
+		 Colour 175 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.860 0.505 0.142 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.860 0.502 0.142 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE -0.002 0.138 1.008 0.046 
+		 Colour 255 0 0 255
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.505 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox 3DBG 0.077 0.198 0.448 0.333 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	Begin3d MAP3D 0.086 0.208 0.433 0.313 
+		 Colour 0 0 0 0
+		 MoveMode MODEL_AUTO
+		 CameraPosition 0.00 250000.00 0.00 
+		 CameraLookAt 0.00 0.00 0.00 
+		 Atmosphere map
+		 SetModel 0.00 0.00 0.00 Angel_City
+		 ModelOrientation 0.00 0.00 0.00 
+		 ModelRotation 0.00 0.00 0.00 
+	End3d
+
+	BeginBox FRAME_LINES2 -0.014 0.073 1.013 0.104 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_ONLINEBOX(C) 0.000 -0.002 1.000 0.046 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox PRICEBG 0.571 0.125 0.522 0.054 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 1.00 0.00 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginText CASHVALUE 0.000 1.250 0.338 0.050 
+		 Colour 0 0 0 0
+		 Font GOODTIME10 255 0 0 0
+		 HighFont GOODTIME10 255 0 0 0
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText RACE1TYPE 0.084 0.668 0.195 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RACE1ROUTE 0.281 0.668 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RACE1LAPS 0.434 0.668 0.094 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RACE1NUMCREW 0.528 0.668 0.147 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RACE11ST 0.675 0.668 0.081 0.042 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RACE12ND 0.756 0.668 0.081 0.042 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText RACE13RD 0.837 0.668 0.081 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText TYPETITLE 0.084 0.612 0.195 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font goodtime10 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText ROUTETITLE 0.278 0.612 0.141 0.042 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime10 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText LAPSTITLE 0.418 0.612 0.107 0.042 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font goodtime10 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText NUMBERTITLE 0.537 0.612 0.128 0.042 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime10 255 0 180 255
+		 HighFont goodtime10 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText 1STTITLE 0.675 0.612 0.081 0.042 
+		 Colour 0 0 0 0
+		 Caption 000011
+		 Font GOODTIME11 255 0 180 255
+		 HighFont GOODTIME11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText 2NDTITLE 0.752 0.612 0.081 0.042 
+		 Colour 0 0 0 0
+		 Caption 000012
+		 Font GOODTIME11 255 0 180 255
+		 HighFont GOODTIME11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText 3RDTITLE 0.837 0.612 0.081 0.042 
+		 Colour 0 0 0 0
+		 Caption 000013
+		 Font GOODTIME11 255 0 180 255
+		 HighFont GOODTIME11 255 0 180 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText COSTVALUE 0.540 0.366 0.372 0.042 
+		 Colour 0 0 0 0
+		 Caption 000014
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText COSTTITLE 0.540 0.324 0.372 0.042 
+		 Colour 0 0 0 0
+		 Caption 000015
+		 Font GOODTIME11 255 0 180 255
+		 HighFont GOODTIME11 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText LOCATION 0.541 0.219 0.372 0.042 
+		 Colour 0 0 0 0
+		 Caption 000016
+		 Font GOODTIME11 255 0 180 255
+		 HighFont GOODTIME11 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText EVENT 0.541 0.260 0.372 0.042 
+		 Colour 0 0 0 0
+		 Caption 000017
+		 Font GOODTIME11 255 0 180 255
+		 HighFont GOODTIME11 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox MENUBOX 0.000 0.806 1.000 0.058 
+		 InactivePos 0.000 0.792 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.40 0.00  
+	EndBox
+
+	BeginMenu MENU 0.000 0.806 1.000 0.046 
+		 InactivePos 0.075 0.806 
+		 Colour 0 0 0 0
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.200000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 AddItem 18 2.00 finish 19 
+		 HelpText 0.000 1.250 1.000 0.050 concielian14 255 255 57 205 
+		 Transition FADEIN 0.40 0.40  
+	EndMenu
+
+	BeginBox BOTTOMPANEL 0.269 0.852 0.731 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.372 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox SEL_BUT 0.477 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox BACK_BUT 0.688 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.532 0.858 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000020
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText BACK_TEXT 0.743 0.858 0.182 0.042 
+		 Colour 0 0 0 0
+		 Caption 000021
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.547 0.042 
+		 Colour 0 0 0 0
+		 Caption 000022
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginText CASH 0.717 0.135 0.205 0.042 
+		 Colour 0 0 0 0
+		 Caption 000023
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 246 255 255
+		 Align Right
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText ATTENDANCE 0.541 0.475 0.372 0.042 
+		 Colour 0 0 0 0
+		 Caption 000024
+		 Font GOODTIME11 255 255 255 255
+		 HighFont GOODTIME11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText ATTENDANCETITLE 0.541 0.433 0.372 0.042 
+		 Colour 0 0 0 0
+		 Caption 000025
+		 Font GOODTIME11 255 0 180 255
+		 HighFont GOODTIME11 255 0 180 255
+		 Align Centre
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+[EndUI]

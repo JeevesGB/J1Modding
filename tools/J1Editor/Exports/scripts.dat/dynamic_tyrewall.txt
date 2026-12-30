@@ -1,0 +1,49 @@
+[BeginDynamicObject]
+
+MaxCollidees 3
+Name Wheel
+Mass 15
+Inertia 0.04 0.03 0.03
+Sleep 0 0
+
+[BeginSphereCollider]
+ID 0
+Point 0 0 0
+Radius 33
+[EndSphereCollider]
+
+[BeginClippingPlane]
+Point -8 0 0
+Normal -1 0 0
+[EndClippingPlane]
+
+[BeginClippingPlane]
+Point 8 0 0
+Normal 1 0 0
+[EndClippingPlane]
+
+[BeginMeshCollider]
+ID 0
+Mu 1
+Restitution 0.6
+File mesh\tyrewall.ocd
+[EndMeshCollider]
+
+[BeginSphereCollidee]
+Mu 1
+Restitution 0.6
+Point 0 0 0
+Radius 35
+[EndSphereCollidee]
+
+[BeginRigidContact]
+ContactId 0
+MaxCompression 0.01
+Mu 0.5
+Restitution 0.6
+[EndRigidContact]
+
+[EndDynamicObject]
+
+
+

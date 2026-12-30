@@ -1,0 +1,60 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 0 
+[BeginUI]
+
+	BeginBox BG 0.000 0.000 1.000 1.000 
+		 Colour 80 0 0 0
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginText MSG 0.000 0.213 1.000 0.100 
+		 Colour 0 0 0 0
+		 Font concielian18 255 0 180 255
+		 HighFont concielian18 255 0 180 255
+		 Highlight
+		 Align Centre
+		 Transition FADEIN 1.00 0.00  
+	EndText
+
+	BeginText POS 0.000 0.317 1.000 0.100 
+		 Colour 0 0 0 0
+		 Font concielian16 255 255 255 255
+		 HighFont concielian16 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 1.00 0.50  
+	EndText
+
+	BeginBox RESPECT_ICON 0.396 0.515 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_hud_r
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 1.00 0.50  
+	EndBox
+
+	BeginText COUNTER 0.511 0.561 0.100 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime16 255 255 255 255
+		 Align Left
+		 Transition FADEIN 1.00 0.50  
+	EndText
+
+	BeginText RESPMSG 0.002 0.658 0.499 0.058 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 1.00 0.50  
+	EndText
+
+	BeginText RESPCOUNTER 0.509 0.659 0.488 0.058 
+		 Colour 0 0 0 0
+		 Font goodtime16 255 255 255 255
+		 Align Left
+		 Transition FADEIN 1.00 0.50  
+	EndText
+
+[EndUI]

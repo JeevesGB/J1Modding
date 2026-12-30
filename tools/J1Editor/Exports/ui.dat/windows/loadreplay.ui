@@ -1,0 +1,267 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 10 
+[BeginUI]
+
+	BeginMovie FRAME_HUB -0.001 0.002 1.001 1.002 
+		 Colour 0 0 0 0
+		 Movie hub_01
+		 Looped
+		 PlayFast
+	EndMovie
+
+	BeginBox FRAME_METALLINE2(c) 0.094 0.177 0.005 0.731 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition GROW_UP 0.50 0.20  
+	EndBox
+
+	BeginBox FRAME_BOXBLUETOP -0.001 0.142 1.008 0.046 
+		 Colour 255 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_pan1
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+        BeginBox FRAME_CORNER_BLUETOP 0.00 0.040 0.505 0.138 
+		 VertexColour TOPLEFT 255 255 255 255
+		 VertexColour TOPRIGHT 255 255 255 255
+		 VertexColour BOTLEFT 255 255 255 244
+		 VertexColour BOTRIGHT 255 255 255 244
+		 Texture ui_test_pan2
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_BLACKBOX 0.000 -0.001 1.000 0.043 
+		 Colour 255 0 0 0
+		 Transition GROW_LEFT 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_LINESTOP 0.005 0.056 0.997 0.118 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 200 255 255 255
+		 VertexColour BOTLEFT 0 255 0 0
+		 VertexColour BOTRIGHT 200 255 255 255
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE 0.002 0.856 1.008 0.046 
+		 Colour 175 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_RED(c) 0.500 0.859 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_pan1
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.856 0.502 0.144 
+		 Colour 255 255 255 244
+		 Texture ui_test_pan2
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox BLACKFADE 0.097 0.179 0.532 0.673 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginText LOCATIONTITLE 0.115 0.209 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginText ROUTETITLE 0.115 0.313 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginText RACETYPETITLE 0.115 0.417 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginText LAPSTITLE 0.115 0.522 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginText PLAYERTITLE 0.115 0.626 0.406 0.042 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font concielian14 255 255 255 255
+		 HighFont concielian14 255 236 236 1
+		 Align Left
+	EndText
+
+	BeginText INFO_DRIVERNAME 0.115 0.667 0.406 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginText INFO_NUMCARS 0.115 0.563 0.406 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginText INFO_RACETYPE 0.115 0.459 0.406 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginText INFO_ROUTE 0.115 0.355 0.406 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginText INFO_RACETRACK 0.115 0.251 0.406 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 0 180 255
+		 HighFont goodtime11 255 0 180 255
+		 Align Left
+	EndText
+
+	BeginBox MENUBG 0.000 0.806 1.000 0.050 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginMenu MENU 0.000 0.808 1.000 0.042 
+		 Colour 0 0 0 0
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.040000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 AddItem 5 0.00 -1 -1 
+	EndMenu
+
+	BeginBox BLUEBOX -0.009 0.852 0.827 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox BLUEBOX1 0.814 0.852 0.192 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTB 0.201 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selectb
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText DEL_TEXT 0.251 0.858 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font goodtime11 255 255 255 255
+		 HighFont concielian14 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox SEL_BUT 0.462 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText SEL_TEXT 0.520 0.858 0.155 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font goodtime11 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginBox BACK_BUT 0.711 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginText BACK_TEXT 0.769 0.858 0.158 0.042 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime11 255 255 255 255
+		 HighFont concielian14 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText INSTRUCTIONS 0.081 0.110 0.469 0.042 
+		 Colour 0 64 0 128
+		 Caption 000009
+		 Font concielian16 255 255 255 255
+		 HighFont concielian14 255 236 236 1
+		 Align Left
+	EndText
+
+[EndUI]

@@ -1,0 +1,259 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 6 
+[BeginUI]
+
+	BeginMovie FRAME_CAREER 0.000 0.000 1.000 1.000 
+		 Colour 0 0 0 0
+		 Movie career_02
+		 Looped
+		 PlayFast
+	EndMovie
+
+	BeginBox BG 0.000 0.179 1.000 0.683 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.860 0.505 0.142 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.860 0.502 0.142 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_BOXBLUE -0.002 0.138 1.008 0.046 
+		 Colour 255 0 0 255
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_test_panpink
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.000 0.040 0.505 0.138 
+		 Colour 255 255 255 244
+		 Texture ui_test_panblue
+		 UVs 1.00 0.00 1.00 0.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_career_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINES2 -0.014 0.073 1.013 0.104 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_ONLINEBOX(C) 0.000 0.000 1.000 0.046 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_PRICEBG 0.571 0.125 0.522 0.054 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 1.00 0.00 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox DATEBG 0.000 0.183 0.997 0.042 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginText DATE 0.589 0.183 0.323 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox TRACKPIC 0.000 1.250 0.369 0.348 
+		 Colour 0 0 0 0
+		 Transition FADEIN 0.50 1.25  
+	EndBox
+
+	BeginBox CREWPIC 0.433 0.291 0.125 0.167 
+		 Colour 255 255 255 255
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+	BeginBox CREWBORDER 0.422 0.278 0.147 0.196 
+		 Colour 255 50 50 50
+		 Texture ui_replayborder
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginText COMMENT 0.183 0.644 0.631 0.192 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.50 1.00  
+	EndText
+
+	BeginText TYPE 0.081 0.542 0.841 0.083 
+		 Colour 0 0 0 0
+		 Font concielian12 255 0 180 255
+		 Align Centre
+		 AlignedTop
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginText TITLE 0.000 1.250 0.233 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 0 0 0 0
+		 HighFont goodtime11 0 0 0 0
+		 Align Left
+	EndText
+
+	BeginBox SPONSORTYPE 0.417 0.246 0.156 0.208 
+		 Colour 255 255 255 255
+		 Texture ui_nitro_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox SPONSORNAME 0.389 0.437 0.233 0.094 
+		 Colour 255 255 255 255
+		 Texture ui_nos_on
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox CARLOGO 0.395 0.264 0.200 0.267 
+		 Colour 255 255 255 255
+		 Texture ui_subaru
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox TOPPANEL -0.216 0.183 0.522 0.054 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 1.00 0.00 0.00 1.00 
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE4 -0.130 0.183 0.367 0.054 
+		 VertexColour TOPLEFT 100 255 255 255
+		 VertexColour TOPRIGHT 0 255 255 255
+		 VertexColour BOTLEFT 100 255 255 255
+		 VertexColour BOTRIGHT 0 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_LR 0.50 0.00  
+	EndBox
+
+	BeginBox BOTTOMPANEL 0.569 0.852 0.479 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.372 0.056 
+		 InactivePos 0.630 0.846 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox SEL_BUT 0.696 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.742 0.858 0.193 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.547 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginBox LEADER 0.319 0.293 0.125 0.167 
+		 Colour 255 255 255 255
+		 Texture ui_leader_carlos
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+	BeginBox LEADERBORDER 0.307 0.277 0.147 0.196 
+		 Colour 255 50 50 50
+		 Texture ui_replayborder
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.50  
+	EndBox
+
+	BeginBox LOGO 0.522 0.292 0.125 0.167 
+		 Colour 255 255 255 255
+		 Texture ui_team_le
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+	BeginText CASH 0.589 0.135 0.323 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+[EndUI]

@@ -1,0 +1,140 @@
+[BeginActionMap]
+Name UI
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name LEFT
+Type DIGITAL
+OneShot
+Control GAMEPAD_LEFT_THUMB_X
+Sign NEGATIVE
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control GAMEPAD_DPAD_LEFT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_LEFT
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_X
+Sign NEGATIVE
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name RIGHT
+Type DIGITAL
+OneShot
+Control GAMEPAD_LEFT_THUMB_X
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control GAMEPAD_DPAD_RIGHT
+[EndAction]
+
+[BeginAction]
+Name SCROLL_RIGHT
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_X
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name UP
+Type DIGITAL
+OneShot
+Control GAMEPAD_LEFT_THUMB_Y
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control GAMEPAD_DPAD_UP
+[EndAction]
+
+[BeginAction]
+Name SCROLL_UP
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_Y
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name DOWN
+Type DIGITAL
+OneShot
+Control GAMEPAD_LEFT_THUMB_Y
+Sign NEGATIVE
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control GAMEPAD_DPAD_DOWN
+[EndAction]
+
+[BeginAction]
+Name SCROLL_DOWN
+Type DIGITAL
+Control GAMEPAD_LEFT_THUMB_Y
+Sign NEGATIVE
+[EndAction]
+
+[BeginAction]
+Name SELECT
+Type DIGITAL
+OneShot
+Control GAMEPAD_A
+[EndAction]
+
+[BeginAction]
+Name BACK
+Type DIGITAL
+OneShot
+Control GAMEPAD_B
+[EndAction]
+
+[BeginAction]
+Name SELECT2
+Type DIGITAL
+OneShot
+Control GAMEPAD_Y
+[EndAction]
+
+[BeginAction]
+Name START
+Type DIGITAL
+OneShot
+Control GAMEPAD_START
+[EndAction]
+
+[EndActionMap]

@@ -1,0 +1,149 @@
+[BeginCar]
+
+MaxCollidees 10
+Primary
+Name Integra2
+Mass 1197
+Inertia 0.9 1.0 0.8
+CentreOfGravity 0 0.35 0.275
+FrontWeightDistribution 0.61
+LocalGravity 1.5
+TorqueCurveX 1000 2000 3000 4500 6000 7000 7500 8000 8400
+TorqueCurveY 0.40 0.60 0.75 0.84 0.92 0.98 1.00 0.90 0.00
+MaxTorque 185
+ReverseGearRatio -3.000
+ForwardGearRatios 3.230 2.105 1.458 1.107 0.848
+EngineInertia 0.9
+ClutchSpeed 5
+SteeringFactor 1.1
+SteeringSpeed 1.0
+PowerRangeMin 3000
+PowerRangeMax 7800
+ABS
+ASR
+ASRFactor 0.7
+TimeFactor 1
+
+[BeginLineCollider]
+ID 0
+Point -74 45 125
+End -74 -7.2 125
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 1
+Point 74 45 125
+End 74 -7.2 125
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 2
+Point -74 45 -125
+End -74 -6.8 -125
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 3
+Point 74 45 -125
+End 74 -6.8 -125
+[EndLineCollider]
+
+[BeginMeshCollider]
+ID 4
+File mesh\rsx_chass_shad.ocd
+[EndMeshCollider]
+
+[BeginMeshCollidee]
+ID 4
+Mu 0.6
+Restitution 0.0
+File mesh\rsx_chass_collidee.ocd
+[EndMeshCollidee]
+
+[BeginTyreContact]
+ContactId 0
+MaxCompression 0.17
+Mu 2.4
+Restitution 0.2
+Stiffness 52000
+DampingRatio 0.35
+WeightDistribution 0.31
+LateralStiffness 40000
+LongitudinalStiffness 40000
+LateralMu 2.4
+LongitudinalMu 2.4
+MagicFormulaB 0.714
+MagicFormulaC 1.7
+MagicFormulaD 1.0
+MagicFormulaE -0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 1
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 2
+Stiffness 35000
+WeightDistribution 0.19
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 3
+[EndTyreContact]
+
+[BeginRigidContact]
+ContactId 4
+ClippingPlane 0 30 0 0 1 0
+MaxCompression 0.05
+Mu 0.8
+Restitution 0.0
+[EndRigidContact]
+
+[BeginSpringContact]
+ContactId 4
+ClippingPlane 0 30 0 0 -1 0
+MaxCompression 0.1
+Mu 0.8
+Restitution -1.0
+Stiffness 10000
+DampingRatio 0
+[EndSpringContact]
+
+[BeginWheel]
+WheelId 0
+WheelRadius 0.2978
+FinalDrive 4.4
+WheelInertia 1.2
+Width 0.2
+MaxSteerAngle 0.6
+BrakeMu 4000
+HandbrakeMu 0
+AxleMu 10
+Drive 1
+BaseHeight -0.072
+[EndWheel]
+
+[BeginWheel]
+WheelId 1
+[EndWheel]
+
+[BeginWheel]
+WheelId 2
+WheelRadius 0.2978
+MaxSteerAngle 0
+BrakeMu 2000
+HandbrakeMu 4000
+Drive 0
+BaseHeight -0.068
+[EndWheel]
+
+[BeginWheel]
+WheelId 3
+[EndWheel]
+
+[EndCar]
+
+
+
+

@@ -1,0 +1,20 @@
+[BeginDynamicObject]
+
+MaxCollidees 3
+Name bonnet
+Mass 30
+Inertia 0.3 0.6 0.3
+Sleep 1 1
+
+[BeginMeshCollider]
+ID 0
+[EndMeshCollider]
+
+[BeginRigidContact]
+ContactId 0
+MaxCompression 0.02
+Mu 0.7
+Restitution 0.6
+[EndRigidContact]
+
+[EndDynamicObject]

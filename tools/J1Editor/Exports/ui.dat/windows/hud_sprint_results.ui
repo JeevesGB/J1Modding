@@ -1,0 +1,277 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 11 
+[BeginUI]
+
+	BeginBox FRAME_HEADER 0.000 0.000 1.000 0.175 
+		 Colour 125 0 0 0
+	EndBox
+
+	BeginBox FRAME_FOOTER 0.000 0.852 1.008 0.148 
+		 Colour 125 0 0 0
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox FRAME_TRIBAL02 0.202 0.738 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_02
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_TRIBAL01 0.000 0.000 0.800 0.267 
+		 Colour 192 255 255 255
+		 Texture ui_tribal_main_01
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox MENUBOX 0.000 0.802 1.008 0.050 
+		 Colour 180 0 0 0
+		 Transition SLIDE_LR 0.40 0.00  
+	EndBox
+
+	BeginBox POSBAR0 0.080 0.240 0.417 0.247 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	BeginBox POSBAR1 0.503 0.240 0.417 0.248 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.20  
+	EndBox
+
+	BeginBox POSBAR2 0.080 0.504 0.417 0.248 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox POSBAR3 0.503 0.504 0.417 0.248 
+		 Colour 180 0 0 0
+		 Transition FADEIN 0.40 0.60  
+	EndBox
+
+	BeginText LARGE 0.000 1.250 0.233 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime11 0 0 0 0
+		 HighFont goodtime11 0 0 0 0
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText POS0 0.087 0.250 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font concielian18 255 0 180 255
+		 Align Left
+		 Transition FADEIN 2.00 0.50  
+	EndText
+
+	BeginText NAME0 0.087 0.296 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 0.50  
+	EndText
+
+	BeginText TEAM0 0.087 0.342 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 0.50  
+	EndText
+
+	BeginText TIME0 0.087 0.388 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000003
+		 Font goodtime11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 0.50  
+	EndText
+
+	BeginText POS1 0.512 0.250 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font concielian18 255 0 180 255
+		 Align Left
+		 Transition FADEIN 2.00 1.00  
+	EndText
+
+	BeginText NAME1 0.512 0.296 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 1.00  
+	EndText
+
+	BeginText TEAM1 0.512 0.342 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 1.00  
+	EndText
+
+	BeginText TIME1 0.512 0.388 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 1.00  
+	EndText
+
+	BeginText POS2 0.087 0.516 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font concielian18 255 0 180 255
+		 Align Left
+		 Transition FADEIN 2.00 1.50  
+	EndText
+
+	BeginText NAME2 0.087 0.562 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 1.50  
+	EndText
+
+	BeginText TEAM2 0.087 0.608 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 1.50  
+	EndText
+
+	BeginText TIME2 0.087 0.654 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 1.50  
+	EndText
+
+	BeginText POS3 0.512 0.517 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font concielian18 255 0 180 255
+		 Align Left
+		 Transition FADEIN 2.00 2.00  
+	EndText
+
+	BeginText NAME3 0.512 0.562 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 2.00  
+	EndText
+
+	BeginText TEAM3 0.512 0.608 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 2.00 2.00  
+	EndText
+
+	BeginText TIME3 0.512 0.654 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 2.00  
+	EndText
+
+	BeginText NEXTHEAT 0.000 0.802 1.000 0.042 
+		 Colour 0 0 0 0
+		 Caption 000007
+		 Font concielian14 255 0 180 255
+		 Highlight
+		 Align Centre
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+	BeginText CAR0 0.086 0.430 0.398 0.042 
+		 Colour 0 0 0 0
+		 Caption 000008
+		 Font goodtime11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 0.50  
+	EndText
+
+	BeginText CAR1 0.511 0.430 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 1.00  
+	EndText
+
+	BeginText CAR2 0.086 0.695 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 1.50  
+	EndText
+
+	BeginText CAR3 0.511 0.696 0.398 0.042 
+		 Colour 0 0 0 0
+		 Font GOODTIME11 255 255 255 255
+		 Align Right
+		 Transition FADEIN 2.00 2.00  
+	EndText
+
+	BeginText TITLE 0.081 0.117 0.469 0.042 
+		 Colour 0 0 0 0
+		 Caption 000009
+		 Font concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.00  
+	EndText
+
+	BeginBox FRAME_BOTTOMPANEL 0.570 0.852 0.430 0.056 
+		 Colour 255 0 0 255
+		 Texture ui_topsweep
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition SLIDE_RL 0.40 0.00  
+	EndBox
+
+	BeginBox FRAME_ANILINE3 0.631 0.852 0.367 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox FRAME_SEL_BUT 0.703 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText FRAME_SEL_TEXT 0.758 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000010
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox RESPECT_ICON 0.703 0.068 0.100 0.133 
+		 Colour 255 255 255 255
+		 Texture ui_hud_r
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.30 0.00  
+	EndBox
+
+	BeginText COUNTER 0.793 0.116 0.100 0.042 
+		 Colour 0 0 0 0
+		 Font goodtime16 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.30 0.00  
+	EndText
+
+[EndUI]

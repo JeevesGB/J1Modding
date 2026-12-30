@@ -1,0 +1,343 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 22 
+[BeginUI]
+
+	BeginBox FRAME_BG 0.000 0.000 1.000 1.000 
+		 Colour 255 255 255 255
+		 Texture ui_custom_static
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox MENUBG 0.082 0.160 0.369 0.715 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox FRAME_BLACKBOX 0.000 -0.001 1.000 0.043 
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox FRAME_METALLINE2 0.077 0.177 0.005 0.698 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition GROW_UP 0.50 0.20  
+	EndBox
+
+	BeginBox BLUEBOX 0.002 0.852 1.000 0.042 
+		 Colour 255 0 0 255
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUETOP 0.001 0.040 0.501 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_blue_yellow1
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_REDTOP 0.500 0.040 0.505 0.138 
+		 Colour 255 255 255 255
+		 Texture ui_blue_yellow2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_CORNER_RED 0.500 0.856 0.505 0.144 
+		 Colour 255 255 255 255
+		 Texture ui_blue_yellow2
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_LINESTOP 0.005 0.056 0.997 0.118 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 200 255 255 255
+		 VertexColour BOTLEFT 0 255 0 0
+		 VertexColour BOTRIGHT 200 255 255 255
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox FRAME_CORNER_BLUE 0.000 0.856 0.502 0.144 
+		 Colour 255 255 255 244
+		 Texture ui_blue_yellow1
+		 UVs 0.00 1.00 0.00 1.00 
+	EndBox
+
+	BeginBox FRAME_METALLINE1 0.002 0.189 1.000 0.008 
+		 Colour 255 255 255 255
+		 Texture don_ui_met
+		 UVs 0.00 1.30 0.00 1.00 
+		 Transition GROW_RIGHT 0.55 0.00  
+	EndBox
+
+	BeginBox FRAME_LINES -0.019 0.860 1.013 0.106 
+		 VertexColour TOPLEFT 50 0 0 255
+		 VertexColour TOPRIGHT 170 255 255 255
+		 VertexColour BOTLEFT 50 255 255 255
+		 VertexColour BOTRIGHT 170 100 0 0
+		 Texture ui_test_pan4
+		 UVs 0.00 1.00 1.00 0.00 
+		 UVScroll 2.000 0.000 
+		 Additive
+	EndBox
+
+	BeginBox MENUBG 0.098 0.188 0.802 0.663 
+		 VertexColour TOPLEFT 255 0 0 0
+		 VertexColour TOPRIGHT 0 0 0 0
+		 VertexColour BOTLEFT 255 0 0 0
+		 VertexColour BOTRIGHT 0 0 0 0
+		 Transition GROW_LEFT 0.50 0.40  
+	EndBox
+
+	BeginBox BUTTONBOX 0.002 0.852 1.000 0.056 
+		 Colour 255 0 0 255
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox ANILINE3 0.630 0.852 0.366 0.056 
+		 VertexColour TOPLEFT 0 255 255 255
+		 VertexColour TOPRIGHT 100 255 255 255
+		 VertexColour BOTLEFT 0 255 255 255
+		 VertexColour BOTRIGHT 100 255 255 255
+		 Texture don_ui_ani
+		 UVs 0.00 1.00 0.00 1.00 
+		 UVScroll 0.750 0.000 
+		 Transition SLIDE_RL 0.50 0.00  
+	EndBox
+
+	BeginBox SELECTA 0.346 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_selecta
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SEL_TEXT 0.393 0.858 0.234 0.042 
+		 Colour 0 255 175 0
+		 Caption 000000
+		 Font goodtime10 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox BACK 0.711 0.846 0.050 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_back
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText BACK_TEXT 0.766 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime10 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginMenu M_COL1 0.169 0.296 0.339 0.494 
+		 Colour 0 0 0 0
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 AddItem 2 0.00 none -1 
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginMenu M_COL2 0.509 0.296 0.133 0.494 
+		 Colour 0 0 0 0
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginMenu M_COL3 0.642 0.296 0.148 0.494 
+		 Colour 0 0 0 0
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginMenu M_COL4 0.792 0.296 0.128 0.494 
+		 Colour 0 0 0 0
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginMenu M_RANK 0.068 0.297 0.113 0.494 
+		 Colour 0 0 0 0
+		 Font Franklin_12 255 255 255 255
+		 HighFont Franklin_12 255 0 180 255
+		 MenuType VERTICAL
+		 ItemHeight 0.030000
+		 OptionCentered
+		 ClipMenu
+		 Align Left
+		 AddItem 3 0.00 none -1 
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginText H_COL1 0.255 0.217 0.205 0.046 
+		 Colour 0 0 0 0
+		 Font Franklin_11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText H_COL2 0.476 0.217 0.159 0.046 
+		 Colour 0 0 0 0
+		 Font Franklin_11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText H_COL3 0.638 0.217 0.148 0.046 
+		 Colour 0 0 0 0
+		 Font Franklin_11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText H_COL4 0.786 0.217 0.141 0.046 
+		 Colour 0 0 0 0
+		 Font Franklin_11 255 255 255 255
+		 Align Centre
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginText H_RANK 0.091 0.217 0.162 0.045 
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font Franklin_11 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.50  
+	EndText
+
+	BeginBox BUSYICON 0.484 0.431 0.050 0.067 
+		 Colour 255 239 192 3
+		 Texture ui_msgbox_attention
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.50 0.75  
+	EndBox
+
+	BeginText BUSYTEXT 0.269 0.521 0.469 0.046 
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font concielian16 255 239 192 3
+		 Align Centre
+		 Transition FADEIN 0.50 0.75  
+	EndText
+
+	BeginBox SCROLLARROWS 0.095 0.865 0.025 0.031 
+		 Colour 255 255 255 255
+		 Texture ui_arrow_mini
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginText SCROLL_TEXT 0.134 0.858 0.156 0.042 
+		 Colour 0 0 0 0
+		 Caption 000006
+		 Font goodtime10 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginBox GAMESPY 0.680 0.081 0.200 0.067 
+		 Colour 255 255 255 255
+		 Texture ui_powered_by_gamespy
+		 UVs 0.00 1.00 0.00 1.00 
+		 Transition FADEIN 0.40 0.00  
+	EndBox
+
+	BeginBox MENUBG 0.000 0.806 1.000 0.046 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.40 0.00  
+	EndBox
+
+	BeginMenu M_CATEGORY 0.003 0.806 1.000 0.042 
+		 Colour 0 0 0 0
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.500000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 AddItem 7 0.00 worldranking -1 
+		 AddItem 8 0.00 laptimes -1 
+		 AddItem 9 0.00 topcruisescore -1 
+		 AddItem 10 0.00 pinkslips -1 
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginMenu M_OPTION1 0.000 0.807 1.000 0.042 
+		 Colour 0 0 0 0
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.500000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 AddItem 11 0.00 Downtown 12 
+		 AddItem 13 0.00 East 14 
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginMenu M_OPTION2 0.000 0.806 1.000 0.042 
+		 Colour 0 0 0 0
+		 Font concielian12 255 255 255 255
+		 HighFont concielian14 255 0 180 255
+		 MenuType HORIZONTAL
+		 ItemHeight 0.500000
+		 OptionCentered
+		 ClipMenu
+		 AutoArrows
+		 Align Centre
+		 AddItem 15 0.00 Downtown_R1 -1 
+		 AddItem 16 0.00 Downtown_R2 -1 
+		 AddItem 17 0.00 Downtown_R3 -1 
+		 Transition FADEIN 0.50 0.75  
+	EndMenu
+
+	BeginText TITLE 0.081 0.117 0.827 0.042 
+		 Colour 0 0 0 0
+		 Caption 000018
+		 Font concielian18 255 255 255 255
+		 HighFont concielian18 255 255 255 255
+		 Align Left
+		 Transition FADEIN 0.50 0.00  
+	EndText
+
+[EndUI]

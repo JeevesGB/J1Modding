@@ -1,0 +1,23 @@
+[BeginAtmosphere]
+	
+        FogColour               228 228 238
+	FogMin			0
+	FogMax			227
+	FogNear			0.0
+        FogFar                  100000.0
+	AmbientColour 		30 30 30
+	LightColour1 		235 237 210
+        
+	LightColour2 		224 222 168
+	LightColour3 		-0 -0 -0
+	LightDirection1 	27.0 45.0
+	LightDirection2 	27.0 225.0
+	LightDirection3 	-90.0 0.0
+        SkyColour               0 255 0
+
+	LightBlur	1.0
+	envmap			garage_env
+
+[EndAtmosphere]
+
+

@@ -1,0 +1,67 @@
+;; Jet UI Window File 
+;; ------------------ 
+;; 
+;; Juice Games Ltd 2003
+;; 
+
+NextStringID 2 
+[BeginUI]
+
+	BeginBox SLIDERBG 0.000 0.802 1.000 0.056 
+		 Colour 255 0 0 0
+		 Transition SLIDE_LR 0.40 0.00  
+	EndBox
+
+	BeginTicker TIP 0.000 1.250 1.000 0.050 
+		 Colour 0 0 0 0
+		 Font concielian14 255 236 236 1
+		 TickerSpeed 0.15
+		 Transition FADEIN 1.00 0.00  
+	EndTicker
+
+	BeginBox RIGHTARROW 0.669 0.810 0.017 0.038 
+		 Colour 255 255 255 255
+		 Texture ui_arrow_right
+		 UVs 0.00 -1.00 0.00 -1.00 
+		 Animated 4 2 12
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginBox LEFTARROW 0.313 0.810 0.019 0.038 
+		 Colour 255 255 255 255
+		 Texture ui_arrow_left
+		 UVs 0.00 1.00 0.00 1.00 
+		 Animated 4 2 12
+		 Transition FADEIN 0.40 0.40  
+	EndBox
+
+	BeginSlider GEARSLIDER 0.338 0.810 0.325 0.040 
+		 Colour 255 255 255 255
+		 Texture ui_slider_bar
+		 UVs 0.00 1.00 0.00 1.00 
+		 SliderType HORIZONTAL
+		 SliderColour 255 255 255 255
+		 SliderTexture ui_slider_bar
+		 KnobTexture ui_sliderhandle
+		 Transition FADEIN 0.40 0.40  
+	EndSlider
+
+	BeginText TEXT 0.105 0.758 0.333 0.042 
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 236 236 1
+		 Align Right
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+	BeginText TEXT2 0.547 0.758 0.352 0.042 
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font goodtime11 255 255 255 255
+		 HighFont goodtime11 255 236 236 1
+		 Align Left
+		 Transition FADEIN 0.40 0.40  
+	EndText
+
+[EndUI]

@@ -1,0 +1,150 @@
+[BeginCar]
+
+MaxCollidees 10
+Primary
+Name Cobra
+Mass 1035
+Inertia 0.9 1.0 0.8
+CentreOfGravity 0 0.32 0.115
+FrontWeightDistribution 0.48
+LocalGravity 1.5
+TorqueCurveX 1000 1500 2000 2500 2800 3500 4500 5800 7000
+TorqueCurveY 0.75 0.85 0.93 0.98 1.00 0.99 0.90 0.60 0.00
+MaxTorque 626
+ReverseGearRatio -2.36
+ForwardGearRatios 2.20 1.66 1.31 1.0
+EngineInertia 1.4
+ClutchSpeed 5
+SteeringFactor 1.0
+SteeringSpeed 1
+PowerRangeMin 3700
+PowerRangeMax 5600
+ABS
+ASR
+ASRFactor 1.0
+TimeFactor 1
+
+[BeginLineCollider]
+ID 0
+Point -73.4 45 134.5
+End -73.4 -6.7 134.5
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 1
+Point 73.4 45 134.5
+End 73.4 -6.7 134.5
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 2
+Point -73.1 45 -111.5
+End -73.1 -8.3 -111.5
+[EndLineCollider]
+
+[BeginLineCollider]
+ID 3
+Point 73.1 45 -111.5
+End 73.1 -8.3 -111.5
+[EndLineCollider]
+
+[BeginMeshCollider]
+ID 4
+File mesh\cobra_chass_shad.ocd
+[EndMeshCollider]
+
+[BeginMeshCollidee]
+ID 4
+Mu 0.8
+Restitution 0.0
+File mesh\cobra_chass_collidee.ocd
+[EndMeshCollidee]
+
+[BeginTyreContact]
+ContactId 0
+MaxCompression 0.16
+Mu 2.4
+Restitution 0.2
+Stiffness 50000
+DampingRatio 0.45
+WeightDistribution 0.24
+LateralStiffness 30000
+LongitudinalStiffness 30000
+LateralMu 3.4
+LongitudinalMu 3.4
+MagicFormulaB 0.714
+MagicFormulaC 1.7
+MagicFormulaD 1.0
+MagicFormulaE -0.2
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 1
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 2
+WeightDistribution 0.26
+MaxCompression 0.18
+Stiffness 40000
+[EndTyreContact]
+
+[BeginTyreContact]
+ContactId 3
+[EndTyreContact]
+
+[BeginRigidContact]
+ContactId 4
+ClippingPlane 0 30 0 0 1 0
+MaxCompression 0.05
+Mu 0.8
+Restitution 0.0
+[EndRigidContact]
+
+[BeginSpringContact]
+ContactId 4
+ClippingPlane 0 30 0 0 -1 0
+MaxCompression 0.1
+Mu 0.8
+Restitution -1.0
+Stiffness 10000
+DampingRatio 0
+[EndSpringContact]
+
+[BeginWheel]
+WheelId 0
+WheelRadius 0.3434
+FinalDrive 3.54
+WheelInertia 0.6
+Width 0.2
+MaxSteerAngle 0.6
+BrakeMu 4500
+HandbrakeMu 0
+AxleMu 10
+Drive 0
+BaseHeight -0.1
+[EndWheel]
+
+[BeginWheel]
+WheelId 1
+[EndWheel]
+
+[BeginWheel]
+WheelId 2
+WheelRadius 0.3711
+MaxSteerAngle 0
+BrakeMu 4000
+HandbrakeMu 10000
+BaseHeight -0.083
+Drive 1
+[EndWheel]
+
+[BeginWheel]
+WheelId 3
+[EndWheel]
+
+[EndCar]
+
+
+
+
