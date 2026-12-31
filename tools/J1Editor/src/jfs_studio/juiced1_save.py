@@ -28,6 +28,11 @@ POWER = (1, 3, 8)        # part types whose multiplier changes BHP
 # Absolute offsets of the ASCII copies of the player name
 NAME_OFFSETS = [47974, 48074, 49626]
 MAX_NAME, MAX_CASH = 15, 99_999_999
+# Respect of each rival crew: u32, left to right as on the Respect Overview screen
+RESPECT = 0xB79E         # first crew, inside CMSGlobal.sav
+RESPECT_STEP = 128       # size of one crew record
+CREWS = 8
+MAX_RESPECT = 1000       # enough to host, the highest level the game shows
 
 
 def checksum(data):
@@ -170,6 +175,28 @@ class Juiced1Save:
         new = record + selected + struct.pack("<I", CAR_SLOTS - owned - 1)
         self.data[end:end + len(new)] = new
         struct.pack_into("<I", self.data, first - 4, owned + 1)
+
+    # --- respect ---
+    def get_respect(self):
+        """Return the eight crews' respect, or None if this save does not look right."""
+        start, size = self._find(CAREER)
+        if size < RESPECT + RESPECT_STEP * (CREWS - 1) + 4:
+            return None
+        values = [struct.unpack_from("<I", self.data, start + RESPECT + RESPECT_STEP * i)[0]
+                  for i in range(CREWS)]
+        # A huge number means the records are not where expected.
+        return values if max(values) <= 100 * MAX_RESPECT else None
+
+    def set_respect(self, crew, value):
+        """Set the respect of crew 0 to 7. The respect graph history is left as it is."""
+        current = self.get_respect()
+        if current is None or not 0 <= crew < CREWS:
+            raise ValueError("Respect cannot be edited in this save.")
+        if value == current[crew]:
+            return
+        if not 0 <= value <= MAX_RESPECT:
+            raise ValueError(f"Respect must be between 0 and {MAX_RESPECT}.")
+        struct.pack_into("<I", self.data, self.career + RESPECT + RESPECT_STEP * crew, value)
 
     # --- cash ---
     def get_cash(self):

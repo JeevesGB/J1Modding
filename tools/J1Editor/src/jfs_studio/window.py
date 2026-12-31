@@ -1,4 +1,6 @@
+"""The main window."""
 import os
+import sys
 
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QAction, QActionGroup, QKeySequence, QShortcut, QTextCursor
@@ -7,7 +9,7 @@ from PyQt6.QtWidgets import (QApplication, QFileDialog, QInputDialog, QLabel, QL
 
 from . import theme
 from .editor import Editor
-from .formats import detect, encode
+from .formats import MAGIC, detect, encode, is_ddt
 from .names import builtin_names, name_table, dat_hash, load_dat_names
 from .saveeditor import SaveEditor
 from .search import FindBar, SearchPanel
@@ -47,7 +49,7 @@ class Main(QMainWindow):
                 if on_toolbar: bar.addAction(a)
                 self.actions_by_name[label] = a
         self.actions_by_name["Word Wrap"].setCheckable(True)
-        themes = m.addMenu("Theme"); group = QActionGroup(self)    
+        themes = m.addMenu("Theme"); group = QActionGroup(self)    # m is still the View menu
         for key, (label, *_) in theme.THEMES.items():
             a = QAction(label, self, checkable=True); a.setChecked(key == theme.saved())
             a.triggered.connect(lambda _, key=key: self.safe(lambda: self.set_theme(key))); group.addAction(a); themes.addAction(a)
@@ -135,6 +137,9 @@ class Main(QMainWindow):
             QTimer.singleShot(0, lambda: self.safe(lambda: load(p)))
 
     def read_names(self, path, for_dat=False):
+        if not hasattr(self, "read_lists"): self.read_lists = set()
+        if (path, for_dat) in self.read_lists: return      # hashing 37,000 names once is enough
+        self.read_lists.add((path, for_dat))
         if for_dat:
             self.names.update(load_dat_names(path))
         else:
@@ -156,10 +161,12 @@ class Main(QMainWindow):
     def load_archive(self, p):
         if not self.ask_unsaved(self.dirty()): return
         is_dat = p.lower().endswith(".dat")
-        # Prefer the Juiced 1 name list
+        # Prefer the Juiced 1 name list we shipped when opening a .dat
         candidates = []
         if is_dat:
-            candidates.append(os.path.join(os.path.dirname(__file__), "..", "..", "Juiced1_FileNames.list"))
+            # inside the .exe, bundled files are unpacked to _MEIPASS; from source it is the project folder
+            root = getattr(sys, "_MEIPASS", os.path.join(os.path.dirname(__file__), "..", ".."))
+            candidates.append(os.path.join(root, "Juiced1_FileNames.list"))
         candidates += [os.path.join(os.path.dirname(p), x) for x in ("FileNames.list", "Projects/FileNames.list", "Juiced1_FileNames.list")]
         for c in candidates:
             c = os.path.normpath(c)
@@ -167,6 +174,8 @@ class Main(QMainWindow):
                 self.read_names(c, for_dat=is_dat)
                 break
         self.set_source(open_source(p, self.names))
+        if is_dat and self.src.files and all(n.startswith("__Unknown") for n in self.src.files):
+            self.statusBar().showMessage("No names matched: use Load Name List and pick Juiced1_FileNames.list")
     def open_save(self):
         p = QFileDialog.getOpenFileName(
             self, "Open save game", "",
@@ -199,11 +208,13 @@ class Main(QMainWindow):
                     parent = nodes[key]
                 hint = ""
                 if "__Unknown" in name and src.size(name) < 300_000:
-                    kind, text = detect(src.read(name))
-                    if kind == "texture":
-                        hint = "texture"
-                    elif kind == "binary":
-                        hint = "binary"
+                    data = src.read(name)
+                    if is_ddt(data):
+                        kind = "texture"
+                    else:          # the first bytes are enough for a preview, and much quicker
+                        kind, text = detect(data if data[:4] == MAGIC else data[:4096])
+                    if kind in ("texture", "binary"):
+                        hint = kind
                     else:
                         hint = " ".join(text[:200].split())[:60]
                 size = src.size(name)

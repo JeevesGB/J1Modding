@@ -26,7 +26,7 @@ echo Checking that PyQt6 loads...
 %VPY% -c "from PyQt6 import QtCore, QtGui, QtWidgets; print('Qt', QtCore.qVersion())" || (echo PyQt6 itself cannot load on this PC, so the .exe would not work either. & goto :fail)
 
 echo Building, this takes a minute. Output goes to %LOG_FILE%
-%VPY% -m PyInstaller --noconfirm --clean --onefile --windowed --name "J1 Editor" --icon "%CD%\game.ico" --hidden-import pkgutil --collect-binaries PyQt6 --add-data "%CD%\src\jfs_studio\themes;jfs_studio\themes" --paths src --distpath "%BUILD_DIR%\dist" --workpath "%BUILD_DIR%\build" --specpath "%BUILD_DIR%" src\main.py > "%LOG_FILE%" 2>&1 || (type "%LOG_FILE%" & goto :fail)
+%VPY% -m PyInstaller --noconfirm --clean --onefile --windowed --name "J1 Editor" --icon "%CD%\game.ico" --hidden-import pkgutil --collect-binaries PyQt6 --add-data "%CD%\src\jfs_studio\themes;jfs_studio\themes" --add-data "%CD%\Juiced1_FileNames.list;." --paths src --distpath "%BUILD_DIR%\dist" --workpath "%BUILD_DIR%\build" --specpath "%BUILD_DIR%" src\main.py > "%LOG_FILE%" 2>&1 || (type "%LOG_FILE%" & goto :fail)
 findstr /c:"Library not found" "%LOG_FILE%"
 
 echo.

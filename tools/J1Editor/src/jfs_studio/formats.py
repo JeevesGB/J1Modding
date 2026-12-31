@@ -65,6 +65,9 @@ def is_ddt(d):
     if d[:4] in (b"DXT1", b"DXT3", b"DXT5"):
         return True
     fmt, w, h, mips = struct.unpack_from("<IIII", d, 0)
+    # PS2 8-bit paletted texture (GS format PSMT8 = 0x13): header, palette, pixels
+    if fmt == 0x13 and 1 <= w <= 4096 and 1 <= h <= 4096 and len(d) >= 52 + 1024 + w * h:
+        return True
     if fmt == 0x15 and 1 <= w <= 4096 and 1 <= h <= 4096 and 1 <= mips <= 16:
         return True
     return False

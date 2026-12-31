@@ -10,7 +10,9 @@ from PyQt6.QtWidgets import (
 
 from .car_data import CARS, PARTS
 from .savegame import MAX_CASH, MAX_TITLE, SaveGame
-from .juiced1_save import Juiced1Save, NO_PART, MAX_CASH as J1_MAX_CASH
+from .juiced1_save import (
+    Juiced1Save, NO_PART, MAX_CASH as J1_MAX_CASH, MAX_RESPECT,
+)
 
 
 class SaveEditor(QDialog):
@@ -83,6 +85,20 @@ class SaveEditor(QDialog):
         self.cash.setValue(min(self.j1.get_cash(), J1_MAX_CASH))
         form.addRow("Cash", self.cash)
 
+        respect_box = QGroupBox("Crew respect (left to right, as in the game)")
+        respect_grid = QGridLayout(respect_box)
+        self.respect = []
+        values = self.j1.get_respect()
+        for i, value in enumerate(values or []):
+            spin = QSpinBox(maximum=max(value, MAX_RESPECT))
+            spin.setValue(value)
+            row, column = divmod(i, 4)
+            respect_grid.addWidget(QLabel(f"Crew {i + 1}"), row * 2, column)
+            respect_grid.addWidget(spin, row * 2 + 1, column)
+            self.respect.append(spin)
+        if values is None:
+            respect_grid.addWidget(QLabel("Not available for this save."), 0, 0)
+
         car_box = QGroupBox(f"Garage cars ({len(cars)})")
         car_layout = QVBoxLayout(car_box)
         self.car_list = QListWidget()
@@ -133,6 +149,7 @@ class SaveEditor(QDialog):
 
         box = QVBoxLayout(self)
         box.addLayout(form)
+        box.addWidget(respect_box)
         box.addWidget(car_box)
         box.addWidget(hint)
         box.addWidget(buttons)
@@ -178,6 +195,9 @@ class SaveEditor(QDialog):
                 self.j1.set_name(self.name_edit.text().strip())
                 self.cash.interpretText()
                 self.j1.set_cash(self.cash.value())
+                for crew, spin in enumerate(self.respect):
+                    spin.interpretText()
+                    self.j1.set_respect(crew, spin.value())
                 self.j1.save()
             else:
                 self.cash.interpretText()

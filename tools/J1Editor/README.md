@@ -23,7 +23,8 @@ now also able to open **Juiced 1** `.dat` archives.
 
 **File > Open Save Game** and choose `juicey.dat` inside a profile folder
 (`%APPDATA%\THQ\Juiced\SAVE\Pxxx`). Cash and player name can be edited and
-the garage is listed. "Add copy of selected car" duplicates a car you own; and "Add stock car" adds any model (experimental). Press Save to keep the change.
+the garage is listed. Respect for the eight rival crews can be set from 0 to 1000
+(the respect graph history is not changed). "Add copy of selected car" duplicates a car you own; and "Add stock car" adds any model (experimental). Press Save to keep the change.
 The save checksum is recalculated on Save. Close the game first. Renaming is
 untested and does not rename the profile folder.
 

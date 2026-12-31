@@ -91,6 +91,22 @@ def decode_dxt5(data, width, height):
     return bytes(out)
 
 
+FMT_PS2_P8 = 0x13      # PS2 GS PSMT8
+
+
+def decode_ps2_p8(data):
+    """52-byte header, 256-colour RGBA palette, then one byte per pixel."""
+    w, h = struct.unpack_from("<II", data, 4)
+    if len(data) < 1076 + w * h:
+        raise ValueError("PS2 texture is truncated")
+    colours = []
+    for i in range(256):
+        j = (i & 0xE7) | ((i & 8) << 1) | ((i & 16) >> 1)     # PS2 palettes swap index bits 3 and 4
+        r, g, b, a = data[52 + j * 4:56 + j * 4]
+        colours.append(bytes((r, g, b, min(255, a * 255 // 128))))   # PS2 alpha: 128 = opaque
+    return w, h, b"".join([colours[p] for p in data[1076:1076 + w * h]])
+
+
 def parse_ddt(data):
     """Return (format_id, width, height, mip_count, pixel_bytes) or raise ValueError."""
     if len(data) < 16:
@@ -107,6 +123,8 @@ def parse_ddt(data):
 def ddt_to_rgba(data):
     """Decode a .ddt blob to (width, height, rgba_bytes). Base mip only."""
     fmt, w, h, mips, pixels = parse_ddt(data)
+    if fmt == FMT_PS2_P8:
+        return decode_ps2_p8(data)
     if fmt == FMT_DXT1 or data[0:4] == b"DXT1":
         need = max(1, (w + 3) // 4) * max(1, (h + 3) // 4) * 8
         rgba = decode_dxt1(pixels[:need], w, h)
@@ -159,7 +177,9 @@ class TextureViewer(QWidget):
         try:
             img = ddt_to_qimage(data)
             fmt, w, h, mips, _ = parse_ddt(data)
-            fmt_name = {FMT_DXT1: "DXT1", FMT_DXT3: "DXT3", FMT_DXT5: "DXT5", FMT_A8R8G8B8: "A8R8G8B8"}.get(fmt, f"0x{fmt:X}")
+            if fmt == FMT_PS2_P8:      # this header stores log2 sizes before the mip count
+                mips = struct.unpack_from("<I", data, 20)[0]
+            fmt_name = {FMT_PS2_P8: "PS2 8-bit",FMT_DXT1: "DXT1", FMT_DXT3: "DXT3", FMT_DXT5: "DXT5", FMT_A8R8G8B8: "A8R8G8B8"}.get(fmt, f"0x{fmt:X}")
             if data[0:4] in (b"DXT1", b"DXT3", b"DXT5"):
                 fmt_name = data[0:4].decode("ascii")
             self.info.setText(f"{w}×{h}  {fmt_name}  mips={mips}  {len(data):,} bytes")
