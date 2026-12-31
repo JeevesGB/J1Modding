@@ -1,17 +1,17 @@
-"""PyQt6 front end for juiced1_convert."""
 import io
 import sys
 from contextlib import redirect_stdout
 from pathlib import Path
-
 from PyQt6.QtCore import QThread, QUrl, pyqtSignal
-from PyQt6.QtGui import QColor, QDesktopServices
+from PyQt6.QtGui import QColor, QDesktopServices, QIcon
 from PyQt6.QtWidgets import (QApplication, QCheckBox, QColorDialog, QFileDialog, QHBoxLayout, QLabel,
                              QLineEdit, QMainWindow, QMessageBox, QPlainTextEdit, QProgressBar,
                              QPushButton, QSpinBox, QVBoxLayout, QWidget)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import juiced1_convert
+
+ICON = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent.parent)) / "j1obj.ico"
 
 
 class Worker(QThread):
@@ -28,7 +28,7 @@ class Worker(QThread):
             try:
                 with redirect_stdout(buf):
                     juiced1_convert.convert(car, self.out, **self.options)
-            except Exception as exc:          # one bad car must not stop the batch
+            except Exception as exc:        
                 buf.write(f"  FAILED: {exc}\n")
             for line in buf.getvalue().splitlines():
                 self.log.emit(line)
@@ -139,7 +139,11 @@ class Window(QMainWindow):
 
 
 if __name__ == "__main__":
+    if sys.platform == "win32":  
+        import ctypes
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("J1Modding.J1OBJ")
     app = QApplication(sys.argv)
+    app.setWindowIcon(QIcon(str(ICON)))
     win = Window()
     win.show()
     sys.exit(app.exec())

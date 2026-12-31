@@ -27,6 +27,24 @@ Command line (no extra packages needed):
 - one `.obj` per part, including every kit part
 - `<car>.mtl` and `textures/`
 
+## PS2 archives
+
+Archives with `.p2m` meshes (PS2) are converted too: geometry, UVs, normals, and the 32-bit and 8-bit
+textures. Only the best level of detail is read (`--lod` has no effect). Some light overlay meshes are not decoded.
+
+## Code layout
+
+`src/main.py` is the GUI and `src/juiced1_convert.py` the command line. The converter is in `src/j1obj/`:
+
+| File | Handles |
+| --- | --- |
+| `archive.py` | `.dat` archives, finding input |
+| `mesh_pc.py`, `mesh_ps2.py` | `.d8m` and `.p2m` meshes |
+| `hierarchy.py` | `.boh`, assembling the car |
+| `textures.py`, `materials.py` | `.ddt`, `.pmd` |
+| `obj_writer.py` | OBJ output |
+| `converter.py` | converting one car |
+
 ## Limits
 
 - Glass may need its blend mode set to Alpha Blend in Blender.

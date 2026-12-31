@@ -27,3 +27,7 @@ GameData/ui.dat
 Prototypes/Jul-28-2004-PS2-Proto/
 Prototypes/Jun-11-2004-PS2-Proto/
 Prototypes/Mar-28-2005-PS2-Proto/
+
+# Tool ignores
+tools/J1OBJ/Builds/
+tools/jobjbak/

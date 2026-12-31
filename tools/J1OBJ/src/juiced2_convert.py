@@ -1,10 +1,6 @@
-#!/usr/bin/env python3
-"""Juiced 2 (PC) car converter: .jfs/.jfshdr -> OBJ + MTL, DDS textures, material text.
+# Juiced 2 (PC) car converter: .jfs/.jfshdr -> OBJ + MTL, DDS textures, material text.
+# Usage: python juiced2_convert.py <car.jfs | folder> [-o outdir]
 
-Also writes <car>_assembled.obj (the car put together from its STOCK hierarchy).
-
-Usage: python juiced2_convert.py <car.jfs | folder> [-o outdir]
-"""
 import argparse, re, struct, sys, zlib
 from pathlib import Path
 
