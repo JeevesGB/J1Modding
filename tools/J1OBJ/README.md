@@ -45,6 +45,18 @@ textures. Only the best level of detail is read (`--lod` has no effect). Some li
 | `obj_writer.py` | OBJ output |
 | `converter.py` | converting one car |
 
+## Repacking .dat archives
+
+```
+cd src
+python juiced1_pack.py unpack path\to\scripts.dat work\scripts
+python juiced1_pack.py pack path\to\scripts.dat work\scripts new\scripts.dat
+```
+
+Edit the unpacked files, then pack. Packing needs the original archive, so keep it. Untouched files are
+copied exactly, changed files are recompressed, and files that are not in the original are ignored.
+Files whose name is not in `FileNames.list` are unpacked to `__unknown`.
+
 ## Limits
 
 - Glass may need its blend mode set to Alpha Blend in Blender.
