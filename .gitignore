@@ -3,13 +3,18 @@ SAVE - Shortcut.lnk
 Juiced 1 - Shortcut.lnk
 
 # Files exported via J1 Editor
-Exports/ui.dat/
-Exports/cars/
-Exports/scripts.dat/
-Exports/Jul-28-2004-PS2-Proto/
-Exports/Jun-11-2004-PS2-Proto/
-Exports/Mar-28-2005-PS2-Proto/
-Exports/CelebrityDNA/
+# PC
+Exports/PC/ui.dat/
+Exports/PC/cars/
+Exports/PC/scripts.dat/
+
+# PS2
+Exports/PS2/Jul-28-2004-PS2-Proto/
+Exports/PS2/Jun-11-2004-PS2-Proto/
+Exports/PS2/Mar-28-2005-PS2-Proto/
+
+# XBOX
+Exports/XBOX/CelebrityDNA/
 
 
 # Game Data 
