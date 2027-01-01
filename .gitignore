@@ -1,8 +1,8 @@
-# Shortcuts // Save files are located in AppData/Roaming/THQ/Juiced/SAVE/
+# Shortcuts | Save files are located in AppData/Roaming/THQ/Juiced/SAVE/
 SAVE - Shortcut.lnk 
 Juiced 1 - Shortcut.lnk
 
-# Files exported via J1 Editor
+# Files exported via J1 Editor | Add any exports before committing. 
 # PC
 Exports/PC/ui.dat/
 Exports/PC/cars/
