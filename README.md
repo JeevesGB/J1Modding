@@ -1,4 +1,6 @@
-# Juiced 1 Modding 
+<div align="center">
+    <img src="jmod.png" width="450">
+</div>
 
 ###### Tools
 

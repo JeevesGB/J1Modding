@@ -9,6 +9,8 @@ Exports/scripts.dat/
 Exports/Jul-28-2004-PS2-Proto/
 Exports/Jun-11-2004-PS2-Proto/
 Exports/Mar-28-2005-PS2-Proto/
+Exports/CelebrityDNA/
+
 
 # Game Data 
 GameData/cars/
@@ -31,3 +33,7 @@ Prototypes/Mar-28-2005-PS2-Proto/
 # Tool ignores
 tools/J1OBJ/Builds/
 tools/jobjbak/
+tools/diff_career/
+tools/extract_stfs/
+tools/x360ddt/
+tools/set_respect/
